@@ -7,7 +7,7 @@
     "publication_date": "2026-12-01",
     "venue": "Ultrasonics 168, 108229",
     "venue_group": "Ultrasonics",
-    "venue_type": "conference",
+    "venue_type": "journal",
     "doi": "10.1016/j.ultras.2026.108229",
     "primary_url": "https://doi.org/10.1016/j.ultras.2026.108229",
     "pdf_url": "",
@@ -29,15 +29,16 @@
     "download_note": "The main tracker prefers final accepted/published versions. The hidden mmWave side track may also retain high-relevance arXiv/preprint records and explicit manual seeds.",
     "sources": [
       "https://doi.org/10.1016/j.ultras.2026.108229",
-      "https://www.sciencedirect.com/science/article/pii/S0041624X26002817"
+      "https://www.sciencedirect.com/science/article/pii/S0041624X26002817",
+      "https://pubmed.ncbi.nlm.nih.gov/42430859/"
     ],
-    "last_verified": "2026-07-21",
+    "last_verified": "2026-11-29",
     "curation_origin": "Manual-Elsevier-DOI-seed",
     "verification": {
-      "mode": "automatic-curation-agent",
+      "mode": "manual-index-verification",
       "confidence": 0.9,
-      "source": "Manual-Elsevier-DOI-seed",
-      "final_version_status": "manual-doi-metadata-pending",
+      "source": "PubMed",
+      "final_version_status": "published-online",
       "track": "main"
     }
   },
