@@ -49,7 +49,7 @@
     "year": 2026,
     "publication_date": "2026-11-12",
     "venue": "Frontiers in Marine Science",
-    "venue_group": "Science family",
+    "venue_group": "Frontiers in Marine Science",
     "venue_type": "journal",
     "doi": "10.3389/fmars.2026.1973977",
     "primary_url": "https://doi.org/10.3389/fmars.2026.1973977",
@@ -1163,7 +1163,7 @@
     "year": 2026,
     "publication_date": "2026-08-10",
     "venue": "Frontiers in Marine Science",
-    "venue_group": "Science family",
+    "venue_group": "Frontiers in Marine Science",
     "venue_type": "journal",
     "doi": "10.3389/fmars.2026.1883695",
     "primary_url": "https://doi.org/10.3389/fmars.2026.1883695",
@@ -1535,7 +1535,7 @@
     "year": 2026,
     "publication_date": "2026-06-22",
     "venue": "Frontiers in Marine Science",
-    "venue_group": "Science family",
+    "venue_group": "Frontiers in Marine Science",
     "venue_type": "journal",
     "doi": "10.3389/fmars.2026.1850373",
     "primary_url": "https://doi.org/10.3389/fmars.2026.1850373",
@@ -4612,6 +4612,84 @@
       "confidence": 0.98,
       "source": "PubMed and CiNii",
       "final_version_status": "published-online",
+      "track": "main"
+    }
+  },
+  {
+    "id": "li2026-spectral-photoacoustic-imaging",
+    "title": "Uncovering hidden structural and mechanical contrast via spectral photoacoustic imaging",
+    "authors": "Ang Li; Junxiang Zhao; Hongki Lee; Zhaowei Liu",
+    "year": 2026,
+    "publication_date": "2026-10-30",
+    "venue": "Optics Express 34(22), 42955–42964",
+    "venue_group": "Optics Express",
+    "venue_type": "journal",
+    "doi": "10.1364/OE.614751",
+    "primary_url": "https://doi.org/10.1364/OE.614751",
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "topics": [
+      "photoacoustic imaging",
+      "spectral imaging",
+      "material characterization"
+    ],
+    "relevance": "core",
+    "summary_en": "Broadband acoustic spectra and spatial modal patterns reveal hidden structural and mechanical contrast.",
+    "summary_cn": "利用宽带声谱和空间模态揭示隐藏结构与力学对比。",
+    "why_include_en": "Direct computational photoacoustic imaging contribution.",
+    "why_include_cn": "直接相关的计算光声成像研究。",
+    "download_note": "Published journal article; online date from PubMed.",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/42972834/",
+      "https://doi.org/10.1364/OE.614751"
+    ],
+    "last_verified": "2026-11-29",
+    "curation_origin": "manual-index-verified",
+    "verification": {
+      "mode": "manual-index-verification",
+      "confidence": 0.98,
+      "source": "PubMed",
+      "final_version_status": "published",
+      "track": "main"
+    }
+  },
+  {
+    "id": "sun2026-acoustic-coherence-pam",
+    "title": "Acoustic coherence-aware oriented 3D photoacoustic microscopy super-resolution with noise-suppression",
+    "authors": "Yuchen Sun; Baoguo Lu; Tianxiang Zuo; Jie Yuan; Chao Tao; Xiaojun Liu",
+    "year": 2026,
+    "publication_date": "2026-10-13",
+    "venue": "Optics Express 34(21), 40067–40082",
+    "venue_group": "Optics Express",
+    "venue_type": "journal",
+    "doi": "10.1364/OE.615361",
+    "primary_url": "https://doi.org/10.1364/OE.615361",
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "topics": [
+      "photoacoustic imaging",
+      "3D reconstruction",
+      "super-resolution"
+    ],
+    "relevance": "core",
+    "summary_en": "ACORNet reconstructs raw 3D photoacoustic data using axial acoustic coherence for super-resolution and denoising.",
+    "summary_cn": "ACORNet利用轴向声学相干性对原始三维光声数据进行超分辨率重建和降噪。",
+    "why_include_en": "Direct computational photoacoustic imaging contribution.",
+    "why_include_cn": "直接相关的计算光声成像研究。",
+    "download_note": "Published journal article; online date from PubMed.",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/42963689/",
+      "https://doi.org/10.1364/OE.615361"
+    ],
+    "last_verified": "2026-11-29",
+    "curation_origin": "manual-index-verified",
+    "verification": {
+      "mode": "manual-index-verification",
+      "confidence": 0.98,
+      "source": "PubMed",
+      "final_version_status": "published",
       "track": "main"
     }
   }
