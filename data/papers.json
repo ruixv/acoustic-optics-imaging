@@ -4574,5 +4574,45 @@
       "final_version_status": "version-of-record",
       "track": "main"
     }
+  },
+  {
+    "id": "hayashi2026-underwater-laser-ultrasound-profiling",
+    "title": "Underwater surface profiling using laser generated ultrasound",
+    "authors": "Takahiro Hayashi; Wakana Matsumoto; Naoki Mori; Francesco Simonetti",
+    "year": 2026,
+    "publication_date": "2026-07-04",
+    "venue": "Ultrasonics 168, 108203",
+    "venue_group": "Ultrasonics",
+    "venue_type": "journal",
+    "doi": "10.1016/j.ultras.2026.108203",
+    "primary_url": "https://doi.org/10.1016/j.ultras.2026.108203",
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "topics": [
+      "acoustic-optical imaging",
+      "underwater imaging",
+      "laser ultrasound",
+      "surface reconstruction"
+    ],
+    "relevance": "core",
+    "summary_en": "Scanned laser excitation and ultrasonic array detection reconstruct underwater surface geometry; alignment of element-wise images estimates array position.",
+    "summary_cn": "通过扫描激光激励与超声阵列接收重建水下表面几何，并利用各阵元重建图像的配准估计阵列位置。",
+    "why_include_en": "Direct optical-acoustic hybrid geometric imaging with experimental validation.",
+    "why_include_cn": "直接关联光声混合几何成像，并具有实验验证。",
+    "download_note": "Online publication July 4; December 2026 issue according to PubMed.",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/42456443/",
+      "https://cir.nii.ac.jp/crid/2120309206624058880"
+    ],
+    "last_verified": "2026-11-29",
+    "curation_origin": "manual-index-verified",
+    "verification": {
+      "mode": "manual-index-verification",
+      "confidence": 0.98,
+      "source": "PubMed and CiNii",
+      "final_version_status": "published-online",
+      "track": "main"
+    }
   }
 ]
