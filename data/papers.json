@@ -1,5 +1,83 @@
 [
   {
+    "id": "wang2026-3d-adpat",
+    "title": "Three-dimensional aperture-driven photoacoustic tomography (3D-ADPAT)",
+    "authors": "Xuanhao Wang; Yang Xiao; Yuqi Wang; Xiali Gao; Yongdu Ruan; Xiaohui Yang; Yiyin Su; Dikui Zhou; Xiangdi Li; Yuqian Meng; Zhibo Xiao; Fan Meng; Ruofan Wang; Junhui Shi",
+    "publication_date": "2026-06-26",
+    "venue": "Science Advances 12(26), eaeb7362",
+    "venue_group": "Science family",
+    "doi": "10.1126/sciadv.aeb7362",
+    "primary_url": "https://www.science.org/doi/10.1126/sciadv.aeb7362",
+    "topics": [
+      "photoacoustic imaging",
+      "aperture design",
+      "3D reconstruction"
+    ],
+    "summary_en": "Combines a high-numerical-aperture ultrasonic detector with phase-inverted focusing-equivalent reconstruction for volumetric photoacoustic tomography.",
+    "summary_cn": "结合高数值孔径超声探测器与相位反转等效聚焦重建，实现三维光声层析成像。",
+    "why_include_en": "Joint acoustic aperture and computational reconstruction design.",
+    "why_include_cn": "联合设计声学孔径与计算重建算法。",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/42361176/",
+      "https://www.nature.com/nature-index/article/10.1126/sciadv.aeb7362"
+    ],
+    "year": 2026,
+    "venue_type": "journal",
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "relevance": "core",
+    "download_note": "See publisher or indexed article for access.",
+    "last_verified": "2026-11-30",
+    "curation_origin": "Manual-publisher-verification",
+    "verification": {
+      "mode": "manual-index-verification",
+      "confidence": 0.95,
+      "source": "Publisher and authoritative bibliographic index",
+      "final_version_status": "published-online",
+      "track": "main"
+    }
+  },
+  {
+    "id": "liu2026-zs-psnn",
+    "title": "Zero-shot physics-supervised neural network for data-free photoacoustic tomography reconstruction",
+    "authors": "Qi Liu; Shengyu Fang; Ziqian Feng; Hengrong Lan; Fei Gao; Siyu Liu",
+    "publication_date": "2026-10-14",
+    "venue": "Applied Physics Letters 129, 153701",
+    "venue_group": "Applied Physics Letters",
+    "doi": "10.1063/5.0353516",
+    "primary_url": "https://doi.org/10.1063/5.0353516",
+    "topics": [
+      "photoacoustic imaging",
+      "physics-supervised reconstruction",
+      "zero-shot learning"
+    ],
+    "summary_en": "Optimizes a neural reconstruction from one scan using a differentiable acoustic system matrix without external paired training data.",
+    "summary_cn": "利用可微声学系统矩阵，从单次测量优化神经网络重建，无需外部配对训练数据。",
+    "why_include_en": "Physics-constrained computational acoustic inverse imaging.",
+    "why_include_cn": "物理约束的计算声学逆成像。",
+    "sources": [
+      "https://doi.org/10.1063/5.0353516",
+      "https://pubs.aip.org/aip/apl/issue/129/15"
+    ],
+    "year": 2026,
+    "venue_type": "journal",
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "relevance": "core",
+    "download_note": "See publisher or indexed article for access.",
+    "last_verified": "2026-11-30",
+    "curation_origin": "Manual-publisher-verification",
+    "verification": {
+      "mode": "manual-index-verification",
+      "confidence": 0.95,
+      "source": "Publisher and authoritative bibliographic index",
+      "final_version_status": "published-online",
+      "track": "main"
+    }
+  },
+  {
     "id": "hogan2026-polarimetric-acoustic-detection",
     "title": "Optical Detection of Ensonified Capillary-Gravity Waves Using Polarimetric Imaging",
     "authors": "Lindsay Hogan; Kaustubha Raghukumar; Frank Spada; Grace Chang; Christopher Zappa",
