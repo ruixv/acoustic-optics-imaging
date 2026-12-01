@@ -1,5 +1,83 @@
 [
   {
+    "id": "englert2026-tir-optoacoustic",
+    "title": "Total Impulse Response Aware Image Formation and Reconstruction in Optoacoustic Microscopy",
+    "authors": "Ludwig Englert; Davide Di Giuseppe; María Begoña Rojas López; Bjarne Perleberg; Markus Seeger; Johannes Friedrich Kunz; Dominik Jüstel; Vasilis Ntziachristos",
+    "publication_date": "2026-11-10",
+    "venue": "Photoacoustics 52, 100905",
+    "venue_group": "Photoacoustics",
+    "doi": "10.1016/j.pacs.2026.100905",
+    "topics": [
+      "photoacoustic imaging",
+      "impulse response",
+      "computational reconstruction"
+    ],
+    "summary_en": "Models detector-dependent total impulse responses in optoacoustic microscopy and incorporates them into reconstruction to improve axial resolution and reduce artifacts.",
+    "summary_cn": "将探测器总冲激响应纳入光声显微重建，改善轴向分辨率并减少伪影。",
+    "why_include_en": "Experimental system-response modeling for acoustic inverse imaging.",
+    "why_include_cn": "声学逆成像中的实验系统响应建模。",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/43107111/",
+      "https://doi.org/10.1016/j.pacs.2026.100905"
+    ],
+    "primary_url": "https://pubmed.ncbi.nlm.nih.gov/43107111/",
+    "year": 2026,
+    "venue_type": "journal",
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "relevance": "core",
+    "download_note": "See publisher or indexed article for access.",
+    "last_verified": "2026-12-02",
+    "curation_origin": "Manual-publisher-verification",
+    "verification": {
+      "mode": "manual-index-verification",
+      "confidence": 0.95,
+      "source": "Publisher and authoritative bibliographic index",
+      "final_version_status": "published-online",
+      "track": "main"
+    }
+  },
+  {
+    "id": "shen2026-spectral-slingbag",
+    "title": "Spectral-aware SlingBAG reconstruction for multispectral photoacoustic vascular composition imaging using sparse sensors",
+    "authors": "Yuai Shen; Haiyan Han; Zhixuan Wang; Jun Tong; Yuanhong Zhang; Zhiwen Zhang; Xi Yang",
+    "publication_date": "2026-11-16",
+    "venue": "Applied Optics 65(33), 11855–11869",
+    "venue_group": "Applied Optics",
+    "doi": "10.1364/AO.615604",
+    "topics": [
+      "photoacoustic imaging",
+      "sparse sensing",
+      "multispectral reconstruction"
+    ],
+    "summary_en": "Jointly reconstructs vascular components from sparse multispectral photoacoustic measurements using shared Gaussian primitives and spectral constraints; realistic experimental validation remains necessary.",
+    "summary_cn": "利用共享高斯基元与光谱约束，从稀疏多光谱光声测量联合重建血管成分，仍需真实实验验证。",
+    "why_include_en": "Sparse acoustic sensing and Gaussian-based inverse reconstruction.",
+    "why_include_cn": "稀疏声学感知与高斯基元逆重建。",
+    "sources": [
+      "https://opg.optica.org/ao/abstract.cfm?uri=ao-65-33-11855",
+      "https://pubmed.ncbi.nlm.nih.gov/43062919/"
+    ],
+    "primary_url": "https://opg.optica.org/ao/abstract.cfm?uri=ao-65-33-11855",
+    "year": 2026,
+    "venue_type": "journal",
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "relevance": "core",
+    "download_note": "See publisher or indexed article for access.",
+    "last_verified": "2026-12-02",
+    "curation_origin": "Manual-publisher-verification",
+    "verification": {
+      "mode": "manual-index-verification",
+      "confidence": 0.95,
+      "source": "Publisher and authoritative bibliographic index",
+      "final_version_status": "published-online",
+      "track": "main"
+    }
+  },
+  {
     "id": "wang2026-3d-adpat",
     "title": "Three-dimensional aperture-driven photoacoustic tomography (3D-ADPAT)",
     "authors": "Xuanhao Wang; Yang Xiao; Yuqi Wang; Xiali Gao; Yongdu Ruan; Xiaohui Yang; Yiyin Su; Dikui Zhou; Xiangdi Li; Yuqian Meng; Zhibo Xiao; Fan Meng; Ruofan Wang; Junhui Shi",
