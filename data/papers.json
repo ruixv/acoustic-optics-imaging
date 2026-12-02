@@ -1,5 +1,45 @@
 [
   {
+    "id": "suhonen2026-quantitative-photoacoustic-joint",
+    "title": "Quantitative photoacoustic tomography for simultaneous reconstruction of optical spectral parameters and speed of sound",
+    "authors": "Miika Suhonen; Felix Lucka; Aki Pulkkinen; Simon Arridge; Ben Cox; Tanja Tarvainen",
+    "publication_date": "2026-10-14",
+    "venue": "Biomedical Optics Express 17(11), 5711–5729",
+    "venue_group": "Biomedical Optics Express",
+    "doi": "10.1364/BOE.609998",
+    "topics": [
+      "photoacoustic imaging",
+      "inverse problems",
+      "joint optical-acoustic reconstruction"
+    ],
+    "summary_en": "Jointly estimates optical spectral parameters and sound speed using coupled light and acoustic propagation models and alternating gradient-based inversion; validated numerically.",
+    "summary_cn": "通过耦合光学与声学传播模型及交替梯度反演联合估计光谱参数和声速，采用数值仿真验证。",
+    "why_include_en": "Joint optical-acoustic inverse imaging with explicit physical modeling.",
+    "why_include_cn": "具有显式物理模型的声光联合逆成像。",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/43081234/",
+      "https://ir.cwi.nl/pub/36759/",
+      "https://doi.org/10.1364/BOE.609998"
+    ],
+    "primary_url": "https://doi.org/10.1364/BOE.609998",
+    "year": 2026,
+    "venue_type": "journal",
+    "pdf_url": "https://ir.cwi.nl/pub/36759/36759.pdf",
+    "project_url": "",
+    "code_url": "",
+    "relevance": "core",
+    "download_note": "Open final article available from institutional repository.",
+    "last_verified": "2026-12-02",
+    "curation_origin": "Manual-publisher-verification",
+    "verification": {
+      "mode": "manual-index-verification",
+      "confidence": 0.98,
+      "source": "PubMed and CWI final article",
+      "final_version_status": "version-of-record",
+      "track": "main"
+    }
+  },
+  {
     "id": "englert2026-tir-optoacoustic",
     "title": "Total Impulse Response Aware Image Formation and Reconstruction in Optoacoustic Microscopy",
     "authors": "Ludwig Englert; Davide Di Giuseppe; María Begoña Rojas López; Bjarne Perleberg; Markus Seeger; Johannes Friedrich Kunz; Dominik Jüstel; Vasilis Ntziachristos",
@@ -2028,8 +2068,8 @@
       "acoustic field reconstruction"
     ],
     "relevance": "core",
-    "summary_en": "Automatically audited paper on acoustic holography, underwater acoustics, three-dimensional holography, binary metasurface, genetic algorithm, angular spectrum method, wavefront shaping, acoustic field reconstruction.",
-    "summary_cn": "自动审核收录的论文，主题包括 acoustic holography、underwater acoustics、three-dimensional holography、binary metasurface、genetic algorithm、angular spectrum method、wavefront shaping、acoustic field reconstruction。",
+    "summary_en": "Optimizes a binary metasurface with an angular-spectrum propagation model to generate experimentally validated three-dimensional underwater acoustic holograms.",
+    "summary_cn": "利用角谱传播模型与遗传算法优化二值超表面，并实验验证水下三维声全息。",
     "why_include_en": "Promoted by the automatic curation agent based on public source quality, topical relevance, final-version/preprint policy, and duplicate checks.",
     "why_include_cn": "由自动文献审核 Agent 根据公开来源质量、主题相关性、最终版本/预印本策略和重复检查自动收录。",
     "download_note": "The main tracker prefers final accepted/published versions. The hidden mmWave side track may also retain high-relevance arXiv/preprint records and explicit manual seeds.",
@@ -2037,13 +2077,13 @@
       "https://doi.org/10.1103/wyx5-7bcx",
       "https://journals.aps.org/prapplied/abstract/10.1103/wyx5-7bcx"
     ],
-    "last_verified": "2026-11-28",
+    "last_verified": "2026-12-02",
     "curation_origin": "Manual-DOI-seed",
     "verification": {
-      "mode": "automatic-curation-agent",
-      "confidence": 0.9,
-      "source": "Manual-DOI-seed",
-      "final_version_status": "manual-doi-metadata-pending",
+      "mode": "manual-publisher-verification",
+      "confidence": 0.99,
+      "source": "Physical Review Applied",
+      "final_version_status": "version-of-record",
       "track": "main"
     }
   },
