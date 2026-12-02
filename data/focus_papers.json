@@ -32,15 +32,15 @@
   },
   {
     "id": "colladogonzalez2026-opti-acoustic-volumetric-mapping",
-    "title": "Towards Versatile Opti-Acoustic Sensor Fusion and Volumetric Mapping",
+    "title": "Towards Versatile Opti-Acoustic Sensor Fusion and Volumetric Mapping for Safe Underwater Navigation",
     "authors": "Ivana Collado-Gonzalez; John McConnell; Brendan Englot",
     "year": 2026,
-    "publication_date": "2026-03-15",
-    "venue": "arXiv preprint",
-    "venue_group": "arXiv",
-    "venue_type": "preprint",
-    "doi": "",
-    "primary_url": "https://arxiv.org/abs/2603.14457",
+    "publication_date": "2026-09-30",
+    "venue": "2026 IEEE International Conference on Robotics and Automation (ICRA)",
+    "venue_group": "ICRA",
+    "venue_type": "conference",
+    "doi": "10.1109/ICRA57385.2026.11696254",
+    "primary_url": "https://ieeexplore.ieee.org/abstract/document/11696254",
     "pdf_url": "https://arxiv.org/pdf/2603.14457",
     "project_url": "",
     "code_url": "",
@@ -53,13 +53,22 @@
     ],
     "relevance": "core",
     "summary_cn": "融合单目相机与双声呐进行水下体素/体积建图，用声学稳健性补视觉在低能见度环境下的不足。",
-    "why_include_cn": "虽然目前仅核验到 arXiv 版本，但主题直接落在声光/相机-声呐融合与复杂环境三维建图上，适合作为高相关候选方向。",
-    "download_note": "No final venue was verified at the time of curation; arXiv is recorded as the preprint source.",
+    "why_include_cn": "正式发表的相机-声呐融合与水下三维建图研究。",
+    "download_note": "IEEE Xplore indexed 2026-09-30; conference held 2026-06-01 to 2026-06-05. Open preprint retained as PDF source.",
     "sources": [
+      "https://ieeexplore.ieee.org/abstract/document/11696254",
       "https://arxiv.org/abs/2603.14457"
     ],
-    "last_verified": "2026-06-26",
-    "curation_origin": "focus-profile-public"
+    "last_verified": "2026-12-02",
+    "curation_origin": "focus-profile-public",
+    "summary_en": "Fuses stereo sonar and monocular imagery into confidence-weighted 3D measurements for Gaussian-process volumetric mapping in variable underwater visibility.",
+    "verification": {
+      "mode": "manual-publisher-verification",
+      "confidence": 0.98,
+      "source": "IEEE Xplore and author preprint",
+      "final_version_status": "published",
+      "track": "focus"
+    }
   },
   {
     "id": "chen2026-sovis-sonar-visual-dataset",
