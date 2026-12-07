@@ -5089,5 +5089,45 @@
       "https://graphics.stanford.edu/papers/soundnlos/"
     ],
     "last_verified": "2026-06-25"
+  },
+  {
+    "id": "chen2026-single-shot-dual-scale-photoacoustic-microscopy",
+    "title": "Single-shot dual-scale photoacoustic microscopy enables ultra-sparse sampling reconstruction of optical-resolution imaging",
+    "authors": "Kexin Chen; Zhouyan Cao; Ruiqin Li; Haiping Cai; Xiaobin Hong; Jiangbo Chen",
+    "year": 2026,
+    "publication_date": "2026-10-07",
+    "venue": "Photoacoustics 52, 100895",
+    "venue_group": "Photoacoustics",
+    "venue_type": "journal",
+    "doi": "10.1016/j.pacs.2026.100895",
+    "primary_url": "https://doi.org/10.1016/j.pacs.2026.100895",
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "topics": [
+      "photoacoustic imaging",
+      "optical-resolution microscopy",
+      "sparse sampling",
+      "image reconstruction"
+    ],
+    "relevance": "core",
+    "summary_en": "Single-shot dual-scale photoacoustic microscopy for reconstruction from ultra-sparse optical-resolution measurements.",
+    "summary_cn": "单次采集双尺度光声显微成像，实现超稀疏采样下的光学分辨率图像重建。",
+    "why_include_en": "Directly relevant to sparse acquisition and computational reconstruction in acoustic-optical imaging.",
+    "why_include_cn": "直接关联声光成像中的稀疏采集与计算重建。",
+    "download_note": "Published journal article; online publication 2026-10-07, December 2026 issue.",
+    "sources": [
+      "https://doi.org/10.1016/j.pacs.2026.100895",
+      "https://pubmed.ncbi.nlm.nih.gov/42927315/"
+    ],
+    "last_verified": "2026-12-07",
+    "curation_origin": "Manual-PubMed-verification",
+    "verification": {
+      "mode": "manual-index-verification",
+      "confidence": 0.95,
+      "source": "PubMed",
+      "final_version_status": "published-online",
+      "track": "main"
+    }
   }
 ]
