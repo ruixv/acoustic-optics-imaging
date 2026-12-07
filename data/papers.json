@@ -1,5 +1,119 @@
 [
   {
+    "id": "song2026-quadrant-ring-photoacoustic",
+    "title": "Channel-scalable quadrant-interleaved ring-array photoacoustic tomography enables sound-speed-adaptive whole-body imaging of native and transplanted organs",
+    "authors": "Shen Song; Wuqi Zhou; Hao Lin; Bingqian Yang; Yuehao Liu; Maoyuan Xu; Yikai Chen; Zhigao Yi; Hengte Ke; Huabing Chen; Qiaofeng Jin; Yachao Zhang",
+    "publication_date": "2026-11-18",
+    "venue": "Photoacoustics 52, 100909",
+    "venue_group": "Photoacoustics",
+    "doi": "10.1016/j.pacs.2026.100909",
+    "topics": [
+      "photoacoustic imaging",
+      "image reconstruction"
+    ],
+    "summary_en": "Ring-array photoacoustic tomography with scalable channel architecture and sound-speed-adaptive whole-body imaging.",
+    "summary_cn": "采用可扩展通道的环形阵列光声断层成像，实现声速自适应全身成像。",
+    "why_include_en": "Direct contribution to photoacoustic image formation or reconstruction.",
+    "why_include_cn": "直接涉及光声成像或重建方法。",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/43107093/",
+      "https://doi.org/10.1016/j.pacs.2026.100909"
+    ],
+    "primary_url": "https://doi.org/10.1016/j.pacs.2026.100909",
+    "year": 2026,
+    "venue_type": "journal",
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "relevance": "core",
+    "download_note": "PDF not independently checked.",
+    "last_verified": "2026-12-07",
+    "curation_origin": "Manual-index-verification",
+    "verification": {
+      "mode": "manual-index-verification",
+      "confidence": 0.98,
+      "source": "PubMed",
+      "final_version_status": "published",
+      "track": "main"
+    }
+  },
+  {
+    "id": "zhou2026-transcranial-aberration",
+    "title": "Adaptive correction method for transcranial photoacoustic images by localized aberration mapping",
+    "authors": "Tianhua Zhou; Junyi Wang; Xin Liu; Dean Ta",
+    "publication_date": "2026-11-13",
+    "venue": "Photoacoustics 52, 100907",
+    "venue_group": "Photoacoustics",
+    "doi": "10.1016/j.pacs.2026.100907",
+    "topics": [
+      "photoacoustic imaging",
+      "image reconstruction"
+    ],
+    "summary_en": "Localized aberration mapping for adaptive correction of transcranial photoacoustic images.",
+    "summary_cn": "利用局部像差映射自适应校正经颅光声图像。",
+    "why_include_en": "Direct contribution to photoacoustic image formation or reconstruction.",
+    "why_include_cn": "直接涉及光声成像或重建方法。",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/43105727/",
+      "https://doi.org/10.1016/j.pacs.2026.100907"
+    ],
+    "primary_url": "https://doi.org/10.1016/j.pacs.2026.100907",
+    "year": 2026,
+    "venue_type": "journal",
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "relevance": "core",
+    "download_note": "PDF not independently checked.",
+    "last_verified": "2026-12-07",
+    "curation_origin": "Manual-index-verification",
+    "verification": {
+      "mode": "manual-index-verification",
+      "confidence": 0.98,
+      "source": "PubMed",
+      "final_version_status": "published",
+      "track": "main"
+    }
+  },
+  {
+    "id": "wu2026-dynamic-kalman-photoacoustic",
+    "title": "Dynamic quantitative photoacoustic tomography under sparse sampling via residual-driven Kalman filter assisted reconstruction",
+    "authors": "Ye Wu; Wenxing Bai; Pengfei Zhang; Limin Zhang; Dongyuan Liu; Feng Gao",
+    "publication_date": "2026-10-03",
+    "venue": "Photoacoustics 52, 100893",
+    "venue_group": "Photoacoustics",
+    "doi": "10.1016/j.pacs.2026.100893",
+    "topics": [
+      "photoacoustic imaging",
+      "image reconstruction"
+    ],
+    "summary_en": "Residual-driven Kalman filtering for dynamic quantitative photoacoustic reconstruction under sparse sampling.",
+    "summary_cn": "利用残差驱动的卡尔曼滤波实现稀疏采样下的动态定量光声重建。",
+    "why_include_en": "Direct contribution to photoacoustic image formation or reconstruction.",
+    "why_include_cn": "直接涉及光声成像或重建方法。",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/42898425/",
+      "https://doi.org/10.1016/j.pacs.2026.100893"
+    ],
+    "primary_url": "https://doi.org/10.1016/j.pacs.2026.100893",
+    "year": 2026,
+    "venue_type": "journal",
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "relevance": "core",
+    "download_note": "PDF not independently checked.",
+    "last_verified": "2026-12-07",
+    "curation_origin": "Manual-index-verification",
+    "verification": {
+      "mode": "manual-index-verification",
+      "confidence": 0.98,
+      "source": "PubMed",
+      "final_version_status": "published",
+      "track": "main"
+    }
+  },
+  {
     "id": "suhonen2026-quantitative-photoacoustic-joint",
     "title": "Quantitative photoacoustic tomography for simultaneous reconstruction of optical spectral parameters and speed of sound",
     "authors": "Miika Suhonen; Felix Lucka; Aki Pulkkinen; Simon Arridge; Ben Cox; Tanja Tarvainen",
