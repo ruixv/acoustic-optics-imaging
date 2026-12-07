@@ -1,356 +1,5 @@
 [
   {
-    "id": "song2026-quadrant-ring-photoacoustic",
-    "title": "Channel-scalable quadrant-interleaved ring-array photoacoustic tomography enables sound-speed-adaptive whole-body imaging of native and transplanted organs",
-    "authors": "Shen Song; Wuqi Zhou; Hao Lin; Bingqian Yang; Yuehao Liu; Maoyuan Xu; Yikai Chen; Zhigao Yi; Hengte Ke; Huabing Chen; Qiaofeng Jin; Yachao Zhang",
-    "publication_date": "2026-11-18",
-    "venue": "Photoacoustics 52, 100909",
-    "venue_group": "Photoacoustics",
-    "doi": "10.1016/j.pacs.2026.100909",
-    "topics": [
-      "photoacoustic imaging",
-      "image reconstruction"
-    ],
-    "summary_en": "Ring-array photoacoustic tomography with scalable channel architecture and sound-speed-adaptive whole-body imaging.",
-    "summary_cn": "采用可扩展通道的环形阵列光声断层成像，实现声速自适应全身成像。",
-    "why_include_en": "Direct contribution to photoacoustic image formation or reconstruction.",
-    "why_include_cn": "直接涉及光声成像或重建方法。",
-    "sources": [
-      "https://pubmed.ncbi.nlm.nih.gov/43107093/",
-      "https://doi.org/10.1016/j.pacs.2026.100909"
-    ],
-    "primary_url": "https://doi.org/10.1016/j.pacs.2026.100909",
-    "year": 2026,
-    "venue_type": "journal",
-    "pdf_url": "",
-    "project_url": "",
-    "code_url": "",
-    "relevance": "core",
-    "download_note": "PDF not independently checked.",
-    "last_verified": "2026-12-07",
-    "curation_origin": "Manual-index-verification",
-    "verification": {
-      "mode": "manual-index-verification",
-      "confidence": 0.98,
-      "source": "PubMed",
-      "final_version_status": "published",
-      "track": "main"
-    }
-  },
-  {
-    "id": "zhou2026-transcranial-aberration",
-    "title": "Adaptive correction method for transcranial photoacoustic images by localized aberration mapping",
-    "authors": "Tianhua Zhou; Junyi Wang; Xin Liu; Dean Ta",
-    "publication_date": "2026-11-13",
-    "venue": "Photoacoustics 52, 100907",
-    "venue_group": "Photoacoustics",
-    "doi": "10.1016/j.pacs.2026.100907",
-    "topics": [
-      "photoacoustic imaging",
-      "image reconstruction"
-    ],
-    "summary_en": "Localized aberration mapping for adaptive correction of transcranial photoacoustic images.",
-    "summary_cn": "利用局部像差映射自适应校正经颅光声图像。",
-    "why_include_en": "Direct contribution to photoacoustic image formation or reconstruction.",
-    "why_include_cn": "直接涉及光声成像或重建方法。",
-    "sources": [
-      "https://pubmed.ncbi.nlm.nih.gov/43105727/",
-      "https://doi.org/10.1016/j.pacs.2026.100907"
-    ],
-    "primary_url": "https://doi.org/10.1016/j.pacs.2026.100907",
-    "year": 2026,
-    "venue_type": "journal",
-    "pdf_url": "",
-    "project_url": "",
-    "code_url": "",
-    "relevance": "core",
-    "download_note": "PDF not independently checked.",
-    "last_verified": "2026-12-07",
-    "curation_origin": "Manual-index-verification",
-    "verification": {
-      "mode": "manual-index-verification",
-      "confidence": 0.98,
-      "source": "PubMed",
-      "final_version_status": "published",
-      "track": "main"
-    }
-  },
-  {
-    "id": "wu2026-dynamic-kalman-photoacoustic",
-    "title": "Dynamic quantitative photoacoustic tomography under sparse sampling via residual-driven Kalman filter assisted reconstruction",
-    "authors": "Ye Wu; Wenxing Bai; Pengfei Zhang; Limin Zhang; Dongyuan Liu; Feng Gao",
-    "publication_date": "2026-10-03",
-    "venue": "Photoacoustics 52, 100893",
-    "venue_group": "Photoacoustics",
-    "doi": "10.1016/j.pacs.2026.100893",
-    "topics": [
-      "photoacoustic imaging",
-      "image reconstruction"
-    ],
-    "summary_en": "Residual-driven Kalman filtering for dynamic quantitative photoacoustic reconstruction under sparse sampling.",
-    "summary_cn": "利用残差驱动的卡尔曼滤波实现稀疏采样下的动态定量光声重建。",
-    "why_include_en": "Direct contribution to photoacoustic image formation or reconstruction.",
-    "why_include_cn": "直接涉及光声成像或重建方法。",
-    "sources": [
-      "https://pubmed.ncbi.nlm.nih.gov/42898425/",
-      "https://doi.org/10.1016/j.pacs.2026.100893"
-    ],
-    "primary_url": "https://doi.org/10.1016/j.pacs.2026.100893",
-    "year": 2026,
-    "venue_type": "journal",
-    "pdf_url": "",
-    "project_url": "",
-    "code_url": "",
-    "relevance": "core",
-    "download_note": "PDF not independently checked.",
-    "last_verified": "2026-12-07",
-    "curation_origin": "Manual-index-verification",
-    "verification": {
-      "mode": "manual-index-verification",
-      "confidence": 0.98,
-      "source": "PubMed",
-      "final_version_status": "published",
-      "track": "main"
-    }
-  },
-  {
-    "id": "suhonen2026-quantitative-photoacoustic-joint",
-    "title": "Quantitative photoacoustic tomography for simultaneous reconstruction of optical spectral parameters and speed of sound",
-    "authors": "Miika Suhonen; Felix Lucka; Aki Pulkkinen; Simon Arridge; Ben Cox; Tanja Tarvainen",
-    "publication_date": "2026-10-14",
-    "venue": "Biomedical Optics Express 17(11), 5711–5729",
-    "venue_group": "Biomedical Optics Express",
-    "doi": "10.1364/BOE.609998",
-    "topics": [
-      "photoacoustic imaging",
-      "inverse problems",
-      "joint optical-acoustic reconstruction"
-    ],
-    "summary_en": "Jointly estimates optical spectral parameters and sound speed using coupled light and acoustic propagation models and alternating gradient-based inversion; validated numerically.",
-    "summary_cn": "通过耦合光学与声学传播模型及交替梯度反演联合估计光谱参数和声速，采用数值仿真验证。",
-    "why_include_en": "Joint optical-acoustic inverse imaging with explicit physical modeling.",
-    "why_include_cn": "具有显式物理模型的声光联合逆成像。",
-    "sources": [
-      "https://pubmed.ncbi.nlm.nih.gov/43081234/",
-      "https://ir.cwi.nl/pub/36759/",
-      "https://doi.org/10.1364/BOE.609998"
-    ],
-    "primary_url": "https://doi.org/10.1364/BOE.609998",
-    "year": 2026,
-    "venue_type": "journal",
-    "pdf_url": "https://ir.cwi.nl/pub/36759/36759.pdf",
-    "project_url": "",
-    "code_url": "",
-    "relevance": "core",
-    "download_note": "Open final article available from institutional repository.",
-    "last_verified": "2026-12-02",
-    "curation_origin": "Manual-publisher-verification",
-    "verification": {
-      "mode": "manual-index-verification",
-      "confidence": 0.98,
-      "source": "PubMed and CWI final article",
-      "final_version_status": "version-of-record",
-      "track": "main"
-    }
-  },
-  {
-    "id": "englert2026-tir-optoacoustic",
-    "title": "Total Impulse Response Aware Image Formation and Reconstruction in Optoacoustic Microscopy",
-    "authors": "Ludwig Englert; Davide Di Giuseppe; María Begoña Rojas López; Bjarne Perleberg; Markus Seeger; Johannes Friedrich Kunz; Dominik Jüstel; Vasilis Ntziachristos",
-    "publication_date": "2026-11-10",
-    "venue": "Photoacoustics 52, 100905",
-    "venue_group": "Photoacoustics",
-    "doi": "10.1016/j.pacs.2026.100905",
-    "topics": [
-      "photoacoustic imaging",
-      "impulse response",
-      "computational reconstruction"
-    ],
-    "summary_en": "Models detector-dependent total impulse responses in optoacoustic microscopy and incorporates them into reconstruction to improve axial resolution and reduce artifacts.",
-    "summary_cn": "将探测器总冲激响应纳入光声显微重建，改善轴向分辨率并减少伪影。",
-    "why_include_en": "Experimental system-response modeling for acoustic inverse imaging.",
-    "why_include_cn": "声学逆成像中的实验系统响应建模。",
-    "sources": [
-      "https://pubmed.ncbi.nlm.nih.gov/43107111/",
-      "https://doi.org/10.1016/j.pacs.2026.100905"
-    ],
-    "primary_url": "https://pubmed.ncbi.nlm.nih.gov/43107111/",
-    "year": 2026,
-    "venue_type": "journal",
-    "pdf_url": "",
-    "project_url": "",
-    "code_url": "",
-    "relevance": "core",
-    "download_note": "See publisher or indexed article for access.",
-    "last_verified": "2026-12-02",
-    "curation_origin": "Manual-publisher-verification",
-    "verification": {
-      "mode": "manual-index-verification",
-      "confidence": 0.95,
-      "source": "Publisher and authoritative bibliographic index",
-      "final_version_status": "published-online",
-      "track": "main"
-    }
-  },
-  {
-    "id": "shen2026-spectral-slingbag",
-    "title": "Spectral-aware SlingBAG reconstruction for multispectral photoacoustic vascular composition imaging using sparse sensors",
-    "authors": "Yuai Shen; Haiyan Han; Zhixuan Wang; Jun Tong; Yuanhong Zhang; Zhiwen Zhang; Xi Yang",
-    "publication_date": "2026-11-16",
-    "venue": "Applied Optics 65(33), 11855–11869",
-    "venue_group": "Applied Optics",
-    "doi": "10.1364/AO.615604",
-    "topics": [
-      "photoacoustic imaging",
-      "sparse sensing",
-      "multispectral reconstruction"
-    ],
-    "summary_en": "Jointly reconstructs vascular components from sparse multispectral photoacoustic measurements using shared Gaussian primitives and spectral constraints; realistic experimental validation remains necessary.",
-    "summary_cn": "利用共享高斯基元与光谱约束，从稀疏多光谱光声测量联合重建血管成分，仍需真实实验验证。",
-    "why_include_en": "Sparse acoustic sensing and Gaussian-based inverse reconstruction.",
-    "why_include_cn": "稀疏声学感知与高斯基元逆重建。",
-    "sources": [
-      "https://opg.optica.org/ao/abstract.cfm?uri=ao-65-33-11855",
-      "https://pubmed.ncbi.nlm.nih.gov/43062919/"
-    ],
-    "primary_url": "https://opg.optica.org/ao/abstract.cfm?uri=ao-65-33-11855",
-    "year": 2026,
-    "venue_type": "journal",
-    "pdf_url": "",
-    "project_url": "",
-    "code_url": "",
-    "relevance": "core",
-    "download_note": "See publisher or indexed article for access.",
-    "last_verified": "2026-12-02",
-    "curation_origin": "Manual-publisher-verification",
-    "verification": {
-      "mode": "manual-index-verification",
-      "confidence": 0.95,
-      "source": "Publisher and authoritative bibliographic index",
-      "final_version_status": "published-online",
-      "track": "main"
-    }
-  },
-  {
-    "id": "wang2026-3d-adpat",
-    "title": "Three-dimensional aperture-driven photoacoustic tomography (3D-ADPAT)",
-    "authors": "Xuanhao Wang; Yang Xiao; Yuqi Wang; Xiali Gao; Yongdu Ruan; Xiaohui Yang; Yiyin Su; Dikui Zhou; Xiangdi Li; Yuqian Meng; Zhibo Xiao; Fan Meng; Ruofan Wang; Junhui Shi",
-    "publication_date": "2026-06-26",
-    "venue": "Science Advances 12(26), eaeb7362",
-    "venue_group": "Science family",
-    "doi": "10.1126/sciadv.aeb7362",
-    "primary_url": "https://www.science.org/doi/10.1126/sciadv.aeb7362",
-    "topics": [
-      "photoacoustic imaging",
-      "aperture design",
-      "3D reconstruction"
-    ],
-    "summary_en": "Combines a high-numerical-aperture ultrasonic detector with phase-inverted focusing-equivalent reconstruction for volumetric photoacoustic tomography.",
-    "summary_cn": "结合高数值孔径超声探测器与相位反转等效聚焦重建，实现三维光声层析成像。",
-    "why_include_en": "Joint acoustic aperture and computational reconstruction design.",
-    "why_include_cn": "联合设计声学孔径与计算重建算法。",
-    "sources": [
-      "https://pubmed.ncbi.nlm.nih.gov/42361176/",
-      "https://www.nature.com/nature-index/article/10.1126/sciadv.aeb7362"
-    ],
-    "year": 2026,
-    "venue_type": "journal",
-    "pdf_url": "",
-    "project_url": "",
-    "code_url": "",
-    "relevance": "core",
-    "download_note": "See publisher or indexed article for access.",
-    "last_verified": "2026-11-30",
-    "curation_origin": "Manual-publisher-verification",
-    "verification": {
-      "mode": "manual-index-verification",
-      "confidence": 0.95,
-      "source": "Publisher and authoritative bibliographic index",
-      "final_version_status": "published-online",
-      "track": "main"
-    }
-  },
-  {
-    "id": "liu2026-zs-psnn",
-    "title": "Zero-shot physics-supervised neural network for data-free photoacoustic tomography reconstruction",
-    "authors": "Qi Liu; Shengyu Fang; Ziqian Feng; Hengrong Lan; Fei Gao; Siyu Liu",
-    "publication_date": "2026-10-14",
-    "venue": "Applied Physics Letters 129, 153701",
-    "venue_group": "Applied Physics Letters",
-    "doi": "10.1063/5.0353516",
-    "primary_url": "https://doi.org/10.1063/5.0353516",
-    "topics": [
-      "photoacoustic imaging",
-      "physics-supervised reconstruction",
-      "zero-shot learning"
-    ],
-    "summary_en": "Optimizes a neural reconstruction from one scan using a differentiable acoustic system matrix without external paired training data.",
-    "summary_cn": "利用可微声学系统矩阵，从单次测量优化神经网络重建，无需外部配对训练数据。",
-    "why_include_en": "Physics-constrained computational acoustic inverse imaging.",
-    "why_include_cn": "物理约束的计算声学逆成像。",
-    "sources": [
-      "https://doi.org/10.1063/5.0353516",
-      "https://pubs.aip.org/aip/apl/issue/129/15"
-    ],
-    "year": 2026,
-    "venue_type": "journal",
-    "pdf_url": "",
-    "project_url": "",
-    "code_url": "",
-    "relevance": "core",
-    "download_note": "See publisher or indexed article for access.",
-    "last_verified": "2026-11-30",
-    "curation_origin": "Manual-publisher-verification",
-    "verification": {
-      "mode": "manual-index-verification",
-      "confidence": 0.95,
-      "source": "Publisher and authoritative bibliographic index",
-      "final_version_status": "published-online",
-      "track": "main"
-    }
-  },
-  {
-    "id": "hogan2026-polarimetric-acoustic-detection",
-    "title": "Optical Detection of Ensonified Capillary-Gravity Waves Using Polarimetric Imaging",
-    "authors": "Lindsay Hogan; Kaustubha Raghukumar; Frank Spada; Grace Chang; Christopher Zappa",
-    "year": 2026,
-    "publication_date": "2026-08-26",
-    "venue": "IEEE Transactions on Geoscience and Remote Sensing 64, 4212410",
-    "venue_group": "IEEE TGRS",
-    "venue_type": "journal",
-    "doi": "10.1109/TGRS.2026.3727866",
-    "primary_url": "https://ieeexplore.ieee.org/abstract/document/11667703",
-    "pdf_url": "",
-    "project_url": "",
-    "code_url": "",
-    "topics": [
-      "acoustic-optical imaging",
-      "polarimetric imaging",
-      "underwater acoustics",
-      "surface waves"
-    ],
-    "relevance": "core",
-    "summary_en": "Polarimetric imaging measures water-surface slopes induced by submerged acoustic sources in field experiments.",
-    "summary_cn": "利用偏振成像测量水下声源激发的水面波动，并开展现场实验。",
-    "why_include_en": "Direct optical sensing of acoustically induced surface motion across the air-water interface.",
-    "why_include_cn": "通过光学观测跨越水气界面的声致表面运动，与声光联合感知直接相关。",
-    "download_note": "Publisher page provides access information.",
-    "sources": [
-      "https://ieeexplore.ieee.org/abstract/document/11667703",
-      "https://www.booksci.cn/literature/148821388.htm",
-      "https://2022.oceanopticsconference.org/poster-hogan/"
-    ],
-    "last_verified": "2026-11-30",
-    "curation_origin": "Manual-publisher-verification",
-    "verification": {
-      "mode": "manual-index-verification",
-      "confidence": 0.9,
-      "source": "IEEE Xplore and bibliographic index",
-      "final_version_status": "published-online",
-      "track": "main"
-    }
-  },
-  {
     "id": "cheong2026-hadamard-encoded-acoustoelectric-imaging",
     "title": "Hadamard-encoded synthetic beamforming for high frame rate acoustoelectric current source imaging",
     "authors": "YeonJoon Cheong; Jinbum Kang; Nadia Abu Farha; Margaret Miles Allard; Kunal Sharma; Parker Jai-Carver Harris; Russell S. Witte; Matthew O'Donnell",
@@ -394,6 +43,196 @@
     }
   },
   {
+    "id": "khishkhah2026-patbox",
+    "title": "PATBox for reproducible benchmarking of photoacoustic reconstruction",
+    "authors": "Bahareh Khishkhah; Parsa Shahidi; M. Reza Rahimi Tabar",
+    "year": 2026,
+    "publication_date": "2026-11-22",
+    "venue": "Scientific Reports",
+    "venue_group": "Scientific Reports",
+    "venue_type": "journal",
+    "doi": "10.1038/s41598-026-80577-z",
+    "primary_url": "https://www.nature.com/articles/s41598-026-80577-z",
+    "pdf_url": "https://www.nature.com/articles/s41598-026-80577-z_reference.pdf",
+    "project_url": "",
+    "code_url": "",
+    "topics": [
+      "photoacoustic imaging",
+      "computed tomography",
+      "reconstruction benchmarking"
+    ],
+    "relevance": "core",
+    "summary_en": "MATLAB benchmarking framework for photoacoustic reconstruction using controlled simulated acquisitions and standardized evaluation.",
+    "summary_cn": "基于 MATLAB 的光声重建评测框架，使用受控仿真采集和统一评价指标。",
+    "why_include_en": "Directly relevant to reproducible comparison of photoacoustic inverse imaging methods; validation is simulation-only.",
+    "why_include_cn": "直接关联光声逆成像方法的可复现比较；验证仅基于仿真。",
+    "download_note": "Publisher-hosted peer-reviewed article in press; final version of record pending.",
+    "sources": [
+      "https://www.nature.com/articles/s41598-026-80577-z"
+    ],
+    "last_verified": "2026-11-28",
+    "curation_origin": "manual-publisher-verified",
+    "verification": {
+      "mode": "manual-publisher-verification",
+      "confidence": 0.99,
+      "source": "Scientific Reports",
+      "final_version_status": "accepted-article-in-press",
+      "track": "main"
+    }
+  },
+  {
+    "id": "song2026-quadrant-ring-photoacoustic",
+    "title": "Channel-scalable quadrant-interleaved ring-array photoacoustic tomography enables sound-speed-adaptive whole-body imaging of native and transplanted organs",
+    "authors": "Shen Song; Wuqi Zhou; Hao Lin; Bingqian Yang; Yuehao Liu; Maoyuan Xu; Yikai Chen; Zhigao Yi; Hengte Ke; Huabing Chen; Qiaofeng Jin; Yachao Zhang",
+    "publication_date": "2026-11-18",
+    "venue": "Photoacoustics 52, 100909",
+    "venue_group": "Photoacoustics",
+    "doi": "10.1016/j.pacs.2026.100909",
+    "topics": [
+      "photoacoustic imaging",
+      "image reconstruction"
+    ],
+    "summary_en": "Ring-array photoacoustic tomography with scalable channel architecture and sound-speed-adaptive whole-body imaging.",
+    "summary_cn": "采用可扩展通道的环形阵列光声断层成像，实现声速自适应全身成像。",
+    "why_include_en": "Direct contribution to photoacoustic image formation or reconstruction.",
+    "why_include_cn": "直接涉及光声成像或重建方法。",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/43107093/",
+      "https://doi.org/10.1016/j.pacs.2026.100909"
+    ],
+    "primary_url": "https://doi.org/10.1016/j.pacs.2026.100909",
+    "year": 2026,
+    "venue_type": "journal",
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "relevance": "core",
+    "download_note": "PDF not independently checked.",
+    "last_verified": "2026-12-07",
+    "curation_origin": "Manual-index-verification",
+    "verification": {
+      "mode": "manual-index-verification",
+      "confidence": 0.98,
+      "source": "PubMed",
+      "final_version_status": "published",
+      "track": "main"
+    }
+  },
+  {
+    "title": "A Robust Physics-Informed Implicit Neural Representation for Speed-of-Sound Image Reconstruction in USCT",
+    "authors": "Zesong Wang; Weicheng Yan; Zaituo Li; Xiaolu Zeng; Chao Cai; Mingyue Ding; Ming Yuchi; Wu Qiu",
+    "venue": "IEEE Transactions on Medical Imaging",
+    "venue_group": "IEEE Transactions on Medical Imaging",
+    "venue_type": "journal",
+    "year": 2026,
+    "publication_date": "2026-11-17",
+    "doi": "10.1109/TMI.2026.3754844",
+    "primary_url": "https://pubmed.ncbi.nlm.nih.gov/43043730/",
+    "topics": [
+      "ultrasound computed tomography",
+      "implicit neural representation"
+    ],
+    "relevance": "core",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/43043730/"
+    ],
+    "id": "wang2026-physics-informed-usct-inr",
+    "summary_en": "Physics-informed implicit neural representation for reconstructing speed-of-sound maps in ultrasound computed tomography.",
+    "summary_cn": "利用物理约束隐式神经表示重建超声层析声速图。",
+    "why_include_en": "Directly relevant to physics-based acoustic inverse imaging.",
+    "why_include_cn": "直接关联物理约束声学逆成像。",
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "download_note": "Ahead of print; metadata verified in PubMed.",
+    "last_verified": "2026-11-29",
+    "curation_origin": "manual-publisher-verified",
+    "verification": {
+      "mode": "manual-index-verification",
+      "confidence": 0.98,
+      "source": "PubMed",
+      "final_version_status": "ahead-of-print",
+      "track": "main"
+    }
+  },
+  {
+    "id": "shen2026-spectral-slingbag",
+    "title": "Spectral-aware SlingBAG reconstruction for multispectral photoacoustic vascular composition imaging using sparse sensors",
+    "authors": "Yuai Shen; Haiyan Han; Zhixuan Wang; Jun Tong; Yuanhong Zhang; Zhiwen Zhang; Xi Yang",
+    "publication_date": "2026-11-16",
+    "venue": "Applied Optics 65(33), 11855–11869",
+    "venue_group": "Applied Optics",
+    "doi": "10.1364/AO.615604",
+    "topics": [
+      "photoacoustic imaging",
+      "sparse sensing",
+      "multispectral reconstruction"
+    ],
+    "summary_en": "Jointly reconstructs vascular components from sparse multispectral photoacoustic measurements using shared Gaussian primitives and spectral constraints; realistic experimental validation remains necessary.",
+    "summary_cn": "利用共享高斯基元与光谱约束，从稀疏多光谱光声测量联合重建血管成分，仍需真实实验验证。",
+    "why_include_en": "Sparse acoustic sensing and Gaussian-based inverse reconstruction.",
+    "why_include_cn": "稀疏声学感知与高斯基元逆重建。",
+    "sources": [
+      "https://opg.optica.org/ao/abstract.cfm?uri=ao-65-33-11855",
+      "https://pubmed.ncbi.nlm.nih.gov/43062919/"
+    ],
+    "primary_url": "https://opg.optica.org/ao/abstract.cfm?uri=ao-65-33-11855",
+    "year": 2026,
+    "venue_type": "journal",
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "relevance": "core",
+    "download_note": "See publisher or indexed article for access.",
+    "last_verified": "2026-12-02",
+    "curation_origin": "Manual-publisher-verification",
+    "verification": {
+      "mode": "manual-index-verification",
+      "confidence": 0.95,
+      "source": "Publisher and authoritative bibliographic index",
+      "final_version_status": "published-online",
+      "track": "main"
+    }
+  },
+  {
+    "id": "zhou2026-transcranial-aberration",
+    "title": "Adaptive correction method for transcranial photoacoustic images by localized aberration mapping",
+    "authors": "Tianhua Zhou; Junyi Wang; Xin Liu; Dean Ta",
+    "publication_date": "2026-11-13",
+    "venue": "Photoacoustics 52, 100907",
+    "venue_group": "Photoacoustics",
+    "doi": "10.1016/j.pacs.2026.100907",
+    "topics": [
+      "photoacoustic imaging",
+      "image reconstruction"
+    ],
+    "summary_en": "Localized aberration mapping for adaptive correction of transcranial photoacoustic images.",
+    "summary_cn": "利用局部像差映射自适应校正经颅光声图像。",
+    "why_include_en": "Direct contribution to photoacoustic image formation or reconstruction.",
+    "why_include_cn": "直接涉及光声成像或重建方法。",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/43105727/",
+      "https://doi.org/10.1016/j.pacs.2026.100907"
+    ],
+    "primary_url": "https://doi.org/10.1016/j.pacs.2026.100907",
+    "year": 2026,
+    "venue_type": "journal",
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "relevance": "core",
+    "download_note": "PDF not independently checked.",
+    "last_verified": "2026-12-07",
+    "curation_origin": "Manual-index-verification",
+    "verification": {
+      "mode": "manual-index-verification",
+      "confidence": 0.98,
+      "source": "PubMed",
+      "final_version_status": "published",
+      "track": "main"
+    }
+  },
+  {
     "id": "2026-iout-enabled-multi-auv-network-architecture-with-edge-intelligence-and-mult-3e683f71e9b6",
     "title": "IoUT-enabled multi-AUV network architecture with edge intelligence and multi-sensor fusion for autonomous hydrographic surveying in dynamic underwater environments",
     "authors": "Faisal M. Alsaaq",
@@ -426,6 +265,84 @@
       "confidence": 0.9,
       "source": "OpenAlex cited-by",
       "final_version_status": "not-needed",
+      "track": "main"
+    }
+  },
+  {
+    "id": "englert2026-tir-optoacoustic",
+    "title": "Total Impulse Response Aware Image Formation and Reconstruction in Optoacoustic Microscopy",
+    "authors": "Ludwig Englert; Davide Di Giuseppe; María Begoña Rojas López; Bjarne Perleberg; Markus Seeger; Johannes Friedrich Kunz; Dominik Jüstel; Vasilis Ntziachristos",
+    "publication_date": "2026-11-10",
+    "venue": "Photoacoustics 52, 100905",
+    "venue_group": "Photoacoustics",
+    "doi": "10.1016/j.pacs.2026.100905",
+    "topics": [
+      "photoacoustic imaging",
+      "impulse response",
+      "computational reconstruction"
+    ],
+    "summary_en": "Models detector-dependent total impulse responses in optoacoustic microscopy and incorporates them into reconstruction to improve axial resolution and reduce artifacts.",
+    "summary_cn": "将探测器总冲激响应纳入光声显微重建，改善轴向分辨率并减少伪影。",
+    "why_include_en": "Experimental system-response modeling for acoustic inverse imaging.",
+    "why_include_cn": "声学逆成像中的实验系统响应建模。",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/43107111/",
+      "https://doi.org/10.1016/j.pacs.2026.100905"
+    ],
+    "primary_url": "https://pubmed.ncbi.nlm.nih.gov/43107111/",
+    "year": 2026,
+    "venue_type": "journal",
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "relevance": "core",
+    "download_note": "See publisher or indexed article for access.",
+    "last_verified": "2026-12-02",
+    "curation_origin": "Manual-publisher-verification",
+    "verification": {
+      "mode": "manual-index-verification",
+      "confidence": 0.95,
+      "source": "Publisher and authoritative bibliographic index",
+      "final_version_status": "published-online",
+      "track": "main"
+    }
+  },
+  {
+    "id": "li2026-spectral-photoacoustic-imaging",
+    "title": "Uncovering hidden structural and mechanical contrast via spectral photoacoustic imaging",
+    "authors": "Ang Li; Junxiang Zhao; Hongki Lee; Zhaowei Liu",
+    "year": 2026,
+    "publication_date": "2026-10-30",
+    "venue": "Optics Express 34(22), 42955–42964",
+    "venue_group": "Optics Express",
+    "venue_type": "journal",
+    "doi": "10.1364/OE.614751",
+    "primary_url": "https://doi.org/10.1364/OE.614751",
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "topics": [
+      "photoacoustic imaging",
+      "spectral imaging",
+      "material characterization"
+    ],
+    "relevance": "core",
+    "summary_en": "Broadband acoustic spectra and spatial modal patterns reveal hidden structural and mechanical contrast.",
+    "summary_cn": "利用宽带声谱和空间模态揭示隐藏结构与力学对比。",
+    "why_include_en": "Direct computational photoacoustic imaging contribution.",
+    "why_include_cn": "直接相关的计算光声成像研究。",
+    "download_note": "Published journal article; online date from PubMed.",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/42972834/",
+      "https://doi.org/10.1364/OE.614751"
+    ],
+    "last_verified": "2026-11-29",
+    "curation_origin": "manual-index-verified",
+    "verification": {
+      "mode": "manual-index-verification",
+      "confidence": 0.98,
+      "source": "PubMed",
+      "final_version_status": "published",
       "track": "main"
     }
   },
@@ -555,6 +472,85 @@
     }
   },
   {
+    "id": "suhonen2026-quantitative-photoacoustic-joint",
+    "title": "Quantitative photoacoustic tomography for simultaneous reconstruction of optical spectral parameters and speed of sound",
+    "authors": "Miika Suhonen; Felix Lucka; Aki Pulkkinen; Simon Arridge; Ben Cox; Tanja Tarvainen",
+    "publication_date": "2026-10-14",
+    "venue": "Biomedical Optics Express 17(11), 5711–5729",
+    "venue_group": "Biomedical Optics Express",
+    "doi": "10.1364/BOE.609998",
+    "topics": [
+      "photoacoustic imaging",
+      "inverse problems",
+      "joint optical-acoustic reconstruction"
+    ],
+    "summary_en": "Jointly estimates optical spectral parameters and sound speed using coupled light and acoustic propagation models and alternating gradient-based inversion; validated numerically.",
+    "summary_cn": "通过耦合光学与声学传播模型及交替梯度反演联合估计光谱参数和声速，采用数值仿真验证。",
+    "why_include_en": "Joint optical-acoustic inverse imaging with explicit physical modeling.",
+    "why_include_cn": "具有显式物理模型的声光联合逆成像。",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/43081234/",
+      "https://ir.cwi.nl/pub/36759/",
+      "https://doi.org/10.1364/BOE.609998"
+    ],
+    "primary_url": "https://doi.org/10.1364/BOE.609998",
+    "year": 2026,
+    "venue_type": "journal",
+    "pdf_url": "https://ir.cwi.nl/pub/36759/36759.pdf",
+    "project_url": "",
+    "code_url": "",
+    "relevance": "core",
+    "download_note": "Open final article available from institutional repository.",
+    "last_verified": "2026-12-02",
+    "curation_origin": "Manual-publisher-verification",
+    "verification": {
+      "mode": "manual-index-verification",
+      "confidence": 0.98,
+      "source": "PubMed and CWI final article",
+      "final_version_status": "version-of-record",
+      "track": "main"
+    }
+  },
+  {
+    "id": "liu2026-zs-psnn",
+    "title": "Zero-shot physics-supervised neural network for data-free photoacoustic tomography reconstruction",
+    "authors": "Qi Liu; Shengyu Fang; Ziqian Feng; Hengrong Lan; Fei Gao; Siyu Liu",
+    "publication_date": "2026-10-14",
+    "venue": "Applied Physics Letters 129, 153701",
+    "venue_group": "Applied Physics Letters",
+    "doi": "10.1063/5.0353516",
+    "primary_url": "https://doi.org/10.1063/5.0353516",
+    "topics": [
+      "photoacoustic imaging",
+      "physics-supervised reconstruction",
+      "zero-shot learning"
+    ],
+    "summary_en": "Optimizes a neural reconstruction from one scan using a differentiable acoustic system matrix without external paired training data.",
+    "summary_cn": "利用可微声学系统矩阵，从单次测量优化神经网络重建，无需外部配对训练数据。",
+    "why_include_en": "Physics-constrained computational acoustic inverse imaging.",
+    "why_include_cn": "物理约束的计算声学逆成像。",
+    "sources": [
+      "https://doi.org/10.1063/5.0353516",
+      "https://pubs.aip.org/aip/apl/issue/129/15"
+    ],
+    "year": 2026,
+    "venue_type": "journal",
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "relevance": "core",
+    "download_note": "See publisher or indexed article for access.",
+    "last_verified": "2026-11-30",
+    "curation_origin": "Manual-publisher-verification",
+    "verification": {
+      "mode": "manual-index-verification",
+      "confidence": 0.95,
+      "source": "Publisher and authoritative bibliographic index",
+      "final_version_status": "published-online",
+      "track": "main"
+    }
+  },
+  {
     "id": "biosensbioelectron2026-fap-triggered-pa-probe-pancreatic-tumor",
     "title": "Fibroblast activation protein-α-triggered photoacoustic signal \"on\" for pancreatic tumor imaging",
     "authors": "Runqun Tang; Ziyi Zhang; Liangxi Zhu; Hai-Dong Xu; Tianyi Zhang; Yang Yang; Wenjun Zhan; Sisi Zhou; Gaolin Liang",
@@ -593,6 +589,45 @@
       "confidence": 0.99,
       "source": "PubMed / Elsevier DOI record",
       "final_version_status": "published online ahead of print",
+      "track": "main"
+    }
+  },
+  {
+    "id": "sun2026-acoustic-coherence-pam",
+    "title": "Acoustic coherence-aware oriented 3D photoacoustic microscopy super-resolution with noise-suppression",
+    "authors": "Yuchen Sun; Baoguo Lu; Tianxiang Zuo; Jie Yuan; Chao Tao; Xiaojun Liu",
+    "year": 2026,
+    "publication_date": "2026-10-13",
+    "venue": "Optics Express 34(21), 40067–40082",
+    "venue_group": "Optics Express",
+    "venue_type": "journal",
+    "doi": "10.1364/OE.615361",
+    "primary_url": "https://doi.org/10.1364/OE.615361",
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "topics": [
+      "photoacoustic imaging",
+      "3D reconstruction",
+      "super-resolution"
+    ],
+    "relevance": "core",
+    "summary_en": "ACORNet reconstructs raw 3D photoacoustic data using axial acoustic coherence for super-resolution and denoising.",
+    "summary_cn": "ACORNet利用轴向声学相干性对原始三维光声数据进行超分辨率重建和降噪。",
+    "why_include_en": "Direct computational photoacoustic imaging contribution.",
+    "why_include_cn": "直接相关的计算光声成像研究。",
+    "download_note": "Published journal article; online date from PubMed.",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/42963689/",
+      "https://doi.org/10.1364/OE.615361"
+    ],
+    "last_verified": "2026-11-29",
+    "curation_origin": "manual-index-verified",
+    "verification": {
+      "mode": "manual-index-verification",
+      "confidence": 0.98,
+      "source": "PubMed",
+      "final_version_status": "published",
       "track": "main"
     }
   },
@@ -801,6 +836,44 @@
       "mode": "manual-authoritative-source",
       "confidence": 0.99,
       "source": "Optica Publishing Group issue record / PubMed",
+      "final_version_status": "published",
+      "track": "main"
+    }
+  },
+  {
+    "id": "wu2026-dynamic-kalman-photoacoustic",
+    "title": "Dynamic quantitative photoacoustic tomography under sparse sampling via residual-driven Kalman filter assisted reconstruction",
+    "authors": "Ye Wu; Wenxing Bai; Pengfei Zhang; Limin Zhang; Dongyuan Liu; Feng Gao",
+    "publication_date": "2026-10-03",
+    "venue": "Photoacoustics 52, 100893",
+    "venue_group": "Photoacoustics",
+    "doi": "10.1016/j.pacs.2026.100893",
+    "topics": [
+      "photoacoustic imaging",
+      "image reconstruction"
+    ],
+    "summary_en": "Residual-driven Kalman filtering for dynamic quantitative photoacoustic reconstruction under sparse sampling.",
+    "summary_cn": "利用残差驱动的卡尔曼滤波实现稀疏采样下的动态定量光声重建。",
+    "why_include_en": "Direct contribution to photoacoustic image formation or reconstruction.",
+    "why_include_cn": "直接涉及光声成像或重建方法。",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/42898425/",
+      "https://doi.org/10.1016/j.pacs.2026.100893"
+    ],
+    "primary_url": "https://doi.org/10.1016/j.pacs.2026.100893",
+    "year": 2026,
+    "venue_type": "journal",
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "relevance": "core",
+    "download_note": "PDF not independently checked.",
+    "last_verified": "2026-12-07",
+    "curation_origin": "Manual-index-verification",
+    "verification": {
+      "mode": "manual-index-verification",
+      "confidence": 0.98,
+      "source": "PubMed",
       "final_version_status": "published",
       "track": "main"
     }
@@ -1173,6 +1246,44 @@
     }
   },
   {
+    "title": "Design and implementation of a novel high-efficiency ultrasonic 3D synthetic data generation framework",
+    "authors": "Cihun-Siyong Gong; Guo-Wei Hong; Hao-Li Liu; Chi-Cheng Fu",
+    "venue": "npj Acoustics",
+    "venue_group": "npj Acoustics",
+    "venue_type": "journal",
+    "year": 2026,
+    "publication_date": "2026-09-15",
+    "doi": "10.1038/s44384-026-00075-4",
+    "primary_url": "https://www.nature.com/articles/s44384-026-00075-4",
+    "topics": [
+      "air-coupled ultrasound",
+      "acoustic simulation",
+      "physics-informed neural operator"
+    ],
+    "relevance": "related",
+    "sources": [
+      "https://www.nature.com/articles/s44384-026-00075-4"
+    ],
+    "id": "gong2026-ultrasonic-3d-pino",
+    "summary_en": "Physics-informed neural operator framework for rapid three-dimensional ultrasonic simulation and synthetic data generation.",
+    "summary_cn": "基于物理约束神经算子的三维超声快速仿真与合成数据生成框架。",
+    "why_include_en": "Useful for acoustic forward modeling and synthetic training data; not an inverse imaging method.",
+    "why_include_cn": "适用于声学前向建模和训练数据生成，并非逆成像方法。",
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "download_note": "Published version of record; forward simulation rather than inverse imaging.",
+    "last_verified": "2026-11-29",
+    "curation_origin": "manual-publisher-verified",
+    "verification": {
+      "mode": "manual-publisher-verification",
+      "confidence": 0.98,
+      "source": "npj Acoustics",
+      "final_version_status": "version-of-record",
+      "track": "main"
+    }
+  },
+  {
     "id": "photoacoustics2026-robot-assisted-wide-amplitude-oscillatory-pat",
     "title": "Robot-assisted wide-amplitude oscillatory photoacoustic scanning for three-dimensional human peripheral vascular imaging: A preliminary feasibility study",
     "authors": "Yongjian Zhao; Li Shen; Hengrong Lan; Yanting Liang; Fei Gao; Nanguang Chen",
@@ -1508,6 +1619,47 @@
     }
   },
   {
+    "id": "hogan2026-polarimetric-acoustic-detection",
+    "title": "Optical Detection of Ensonified Capillary-Gravity Waves Using Polarimetric Imaging",
+    "authors": "Lindsay Hogan; Kaustubha Raghukumar; Frank Spada; Grace Chang; Christopher Zappa",
+    "year": 2026,
+    "publication_date": "2026-08-26",
+    "venue": "IEEE Transactions on Geoscience and Remote Sensing 64, 4212410",
+    "venue_group": "IEEE TGRS",
+    "venue_type": "journal",
+    "doi": "10.1109/TGRS.2026.3727866",
+    "primary_url": "https://ieeexplore.ieee.org/abstract/document/11667703",
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "topics": [
+      "acoustic-optical imaging",
+      "polarimetric imaging",
+      "underwater acoustics",
+      "surface waves"
+    ],
+    "relevance": "core",
+    "summary_en": "Polarimetric imaging measures water-surface slopes induced by submerged acoustic sources in field experiments.",
+    "summary_cn": "利用偏振成像测量水下声源激发的水面波动，并开展现场实验。",
+    "why_include_en": "Direct optical sensing of acoustically induced surface motion across the air-water interface.",
+    "why_include_cn": "通过光学观测跨越水气界面的声致表面运动，与声光联合感知直接相关。",
+    "download_note": "Publisher page provides access information.",
+    "sources": [
+      "https://ieeexplore.ieee.org/abstract/document/11667703",
+      "https://www.booksci.cn/literature/148821388.htm",
+      "https://2022.oceanopticsconference.org/poster-hogan/"
+    ],
+    "last_verified": "2026-11-30",
+    "curation_origin": "Manual-publisher-verification",
+    "verification": {
+      "mode": "manual-index-verification",
+      "confidence": 0.9,
+      "source": "IEEE Xplore and bibliographic index",
+      "final_version_status": "published-online",
+      "track": "main"
+    }
+  },
+  {
     "id": "2026-performance-evaluation-of-yolo-models-for-target-detection-from-ocean-sides-3bfd17ec88a3",
     "title": "Performance evaluation of YOLO models for target detection from ocean sidescan sonar imagery",
     "authors": "Dandan Liu; Hao Chen; Jiajie Chen; Yuxiang Ding; Jiahua Zhu",
@@ -1711,6 +1863,52 @@
     }
   },
   {
+    "id": "elsevier-ultrasonics-2026-108241-lsms-net-porous-photoacoustic",
+    "title": "LSMS-Net: Resolving multiple scattering via physics-constrained deep learning for photoacoustic imaging in porous media",
+    "authors": "Wenyi Xu; Renzhe Bi; Weiya Xie; Lifang Jin; Malini Olivo; Shengsong Huang; Ya Gao; Qian Cheng",
+    "year": 2026,
+    "publication_date": "2026-07-22",
+    "venue": "Ultrasonics 168, 108241",
+    "venue_group": "Ultrasonics",
+    "venue_type": "journal",
+    "doi": "10.1016/j.ultras.2026.108241",
+    "primary_url": "https://doi.org/10.1016/j.ultras.2026.108241",
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "topics": [
+      "photoacoustic imaging",
+      "photoacoustic reconstruction",
+      "multiple scattering",
+      "porous media",
+      "physics-constrained deep learning",
+      "layer stripping",
+      "wavefront distortion correction",
+      "spectral consistency",
+      "bone imaging"
+    ],
+    "relevance": "core",
+    "summary_en": "Physics-constrained layer-stripping reconstruction compensates multiple scattering, reverberation, wavefront distortion and attenuation in porous media; evaluated in simulations and phantoms.",
+    "summary_cn": "利用物理约束逐层重建补偿多孔介质中的多重散射、混响、波前畸变及衰减，并通过仿真和体模验证。",
+    "why_include_en": "Direct contribution to photoacoustic inverse imaging in heterogeneous media.",
+    "why_include_cn": "直接涉及非均匀介质中的光声逆成像。",
+    "download_note": "Published in December 2026 issue; online July 22. PDF not independently checked.",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/42526395/",
+      "https://www.sciencedirect.com/science/article/pii/S0041624X26002933",
+      "https://doi.org/10.1016/j.ultras.2026.108241"
+    ],
+    "last_verified": "2026-12-07",
+    "curation_origin": "manual-candidate-promotion",
+    "verification": {
+      "mode": "manual-index-verification",
+      "confidence": 0.98,
+      "source": "PubMed",
+      "final_version_status": "published",
+      "track": "main"
+    }
+  },
+  {
     "id": "doi10-1039-d6mh00773b-high-fidelity-cross-media-acoustic-holography",
     "title": "High-fidelity cross-media acoustic holography through a passive meta-projector with synergistic amplitude-phase control",
     "authors": "Yifan Song; Yang Tan; Jingjing Liu; Bin Liang; Jianchun Cheng",
@@ -1876,6 +2074,85 @@
       "confidence": 0.9,
       "source": "Manual-Elsevier-DOI-seed",
       "final_version_status": "manual-doi-metadata-pending",
+      "track": "main"
+    }
+  },
+  {
+    "id": "hayashi2026-underwater-laser-ultrasound-profiling",
+    "title": "Underwater surface profiling using laser generated ultrasound",
+    "authors": "Takahiro Hayashi; Wakana Matsumoto; Naoki Mori; Francesco Simonetti",
+    "year": 2026,
+    "publication_date": "2026-07-04",
+    "venue": "Ultrasonics 168, 108203",
+    "venue_group": "Ultrasonics",
+    "venue_type": "journal",
+    "doi": "10.1016/j.ultras.2026.108203",
+    "primary_url": "https://doi.org/10.1016/j.ultras.2026.108203",
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "topics": [
+      "acoustic-optical imaging",
+      "underwater imaging",
+      "laser ultrasound",
+      "surface reconstruction"
+    ],
+    "relevance": "core",
+    "summary_en": "Scanned laser excitation and ultrasonic array detection reconstruct underwater surface geometry; alignment of element-wise images estimates array position.",
+    "summary_cn": "通过扫描激光激励与超声阵列接收重建水下表面几何，并利用各阵元重建图像的配准估计阵列位置。",
+    "why_include_en": "Direct optical-acoustic hybrid geometric imaging with experimental validation.",
+    "why_include_cn": "直接关联光声混合几何成像，并具有实验验证。",
+    "download_note": "Online publication July 4; December 2026 issue according to PubMed.",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/42456443/",
+      "https://cir.nii.ac.jp/crid/2120309206624058880"
+    ],
+    "last_verified": "2026-11-29",
+    "curation_origin": "manual-index-verified",
+    "verification": {
+      "mode": "manual-index-verification",
+      "confidence": 0.98,
+      "source": "PubMed and CiNii",
+      "final_version_status": "published-online",
+      "track": "main"
+    }
+  },
+  {
+    "id": "wang2026-3d-adpat",
+    "title": "Three-dimensional aperture-driven photoacoustic tomography (3D-ADPAT)",
+    "authors": "Xuanhao Wang; Yang Xiao; Yuqi Wang; Xiali Gao; Yongdu Ruan; Xiaohui Yang; Yiyin Su; Dikui Zhou; Xiangdi Li; Yuqian Meng; Zhibo Xiao; Fan Meng; Ruofan Wang; Junhui Shi",
+    "publication_date": "2026-06-26",
+    "venue": "Science Advances 12(26), eaeb7362",
+    "venue_group": "Science family",
+    "doi": "10.1126/sciadv.aeb7362",
+    "primary_url": "https://www.science.org/doi/10.1126/sciadv.aeb7362",
+    "topics": [
+      "photoacoustic imaging",
+      "aperture design",
+      "3D reconstruction"
+    ],
+    "summary_en": "Combines a high-numerical-aperture ultrasonic detector with phase-inverted focusing-equivalent reconstruction for volumetric photoacoustic tomography.",
+    "summary_cn": "结合高数值孔径超声探测器与相位反转等效聚焦重建，实现三维光声层析成像。",
+    "why_include_en": "Joint acoustic aperture and computational reconstruction design.",
+    "why_include_cn": "联合设计声学孔径与计算重建算法。",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/42361176/",
+      "https://www.nature.com/nature-index/article/10.1126/sciadv.aeb7362"
+    ],
+    "year": 2026,
+    "venue_type": "journal",
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "relevance": "core",
+    "download_note": "See publisher or indexed article for access.",
+    "last_verified": "2026-11-30",
+    "curation_origin": "Manual-publisher-verification",
+    "verification": {
+      "mode": "manual-index-verification",
+      "confidence": 0.95,
+      "source": "Publisher and authoritative bibliographic index",
+      "final_version_status": "published-online",
       "track": "main"
     }
   },
@@ -4812,236 +5089,5 @@
       "https://graphics.stanford.edu/papers/soundnlos/"
     ],
     "last_verified": "2026-06-25"
-  },
-  {
-    "id": "khishkhah2026-patbox",
-    "title": "PATBox for reproducible benchmarking of photoacoustic reconstruction",
-    "authors": "Bahareh Khishkhah; Parsa Shahidi; M. Reza Rahimi Tabar",
-    "year": 2026,
-    "publication_date": "2026-11-22",
-    "venue": "Scientific Reports",
-    "venue_group": "Scientific Reports",
-    "venue_type": "journal",
-    "doi": "10.1038/s41598-026-80577-z",
-    "primary_url": "https://www.nature.com/articles/s41598-026-80577-z",
-    "pdf_url": "https://www.nature.com/articles/s41598-026-80577-z_reference.pdf",
-    "project_url": "",
-    "code_url": "",
-    "topics": [
-      "photoacoustic imaging",
-      "computed tomography",
-      "reconstruction benchmarking"
-    ],
-    "relevance": "core",
-    "summary_en": "MATLAB benchmarking framework for photoacoustic reconstruction using controlled simulated acquisitions and standardized evaluation.",
-    "summary_cn": "基于 MATLAB 的光声重建评测框架，使用受控仿真采集和统一评价指标。",
-    "why_include_en": "Directly relevant to reproducible comparison of photoacoustic inverse imaging methods; validation is simulation-only.",
-    "why_include_cn": "直接关联光声逆成像方法的可复现比较；验证仅基于仿真。",
-    "download_note": "Publisher-hosted peer-reviewed article in press; final version of record pending.",
-    "sources": [
-      "https://www.nature.com/articles/s41598-026-80577-z"
-    ],
-    "last_verified": "2026-11-28",
-    "curation_origin": "manual-publisher-verified",
-    "verification": {
-      "mode": "manual-publisher-verification",
-      "confidence": 0.99,
-      "source": "Scientific Reports",
-      "final_version_status": "accepted-article-in-press",
-      "track": "main"
-    }
-  },
-  {
-    "title": "A Robust Physics-Informed Implicit Neural Representation for Speed-of-Sound Image Reconstruction in USCT",
-    "authors": "Zesong Wang; Weicheng Yan; Zaituo Li; Xiaolu Zeng; Chao Cai; Mingyue Ding; Ming Yuchi; Wu Qiu",
-    "venue": "IEEE Transactions on Medical Imaging",
-    "venue_group": "IEEE Transactions on Medical Imaging",
-    "venue_type": "journal",
-    "year": 2026,
-    "publication_date": "2026-11-17",
-    "doi": "10.1109/TMI.2026.3754844",
-    "primary_url": "https://pubmed.ncbi.nlm.nih.gov/43043730/",
-    "topics": [
-      "ultrasound computed tomography",
-      "implicit neural representation"
-    ],
-    "relevance": "core",
-    "sources": [
-      "https://pubmed.ncbi.nlm.nih.gov/43043730/"
-    ],
-    "id": "wang2026-physics-informed-usct-inr",
-    "summary_en": "Physics-informed implicit neural representation for reconstructing speed-of-sound maps in ultrasound computed tomography.",
-    "summary_cn": "利用物理约束隐式神经表示重建超声层析声速图。",
-    "why_include_en": "Directly relevant to physics-based acoustic inverse imaging.",
-    "why_include_cn": "直接关联物理约束声学逆成像。",
-    "pdf_url": "",
-    "project_url": "",
-    "code_url": "",
-    "download_note": "Ahead of print; metadata verified in PubMed.",
-    "last_verified": "2026-11-29",
-    "curation_origin": "manual-publisher-verified",
-    "verification": {
-      "mode": "manual-index-verification",
-      "confidence": 0.98,
-      "source": "PubMed",
-      "final_version_status": "ahead-of-print",
-      "track": "main"
-    }
-  },
-  {
-    "title": "Design and implementation of a novel high-efficiency ultrasonic 3D synthetic data generation framework",
-    "authors": "Cihun-Siyong Gong; Guo-Wei Hong; Hao-Li Liu; Chi-Cheng Fu",
-    "venue": "npj Acoustics",
-    "venue_group": "npj Acoustics",
-    "venue_type": "journal",
-    "year": 2026,
-    "publication_date": "2026-09-15",
-    "doi": "10.1038/s44384-026-00075-4",
-    "primary_url": "https://www.nature.com/articles/s44384-026-00075-4",
-    "topics": [
-      "air-coupled ultrasound",
-      "acoustic simulation",
-      "physics-informed neural operator"
-    ],
-    "relevance": "related",
-    "sources": [
-      "https://www.nature.com/articles/s44384-026-00075-4"
-    ],
-    "id": "gong2026-ultrasonic-3d-pino",
-    "summary_en": "Physics-informed neural operator framework for rapid three-dimensional ultrasonic simulation and synthetic data generation.",
-    "summary_cn": "基于物理约束神经算子的三维超声快速仿真与合成数据生成框架。",
-    "why_include_en": "Useful for acoustic forward modeling and synthetic training data; not an inverse imaging method.",
-    "why_include_cn": "适用于声学前向建模和训练数据生成，并非逆成像方法。",
-    "pdf_url": "",
-    "project_url": "",
-    "code_url": "",
-    "download_note": "Published version of record; forward simulation rather than inverse imaging.",
-    "last_verified": "2026-11-29",
-    "curation_origin": "manual-publisher-verified",
-    "verification": {
-      "mode": "manual-publisher-verification",
-      "confidence": 0.98,
-      "source": "npj Acoustics",
-      "final_version_status": "version-of-record",
-      "track": "main"
-    }
-  },
-  {
-    "id": "hayashi2026-underwater-laser-ultrasound-profiling",
-    "title": "Underwater surface profiling using laser generated ultrasound",
-    "authors": "Takahiro Hayashi; Wakana Matsumoto; Naoki Mori; Francesco Simonetti",
-    "year": 2026,
-    "publication_date": "2026-07-04",
-    "venue": "Ultrasonics 168, 108203",
-    "venue_group": "Ultrasonics",
-    "venue_type": "journal",
-    "doi": "10.1016/j.ultras.2026.108203",
-    "primary_url": "https://doi.org/10.1016/j.ultras.2026.108203",
-    "pdf_url": "",
-    "project_url": "",
-    "code_url": "",
-    "topics": [
-      "acoustic-optical imaging",
-      "underwater imaging",
-      "laser ultrasound",
-      "surface reconstruction"
-    ],
-    "relevance": "core",
-    "summary_en": "Scanned laser excitation and ultrasonic array detection reconstruct underwater surface geometry; alignment of element-wise images estimates array position.",
-    "summary_cn": "通过扫描激光激励与超声阵列接收重建水下表面几何，并利用各阵元重建图像的配准估计阵列位置。",
-    "why_include_en": "Direct optical-acoustic hybrid geometric imaging with experimental validation.",
-    "why_include_cn": "直接关联光声混合几何成像，并具有实验验证。",
-    "download_note": "Online publication July 4; December 2026 issue according to PubMed.",
-    "sources": [
-      "https://pubmed.ncbi.nlm.nih.gov/42456443/",
-      "https://cir.nii.ac.jp/crid/2120309206624058880"
-    ],
-    "last_verified": "2026-11-29",
-    "curation_origin": "manual-index-verified",
-    "verification": {
-      "mode": "manual-index-verification",
-      "confidence": 0.98,
-      "source": "PubMed and CiNii",
-      "final_version_status": "published-online",
-      "track": "main"
-    }
-  },
-  {
-    "id": "li2026-spectral-photoacoustic-imaging",
-    "title": "Uncovering hidden structural and mechanical contrast via spectral photoacoustic imaging",
-    "authors": "Ang Li; Junxiang Zhao; Hongki Lee; Zhaowei Liu",
-    "year": 2026,
-    "publication_date": "2026-10-30",
-    "venue": "Optics Express 34(22), 42955–42964",
-    "venue_group": "Optics Express",
-    "venue_type": "journal",
-    "doi": "10.1364/OE.614751",
-    "primary_url": "https://doi.org/10.1364/OE.614751",
-    "pdf_url": "",
-    "project_url": "",
-    "code_url": "",
-    "topics": [
-      "photoacoustic imaging",
-      "spectral imaging",
-      "material characterization"
-    ],
-    "relevance": "core",
-    "summary_en": "Broadband acoustic spectra and spatial modal patterns reveal hidden structural and mechanical contrast.",
-    "summary_cn": "利用宽带声谱和空间模态揭示隐藏结构与力学对比。",
-    "why_include_en": "Direct computational photoacoustic imaging contribution.",
-    "why_include_cn": "直接相关的计算光声成像研究。",
-    "download_note": "Published journal article; online date from PubMed.",
-    "sources": [
-      "https://pubmed.ncbi.nlm.nih.gov/42972834/",
-      "https://doi.org/10.1364/OE.614751"
-    ],
-    "last_verified": "2026-11-29",
-    "curation_origin": "manual-index-verified",
-    "verification": {
-      "mode": "manual-index-verification",
-      "confidence": 0.98,
-      "source": "PubMed",
-      "final_version_status": "published",
-      "track": "main"
-    }
-  },
-  {
-    "id": "sun2026-acoustic-coherence-pam",
-    "title": "Acoustic coherence-aware oriented 3D photoacoustic microscopy super-resolution with noise-suppression",
-    "authors": "Yuchen Sun; Baoguo Lu; Tianxiang Zuo; Jie Yuan; Chao Tao; Xiaojun Liu",
-    "year": 2026,
-    "publication_date": "2026-10-13",
-    "venue": "Optics Express 34(21), 40067–40082",
-    "venue_group": "Optics Express",
-    "venue_type": "journal",
-    "doi": "10.1364/OE.615361",
-    "primary_url": "https://doi.org/10.1364/OE.615361",
-    "pdf_url": "",
-    "project_url": "",
-    "code_url": "",
-    "topics": [
-      "photoacoustic imaging",
-      "3D reconstruction",
-      "super-resolution"
-    ],
-    "relevance": "core",
-    "summary_en": "ACORNet reconstructs raw 3D photoacoustic data using axial acoustic coherence for super-resolution and denoising.",
-    "summary_cn": "ACORNet利用轴向声学相干性对原始三维光声数据进行超分辨率重建和降噪。",
-    "why_include_en": "Direct computational photoacoustic imaging contribution.",
-    "why_include_cn": "直接相关的计算光声成像研究。",
-    "download_note": "Published journal article; online date from PubMed.",
-    "sources": [
-      "https://pubmed.ncbi.nlm.nih.gov/42963689/",
-      "https://doi.org/10.1364/OE.615361"
-    ],
-    "last_verified": "2026-11-29",
-    "curation_origin": "manual-index-verified",
-    "verification": {
-      "mode": "manual-index-verification",
-      "confidence": 0.98,
-      "source": "PubMed",
-      "final_version_status": "published",
-      "track": "main"
-    }
   }
 ]
