@@ -1,17 +1,10 @@
 {
   "generated_at": "2026-11-15",
   "source": "PubMed",
-  "records": [
+  "papers": [
     {
       "title": "Acoustic coherence-aware oriented 3D photoacoustic microscopy super-resolution with noise-suppression",
-      "authors": [
-        "Yuchen Sun",
-        "Baoguo Lu",
-        "Tianxiang Zuo",
-        "Jie Yuan",
-        "Chao Tao",
-        "Xiaojun Liu"
-      ],
+      "authors": "Yuchen Sun; Baoguo Lu; Tianxiang Zuo; Jie Yuan; Chao Tao; Xiaojun Liu",
       "venue": "Optics Express",
       "volume": "34",
       "issue": "21",
@@ -23,7 +16,10 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42963689/",
       "recommendation": "add-to-main-library",
       "reason": "ACORNet reconstructs 3D photoacoustic microscopy data with acoustic-coherence-aware super-resolution and noise suppression; directly relevant to computational acoustic-optical imaging",
-      "status": "verified-candidate-not-yet-main-library"
+      "status": "verified-candidate-not-yet-main-library",
+      "publication_date": "2026-10-13",
+      "year": 2026,
+      "primary_url": "https://pubmed.ncbi.nlm.nih.gov/42963689/"
     }
   ]
 }
