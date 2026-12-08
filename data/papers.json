@@ -1,5 +1,45 @@
 [
   {
+    "id": "song2026-noncontact-dual-modal-air-coupled",
+    "title": "Non-Contact Dual-Modal Ultrasound and Photoacoustic Imaging Using an Air-Coupled Transducer",
+    "authors": "Yuon Song; Wonseok Choi; Dongyoung Jo; Minseok Son; Mooseok Jang; Jin Young Kim; Hwidon Lee; Jeesu Kim",
+    "year": 2026,
+    "publication_date": "2026-12-01",
+    "venue": "Biosensors 16(12), 693",
+    "venue_group": "Biosensors",
+    "venue_type": "journal",
+    "doi": "10.3390/bios16120693",
+    "primary_url": "https://www.mdpi.com/2079-6374/16/12/693",
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "topics": [
+      "photoacoustic imaging",
+      "ultrasound imaging",
+      "air-coupled transducer",
+      "non-contact imaging"
+    ],
+    "relevance": "core",
+    "summary_en": "Dual-modal non-contact ultrasound and photoacoustic imaging using an air-coupled transducer and tunable illumination.",
+    "summary_cn": "利用空气耦合换能器和可调光源实现非接触式超声与光声双模态成像。",
+    "why_include_en": "Directly relevant to acoustic-optical sensing and non-contact acquisition.",
+    "why_include_cn": "直接关联声光联合感知与非接触式采集。",
+    "download_note": "Publisher article dated 2026-12-01; DOI registration indicated on publisher page.",
+    "sources": [
+      "https://www.mdpi.com/2079-6374/16/12/693",
+      "https://doi.org/10.3390/bios16120693"
+    ],
+    "last_verified": "2026-12-08",
+    "curation_origin": "Manual-publisher-verification",
+    "verification": {
+      "mode": "manual-publisher-verification",
+      "confidence": 0.95,
+      "source": "MDPI",
+      "final_version_status": "published-online",
+      "track": "main"
+    }
+  },
+  {
     "id": "cheong2026-hadamard-encoded-acoustoelectric-imaging",
     "title": "Hadamard-encoded synthetic beamforming for high frame rate acoustoelectric current source imaging",
     "authors": "YeonJoon Cheong; Jinbum Kang; Nadia Abu Farha; Margaret Miles Allard; Kunal Sharma; Parker Jai-Carver Harris; Russell S. Witte; Matthew O'Donnell",
@@ -472,6 +512,45 @@
     }
   },
   {
+    "id": "liu2026-zs-psnn",
+    "title": "Zero-shot physics-supervised neural network for data-free photoacoustic tomography reconstruction",
+    "authors": "Qi Liu; Shengyu Fang; Ziqian Feng; Hengrong Lan; Fei Gao; Siyu Liu",
+    "publication_date": "2026-10-14",
+    "venue": "Applied Physics Letters 129, 153701",
+    "venue_group": "Applied Physics Letters",
+    "doi": "10.1063/5.0353516",
+    "primary_url": "https://doi.org/10.1063/5.0353516",
+    "topics": [
+      "photoacoustic imaging",
+      "physics-supervised reconstruction",
+      "zero-shot learning"
+    ],
+    "summary_en": "Optimizes a neural reconstruction from one scan using a differentiable acoustic system matrix without external paired training data.",
+    "summary_cn": "利用可微声学系统矩阵，从单次测量优化神经网络重建，无需外部配对训练数据。",
+    "why_include_en": "Physics-constrained computational acoustic inverse imaging.",
+    "why_include_cn": "物理约束的计算声学逆成像。",
+    "sources": [
+      "https://doi.org/10.1063/5.0353516",
+      "https://pubs.aip.org/aip/apl/issue/129/15"
+    ],
+    "year": 2026,
+    "venue_type": "journal",
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "relevance": "core",
+    "download_note": "See publisher or indexed article for access.",
+    "last_verified": "2026-11-30",
+    "curation_origin": "Manual-publisher-verification",
+    "verification": {
+      "mode": "manual-index-verification",
+      "confidence": 0.95,
+      "source": "Publisher and authoritative bibliographic index",
+      "final_version_status": "published-online",
+      "track": "main"
+    }
+  },
+  {
     "id": "suhonen2026-quantitative-photoacoustic-joint",
     "title": "Quantitative photoacoustic tomography for simultaneous reconstruction of optical spectral parameters and speed of sound",
     "authors": "Miika Suhonen; Felix Lucka; Aki Pulkkinen; Simon Arridge; Ben Cox; Tanja Tarvainen",
@@ -508,45 +587,6 @@
       "confidence": 0.98,
       "source": "PubMed and CWI final article",
       "final_version_status": "version-of-record",
-      "track": "main"
-    }
-  },
-  {
-    "id": "liu2026-zs-psnn",
-    "title": "Zero-shot physics-supervised neural network for data-free photoacoustic tomography reconstruction",
-    "authors": "Qi Liu; Shengyu Fang; Ziqian Feng; Hengrong Lan; Fei Gao; Siyu Liu",
-    "publication_date": "2026-10-14",
-    "venue": "Applied Physics Letters 129, 153701",
-    "venue_group": "Applied Physics Letters",
-    "doi": "10.1063/5.0353516",
-    "primary_url": "https://doi.org/10.1063/5.0353516",
-    "topics": [
-      "photoacoustic imaging",
-      "physics-supervised reconstruction",
-      "zero-shot learning"
-    ],
-    "summary_en": "Optimizes a neural reconstruction from one scan using a differentiable acoustic system matrix without external paired training data.",
-    "summary_cn": "利用可微声学系统矩阵，从单次测量优化神经网络重建，无需外部配对训练数据。",
-    "why_include_en": "Physics-constrained computational acoustic inverse imaging.",
-    "why_include_cn": "物理约束的计算声学逆成像。",
-    "sources": [
-      "https://doi.org/10.1063/5.0353516",
-      "https://pubs.aip.org/aip/apl/issue/129/15"
-    ],
-    "year": 2026,
-    "venue_type": "journal",
-    "pdf_url": "",
-    "project_url": "",
-    "code_url": "",
-    "relevance": "core",
-    "download_note": "See publisher or indexed article for access.",
-    "last_verified": "2026-11-30",
-    "curation_origin": "Manual-publisher-verification",
-    "verification": {
-      "mode": "manual-index-verification",
-      "confidence": 0.95,
-      "source": "Publisher and authoritative bibliographic index",
-      "final_version_status": "published-online",
       "track": "main"
     }
   },
@@ -712,6 +752,46 @@
       "confidence": 0.99,
       "source": "npj Imaging / Nature Portfolio",
       "final_version_status": "published early article",
+      "track": "main"
+    }
+  },
+  {
+    "id": "chen2026-single-shot-dual-scale-photoacoustic-microscopy",
+    "title": "Single-shot dual-scale photoacoustic microscopy enables ultra-sparse sampling reconstruction of optical-resolution imaging",
+    "authors": "Kexin Chen; Zhouyan Cao; Ruiqin Li; Haiping Cai; Xiaobin Hong; Jiangbo Chen",
+    "year": 2026,
+    "publication_date": "2026-10-07",
+    "venue": "Photoacoustics 52, 100895",
+    "venue_group": "Photoacoustics",
+    "venue_type": "journal",
+    "doi": "10.1016/j.pacs.2026.100895",
+    "primary_url": "https://doi.org/10.1016/j.pacs.2026.100895",
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "topics": [
+      "photoacoustic imaging",
+      "optical-resolution microscopy",
+      "sparse sampling",
+      "image reconstruction"
+    ],
+    "relevance": "core",
+    "summary_en": "Single-shot dual-scale photoacoustic microscopy for reconstruction from ultra-sparse optical-resolution measurements.",
+    "summary_cn": "单次采集双尺度光声显微成像，实现超稀疏采样下的光学分辨率图像重建。",
+    "why_include_en": "Directly relevant to sparse acquisition and computational reconstruction in acoustic-optical imaging.",
+    "why_include_cn": "直接关联声光成像中的稀疏采集与计算重建。",
+    "download_note": "Published journal article; online publication 2026-10-07, December 2026 issue.",
+    "sources": [
+      "https://doi.org/10.1016/j.pacs.2026.100895",
+      "https://pubmed.ncbi.nlm.nih.gov/42927315/"
+    ],
+    "last_verified": "2026-12-07",
+    "curation_origin": "Manual-PubMed-verification",
+    "verification": {
+      "mode": "manual-index-verification",
+      "confidence": 0.95,
+      "source": "PubMed",
+      "final_version_status": "published-online",
       "track": "main"
     }
   },
@@ -5089,85 +5169,5 @@
       "https://graphics.stanford.edu/papers/soundnlos/"
     ],
     "last_verified": "2026-06-25"
-  },
-  {
-    "id": "chen2026-single-shot-dual-scale-photoacoustic-microscopy",
-    "title": "Single-shot dual-scale photoacoustic microscopy enables ultra-sparse sampling reconstruction of optical-resolution imaging",
-    "authors": "Kexin Chen; Zhouyan Cao; Ruiqin Li; Haiping Cai; Xiaobin Hong; Jiangbo Chen",
-    "year": 2026,
-    "publication_date": "2026-10-07",
-    "venue": "Photoacoustics 52, 100895",
-    "venue_group": "Photoacoustics",
-    "venue_type": "journal",
-    "doi": "10.1016/j.pacs.2026.100895",
-    "primary_url": "https://doi.org/10.1016/j.pacs.2026.100895",
-    "pdf_url": "",
-    "project_url": "",
-    "code_url": "",
-    "topics": [
-      "photoacoustic imaging",
-      "optical-resolution microscopy",
-      "sparse sampling",
-      "image reconstruction"
-    ],
-    "relevance": "core",
-    "summary_en": "Single-shot dual-scale photoacoustic microscopy for reconstruction from ultra-sparse optical-resolution measurements.",
-    "summary_cn": "单次采集双尺度光声显微成像，实现超稀疏采样下的光学分辨率图像重建。",
-    "why_include_en": "Directly relevant to sparse acquisition and computational reconstruction in acoustic-optical imaging.",
-    "why_include_cn": "直接关联声光成像中的稀疏采集与计算重建。",
-    "download_note": "Published journal article; online publication 2026-10-07, December 2026 issue.",
-    "sources": [
-      "https://doi.org/10.1016/j.pacs.2026.100895",
-      "https://pubmed.ncbi.nlm.nih.gov/42927315/"
-    ],
-    "last_verified": "2026-12-07",
-    "curation_origin": "Manual-PubMed-verification",
-    "verification": {
-      "mode": "manual-index-verification",
-      "confidence": 0.95,
-      "source": "PubMed",
-      "final_version_status": "published-online",
-      "track": "main"
-    }
-  },
-  {
-    "id": "song2026-noncontact-dual-modal-air-coupled",
-    "title": "Non-Contact Dual-Modal Ultrasound and Photoacoustic Imaging Using an Air-Coupled Transducer",
-    "authors": "Yuon Song; Wonseok Choi; Dongyoung Jo; Minseok Son; Mooseok Jang; Jin Young Kim; Hwidon Lee; Jeesu Kim",
-    "year": 2026,
-    "publication_date": "2026-12-01",
-    "venue": "Biosensors 16(12), 693",
-    "venue_group": "Biosensors",
-    "venue_type": "journal",
-    "doi": "10.3390/bios16120693",
-    "primary_url": "https://www.mdpi.com/2079-6374/16/12/693",
-    "pdf_url": "",
-    "project_url": "",
-    "code_url": "",
-    "topics": [
-      "photoacoustic imaging",
-      "ultrasound imaging",
-      "air-coupled transducer",
-      "non-contact imaging"
-    ],
-    "relevance": "core",
-    "summary_en": "Dual-modal non-contact ultrasound and photoacoustic imaging using an air-coupled transducer and tunable illumination.",
-    "summary_cn": "利用空气耦合换能器和可调光源实现非接触式超声与光声双模态成像。",
-    "why_include_en": "Directly relevant to acoustic-optical sensing and non-contact acquisition.",
-    "why_include_cn": "直接关联声光联合感知与非接触式采集。",
-    "download_note": "Publisher article dated 2026-12-01; DOI registration indicated on publisher page.",
-    "sources": [
-      "https://www.mdpi.com/2079-6374/16/12/693",
-      "https://doi.org/10.3390/bios16120693"
-    ],
-    "last_verified": "2026-12-08",
-    "curation_origin": "Manual-publisher-verification",
-    "verification": {
-      "mode": "manual-publisher-verification",
-      "confidence": 0.95,
-      "source": "MDPI",
-      "final_version_status": "published-online",
-      "track": "main"
-    }
   }
 ]
