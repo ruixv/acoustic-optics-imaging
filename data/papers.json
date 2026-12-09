@@ -83,6 +83,45 @@
     }
   },
   {
+    "id": "kim2026-wavnaf",
+    "title": "WavNAF: Learning Wave Propagation Priors for Neural Acoustic Fields",
+    "authors": "Taeho Kim; Hyunjun Kim; Minkyu Lee; SuBeen Lee; Inkyu An; Jae-Pil Heo",
+    "year": 2026,
+    "publication_date": "2026-11-26",
+    "venue": "arXiv preprint",
+    "venue_group": "arXiv",
+    "venue_type": "preprint",
+    "doi": "",
+    "primary_url": "https://arxiv.org/abs/2612.08113",
+    "pdf_url": "https://arxiv.org/pdf/2612.08113",
+    "project_url": "",
+    "code_url": "",
+    "topics": [
+      "acoustic-optical sensor fusion",
+      "neural acoustic fields",
+      "wave simulation"
+    ],
+    "relevance": "related",
+    "summary_en": "Uses scaled FDTD simulations of NeRF-derived geometry to condition neural room impulse response prediction.",
+    "summary_cn": "利用NeRF场景几何的缩尺度FDTD仿真，为神经房间脉冲响应预测提供波传播先验。",
+    "why_include_en": "Relevant to visual geometry conditioned acoustic field synthesis; not inverse imaging.",
+    "why_include_cn": "关联视觉几何约束声场合成，并非逆成像。",
+    "download_note": "Public arXiv version verified; NeurIPS 2026 slides available, but final proceedings and presentation category not independently verified.",
+    "sources": [
+      "https://arxiv.org/abs/2612.08113",
+      "https://nips.cc/media/neurips-2026/Slides/150632.pdf"
+    ],
+    "last_verified": "2026-12-10",
+    "curation_origin": "manual-primary-source-verification",
+    "verification": {
+      "mode": "manual-primary-source-verification",
+      "confidence": 0.98,
+      "source": "arXiv and NeurIPS slides",
+      "final_version_status": "preprint; conference final version unverified",
+      "track": "main"
+    }
+  },
+  {
     "id": "khishkhah2026-patbox",
     "title": "PATBox for reproducible benchmarking of photoacoustic reconstruction",
     "authors": "Bahareh Khishkhah; Parsa Shahidi; M. Reza Rahimi Tabar",
@@ -5209,44 +5248,5 @@
       "https://graphics.stanford.edu/papers/soundnlos/"
     ],
     "last_verified": "2026-06-25"
-  },
-  {
-    "id": "kim2026-wavnaf",
-    "title": "WavNAF: Learning Wave Propagation Priors for Neural Acoustic Fields",
-    "authors": "Taeho Kim; Hyunjun Kim; Minkyu Lee; SuBeen Lee; Inkyu An; Jae-Pil Heo",
-    "year": 2026,
-    "publication_date": "2026-11-26",
-    "venue": "arXiv preprint",
-    "venue_group": "arXiv",
-    "venue_type": "preprint",
-    "doi": "",
-    "primary_url": "https://arxiv.org/abs/2612.08113",
-    "pdf_url": "https://arxiv.org/pdf/2612.08113",
-    "project_url": "",
-    "code_url": "",
-    "topics": [
-      "acoustic-optical sensor fusion",
-      "neural acoustic fields",
-      "wave simulation"
-    ],
-    "relevance": "related",
-    "summary_en": "Uses scaled FDTD simulations of NeRF-derived geometry to condition neural room impulse response prediction.",
-    "summary_cn": "利用NeRF场景几何的缩尺度FDTD仿真，为神经房间脉冲响应预测提供波传播先验。",
-    "why_include_en": "Relevant to visual geometry conditioned acoustic field synthesis; not inverse imaging.",
-    "why_include_cn": "关联视觉几何约束声场合成，并非逆成像。",
-    "download_note": "Public arXiv version verified; NeurIPS 2026 slides available, but final proceedings and presentation category not independently verified.",
-    "sources": [
-      "https://arxiv.org/abs/2612.08113",
-      "https://nips.cc/media/neurips-2026/Slides/150632.pdf"
-    ],
-    "last_verified": "2026-12-10",
-    "curation_origin": "manual-primary-source-verification",
-    "verification": {
-      "mode": "manual-primary-source-verification",
-      "confidence": 0.98,
-      "source": "arXiv and NeurIPS slides",
-      "final_version_status": "preprint; conference final version unverified",
-      "track": "main"
-    }
   }
 ]
