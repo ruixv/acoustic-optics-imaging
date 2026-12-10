@@ -1,6 +1,6 @@
 {
-  "last_run": "2026-12-09T20:53:56.084243+00:00",
-  "since_date": "2024-12-09",
+  "last_run": "2026-12-10T01:01:43.415115+00:00",
+  "since_date": "2024-12-10",
   "raw_candidates_seen": 1740,
   "saved_candidates_total": 973,
   "citation_graph_seed_count": 50,
@@ -191,6 +191,21 @@
       "error": "429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=all%3A%22Nature%22+AND+all%3A%22Portfolio%22+AND+all%3A%22Communications%22+AND+all%3A%22Engineering%22+AND+all%3A%22millimeter-wave%22+AND+all%3A%22imaging%22&start=0&max_results=30&sortBy=submittedDate&sortOrder=descending"
     },
     {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: Single-shot dual-scale photoacoustic microscopy enables ultra-sparse sampling reconstruction of optical-resolution imaging",
+      "error": "504 Server Error: Gateway Timeout for url: https://api.openalex.org/works/doi:10.1016%2Fj.pacs.2026.100895?mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: Underwater surface profiling using laser generated ultrasound",
+      "error": "504 Server Error: Gateway Timeout for url: https://api.openalex.org/works?filter=cites%3AW7167369250%2Cfrom_publication_date%3A2024-12-10&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: Seafloor imagery with an advanced imaging sonar system",
+      "error": "504 Server Error: Gateway Timeout for url: https://api.openalex.org/works/doi:10.3389%2Ffmars.2026.1850373?mailto=raygeng%40hku.hk"
+    },
+    {
       "query": "high resolution handheld millimeter wave imaging phase error estimation compensation",
       "source": "arxiv",
       "error": "429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=all%3A%22high%22+OR+all%3A%22resolution%22+OR+all%3A%22handheld%22+OR+all%3A%22millimeter%22+OR+all%3A%22wave%22+OR+all%3A%22imaging%22+OR+all%3A%22phase%22+OR+all%3A%22error%22+OR+all%3A%22estimation%22+OR+all%3A%22compensation%22&start=0&max_results=10&sortBy=submittedDate&sortOrder=descending"
@@ -262,7 +277,7 @@
     }
   ],
   "note": "Candidates are ready for automatic curation-agent audit. arXiv search uses AND-style term matching plus a topical relevance gate to avoid broad OR false positives; author strings are preserved in full when available; the query set tracks recent 3D sonar simulation and vision-sonar fusion preprints; the updater also expands through OpenAlex cited-by links from Core papers.",
-  "manual_doi_seed_last_run": "2026-12-09T20:53:56.233073+00:00",
+  "manual_doi_seed_last_run": "2026-12-10T01:01:43.562913+00:00",
   "manual_doi_seed_file_count": 182,
   "manual_doi_seed_files": [
     "manual_doi_seeds.json",
@@ -472,7 +487,7 @@
     "High-Fidelity Through-Occlusion 3D Reconstruction via Millimeter-Wave Surface Normal Estimation"
   ],
   "mmwave_seed_new_candidates": 0,
-  "agent_audit_last_run": "2026-12-09T20:54:24.810423+00:00",
+  "agent_audit_last_run": "2026-12-10T01:02:25.092524+00:00",
   "promoted_count": 0,
   "promoted_mmwave_count": 1,
   "resolved_final_versions": 38,
