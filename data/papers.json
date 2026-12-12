@@ -1,5 +1,83 @@
 [
   {
+    "id": "chen2026-dual-stream-pat",
+    "title": "Sparse reconstruction for photoacoustic tomography via dual-stream residual denoising diffusion model",
+    "authors": "Shuyue Chen; Shangkun Hou; Shuhao Ma; Xianlin Song; Qiegen Liu",
+    "year": 2026,
+    "publication_date": "2026-11-16",
+    "venue": "Photoacoustics 52, 100904",
+    "venue_group": "Photoacoustics",
+    "venue_type": "journal",
+    "doi": "10.1016/j.pacs.2026.100904",
+    "primary_url": "https://doi.org/10.1016/j.pacs.2026.100904",
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "topics": [
+      "photoacoustic imaging",
+      "image reconstruction",
+      "sparse sampling"
+    ],
+    "relevance": "core",
+    "summary_en": "Separates residual and noise diffusion to reconstruct photoacoustic images from sparse views.",
+    "summary_cn": "将残差扩散与噪声扩散分离，实现稀疏视角光声重建。",
+    "why_include_en": "Directly addresses computational photoacoustic reconstruction from incomplete measurements.",
+    "why_include_cn": "直接研究不完整测量条件下的计算光声重建。",
+    "download_note": "Journal article indexed by PubMed; volume 52, December 2026.",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/43129293/",
+      "https://doi.org/10.1016/j.pacs.2026.100904"
+    ],
+    "last_verified": "2026-12-12",
+    "curation_origin": "Manual-PubMed-verification",
+    "verification": {
+      "mode": "manual-publisher-verification",
+      "confidence": 0.98,
+      "source": "PubMed",
+      "final_version_status": "published-online",
+      "track": "main"
+    }
+  },
+  {
+    "id": "gong2026-dpat-net",
+    "title": "DPAT-Net: A sequential dual-domain network with axial attention for limited-view photoacoustic image reconstruction",
+    "authors": "Yongqiang Gong; Yichao Meng; Liangjie Wang; Yiming Qian",
+    "year": 2026,
+    "publication_date": "2026-10-06",
+    "venue": "Photoacoustics 52, 100892",
+    "venue_group": "Photoacoustics",
+    "venue_type": "journal",
+    "doi": "10.1016/j.pacs.2026.100892",
+    "primary_url": "https://doi.org/10.1016/j.pacs.2026.100892",
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "topics": [
+      "photoacoustic imaging",
+      "image reconstruction",
+      "sparse sampling"
+    ],
+    "relevance": "core",
+    "summary_en": "Combines measurement-domain enhancement, differentiable back-projection and image refinement for limited-view reconstruction.",
+    "summary_cn": "结合测量域增强、可微反投影和图像域优化，实现有限视角光声重建。",
+    "why_include_en": "Directly addresses computational photoacoustic reconstruction from incomplete measurements.",
+    "why_include_cn": "直接研究不完整测量条件下的计算光声重建。",
+    "download_note": "Journal article indexed by PubMed; volume 52, December 2026.",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/42898162/",
+      "https://doi.org/10.1016/j.pacs.2026.100892"
+    ],
+    "last_verified": "2026-12-12",
+    "curation_origin": "Manual-PubMed-verification",
+    "verification": {
+      "mode": "manual-publisher-verification",
+      "confidence": 0.98,
+      "source": "PubMed",
+      "final_version_status": "published-online",
+      "track": "main"
+    }
+  },
+  {
     "id": "daghlian2026-acoustic-tumour-paint",
     "title": "Acoustic tumour paint for real-time imaging, surgical guidance and recurrence monitoring of brain tumours with ultrasound",
     "authors": "George H. Daghlian; Claire Rabut; Pierina Barturen-Larrea; Hongyi Richard Li; Ruth Vorder Bruegge; Ann Liu; Rebecca M. Jones-Sinnott; Dina Malounda; Haein An; Trevor Fochtman; Gianmarco F. Pinton; Mikhail G. Shapiro",
