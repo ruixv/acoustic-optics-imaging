@@ -428,79 +428,6 @@
     }
   },
   {
-    "id": "naturemethods2026-rsmirfpnano-photoacoustic-molecular-imaging",
-    "title": "Near-infrared photochromic miniprotein enables photoacoustic molecular imaging of acute inflammation and intracellular antigens",
-    "authors": "Olena S. Oliinyk; Yirui Xu; Jinhuan Luo; Kateryna O. Tokarchuk; Kyrylo Yu. Manoilov; Josie van de Klashorst; Matthew P. Eyring; Mu-en Wang; Ming Chen; Pengfei Song; John W. Hickey; Junjie Yao; Vladislav V. Verkhusha",
-    "year": 2026,
-    "publication_date": "2026-10-13",
-    "venue": "Nature Methods (2026)",
-    "venue_group": "Nature Portfolio",
-    "venue_type": "journal article",
-    "doi": "10.1038/s41592-026-03255-y",
-    "primary_url": "https://www.nature.com/articles/s41592-026-03255-y",
-    "pdf_url": "",
-    "source": "Manual-authoritative-source-seed",
-    "matched_query": "new Nature Portfolio photoacoustic molecular imaging genetically encoded photoswitchable probe October 2026",
-    "score": 15,
-    "reasons": [
-      "publisher version of record published 2026-10-13",
-      "directly advances photoacoustic tomography with a compact genetically encoded photochromic probe",
-      "demonstrates in-vivo inflammation imaging and photoacoustic immuno-imaging of intracellular antigens",
-      "metadata verified against the official Nature Methods article page",
-      "manual-doi-seed"
-    ],
-    "topics": [
-      "photoacoustic tomography",
-      "photoacoustic molecular imaging",
-      "genetically encoded contrast agents",
-      "photochromic probes",
-      "differential photoacoustic imaging",
-      "molecular imaging"
-    ],
-    "status": "agent-watchlist",
-    "relevance": "core",
-    "paper_type": "original research",
-    "recommendation": "add-to-main-library",
-    "summary_en": "Engineers rsmiRFPnano, an 18.8-kDa near-infrared photoswitchable miniprotein for differential photoacoustic tomography. The probe supports in-vivo imaging of NF-kB and AP-1 inflammation reporters and photoswitchable nanobody probes for intracellular-antigen immuno-imaging.",
-    "needs_metadata_verification": false,
-    "metadata_verified_from": "Official Nature Methods version-of-record page",
-    "final_version_status": "published-version-confirmed",
-    "sources": [
-      "https://www.nature.com/articles/s41592-026-03255-y",
-      "https://doi.org/10.1038/s41592-026-03255-y",
-      "https://pubmed.ncbi.nlm.nih.gov/42870097/"
-    ],
-    "last_verified": "2026-10-29",
-    "verification": {
-      "mode": "manual-authoritative-source",
-      "confidence": 0.99,
-      "source": "Nature Methods / PubMed",
-      "final_version_status": "published",
-      "track": "main"
-    },
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-16",
-    "times_seen": 1,
-    "agent_audit": {
-      "decision": "candidate",
-      "confidence": 0.75,
-      "checks": {
-        "track": "main",
-        "primary_scope": false,
-        "core_term": true,
-        "imaging_term": true,
-        "source_ok": true,
-        "mmwave_preprint_ok": false,
-        "manual_seed": false,
-        "manual_acm_seed": false,
-        "preprint_only": false,
-        "negative_filter": false,
-        "final_version_status": "published-version-confirmed"
-      }
-    },
-    "track": "main"
-  },
-  {
     "id": "2026-affordable-detection-and-data-acquisition-for-photoacoustic-imaging-735dfd768c5a",
     "title": "Affordable Detection and Data Acquisition for Photoacoustic Imaging",
     "authors": "Mithun Kuniyil Ajith Singh",
@@ -8937,7 +8864,7 @@
       }
     },
     "final_version_resolved": true,
-    "final_version_similarity": 1.0,
+    "final_version_similarity": 1,
     "sources": [
       "https://doi.org/10.1109/oceans66983.2026.11616947",
       "http://arxiv.org/abs/2606.06130v1",
@@ -15137,7 +15064,7 @@
       }
     },
     "final_version_resolved": true,
-    "final_version_similarity": 1.0,
+    "final_version_similarity": 1,
     "sources": [
       "https://doi.org/10.1109/jsen.2026.3706110",
       "http://arxiv.org/abs/2606.13701v1",
@@ -15604,7 +15531,7 @@
       }
     },
     "final_version_resolved": true,
-    "final_version_similarity": 1.0,
+    "final_version_similarity": 1,
     "sources": [
       "https://doi.org/10.1109/eucnc/6gsummit68295.2026.11577249",
       "http://arxiv.org/abs/2604.12466v1",
@@ -15658,7 +15585,7 @@
       }
     },
     "final_version_resolved": true,
-    "final_version_similarity": 1.0,
+    "final_version_similarity": 1,
     "sources": [
       "https://doi.org/10.1109/eucnc/6gsummit68295.2026.11577249",
       "http://arxiv.org/abs/2604.12466v1",
@@ -15713,7 +15640,7 @@
       }
     },
     "final_version_resolved": true,
-    "final_version_similarity": 1.0,
+    "final_version_similarity": 1,
     "sources": [
       "https://doi.org/10.1109/cvprf71909.2026.00216",
       "http://arxiv.org/abs/2608.14179v1",
@@ -15875,7 +15802,7 @@
       }
     },
     "final_version_resolved": true,
-    "final_version_similarity": 1.0,
+    "final_version_similarity": 1,
     "sources": [
       "https://doi.org/10.1109/icra57385.2026.11697153",
       "http://arxiv.org/abs/2603.13585v1",
@@ -15984,7 +15911,7 @@
       }
     },
     "final_version_resolved": true,
-    "final_version_similarity": 1.0,
+    "final_version_similarity": 1,
     "sources": [
       "https://doi.org/10.1109/cvprf71909.2026.00617",
       "http://arxiv.org/abs/2506.03134v2",
@@ -16246,7 +16173,7 @@
       }
     },
     "final_version_resolved": true,
-    "final_version_similarity": 1.0
+    "final_version_similarity": 1
   },
   {
     "id": "yang2026-dp-pinn-robust-nearfield-acoustic-holography",
@@ -16955,7 +16882,7 @@
       }
     },
     "final_version_resolved": true,
-    "final_version_similarity": 1.0,
+    "final_version_similarity": 1,
     "sources": [
       "https://doi.org/10.1109/wacv61042.2026.00187",
       "http://arxiv.org/abs/2512.11894v1",
@@ -17316,7 +17243,7 @@
       }
     },
     "final_version_resolved": true,
-    "final_version_similarity": 1.0,
+    "final_version_similarity": 1,
     "sources": [
       "https://doi.org/10.1007/978-3-032-37359-5_9",
       "http://arxiv.org/abs/2608.28913v1",
@@ -18003,7 +17930,7 @@
       }
     },
     "final_version_resolved": true,
-    "final_version_similarity": 1.0,
+    "final_version_similarity": 1,
     "sources": [
       "https://doi.org/10.1109/lra.2025.3630875",
       "http://arxiv.org/abs/2511.16091v1",
@@ -18363,7 +18290,7 @@
     "times_seen": 1,
     "venue_group": "Other",
     "final_version_resolved": true,
-    "final_version_similarity": 1.0,
+    "final_version_similarity": 1,
     "sources": [
       "https://doi.org/10.1109/tuffc.2025.3586460",
       "http://arxiv.org/abs/2412.02413v1",
@@ -18496,7 +18423,7 @@
       }
     },
     "final_version_resolved": true,
-    "final_version_similarity": 1.0,
+    "final_version_similarity": 1,
     "sources": [
       "https://doi.org/10.1007/978-3-032-06329-8_6",
       "http://arxiv.org/abs/2508.20605v1",
@@ -19168,7 +19095,7 @@
       }
     },
     "final_version_resolved": true,
-    "final_version_similarity": 1.0,
+    "final_version_similarity": 1,
     "sources": [
       "https://doi.org/10.1109/cvprw67362.2025.00362",
       "http://arxiv.org/abs/2504.03438v2",
@@ -19222,7 +19149,7 @@
       }
     },
     "final_version_resolved": true,
-    "final_version_similarity": 1.0,
+    "final_version_similarity": 1,
     "sources": [
       "https://doi.org/10.1109/cvpr52734.2025.00984",
       "http://arxiv.org/abs/2504.11773v1",
@@ -21058,7 +20985,7 @@
       }
     },
     "final_version_resolved": true,
-    "final_version_similarity": 1.0,
+    "final_version_similarity": 1,
     "sources": [
       "https://doi.org/10.1109/milcom67113.2026.11820262",
       "http://arxiv.org/abs/2606.30595v1",
@@ -21291,7 +21218,7 @@
       }
     },
     "final_version_resolved": true,
-    "final_version_similarity": 1.0,
+    "final_version_similarity": 1,
     "sources": [
       "https://doi.org/10.1109/wisee68101.2026.11806459",
       "http://arxiv.org/abs/2609.20601v1",
@@ -23829,7 +23756,7 @@
       }
     },
     "final_version_resolved": true,
-    "final_version_similarity": 1.0,
+    "final_version_similarity": 1,
     "sources": [
       "https://dblp.org/rec/journals/ral/XuJWW26",
       "https://jjq7.github.io/publications.html",
@@ -34242,7 +34169,7 @@
       }
     },
     "final_version_resolved": true,
-    "final_version_similarity": 1.0,
+    "final_version_similarity": 1,
     "sources": [
       "https://link.springer.com/chapter/10.1007/978-3-032-06774-6_17",
       "https://doi.org/10.1007/978-3-032-06774-6_17",
@@ -37343,7 +37270,7 @@
       }
     },
     "final_version_resolved": true,
-    "final_version_similarity": 1.0,
+    "final_version_similarity": 1,
     "sources": [
       "https://doi.org/10.1007/978-3-032-38260-3_37",
       "http://arxiv.org/abs/2605.08306v2",
@@ -39829,7 +39756,7 @@
       }
     },
     "final_version_resolved": true,
-    "final_version_similarity": 1.0,
+    "final_version_similarity": 1,
     "sources": [
       "https://doi.org/10.1109/vtc2026-spring68026.2026.11757733",
       "http://arxiv.org/abs/2603.25799v1",
@@ -40400,7 +40327,7 @@
       }
     },
     "final_version_resolved": true,
-    "final_version_similarity": 1.0,
+    "final_version_similarity": 1,
     "sources": [
       "https://doi.org/10.1007/s10915-026-03247-2",
       "http://arxiv.org/abs/2504.13335v2",
@@ -41851,7 +41778,7 @@
     "times_seen": 1,
     "venue_group": "ICRA",
     "final_version_resolved": true,
-    "final_version_similarity": 1.0,
+    "final_version_similarity": 1,
     "sources": [
       "https://ieeexplore.ieee.org/abstract/document/11697392",
       "https://arxiv.org/abs/2601.01144"
@@ -43157,7 +43084,7 @@
     "times_seen": 3,
     "venue_group": "Other",
     "final_version_resolved": true,
-    "final_version_similarity": 1.0,
+    "final_version_similarity": 1,
     "sources": [
       "https://doi.org/10.1109/jiot.2025.3546560",
       "http://arxiv.org/abs/2611.05404v1",
@@ -43642,7 +43569,7 @@
       }
     },
     "final_version_resolved": true,
-    "final_version_similarity": 1.0,
+    "final_version_similarity": 1,
     "sources": [
       "https://doi.org/10.1109/isbi60581.2025.10981242",
       "http://arxiv.org/abs/2503.17475v1",
