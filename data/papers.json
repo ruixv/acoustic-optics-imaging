@@ -122,6 +122,47 @@
     }
   },
   {
+    "id": "airesman2026-in-air-sonar-review",
+    "title": "In-air sonar with machine-learned models: A review",
+    "authors": "Ryan Airesman; Hector Medina",
+    "year": 2026,
+    "publication_date": "2026-12-01",
+    "venue": "Journal of the Acoustical Society of America",
+    "venue_group": "JASA",
+    "venue_type": "journal",
+    "doi": "10.1121/10.0047607",
+    "primary_url": "https://doi.org/10.1121/10.0047607",
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "topics": [
+      "acoustic imaging",
+      "in-air sonar",
+      "ultrasonic sensing",
+      "machine learning",
+      "3D reconstruction"
+    ],
+    "relevance": "related",
+    "summary_en": "Review of machine-learning methods for active airborne ultrasonic sensing, including 3D geometry reconstruction, mapping, feature extraction and data-efficient learning.",
+    "summary_cn": "综述机器学习辅助的主动空气耦合超声感知，包括三维几何重建、环境建图、特征提取与数据高效学习。",
+    "why_include_en": "Directly relevant survey of computational in-air sonar; useful for tracing reconstruction and sensing literature, rather than a new imaging algorithm.",
+    "why_include_cn": "与计算空气声呐直接相关的综述，可用于追踪重建和感知文献，并非新的成像算法。",
+    "download_note": "Published review, volume 160(6), pages 4462–4496; accepted 2026-10-25. No open PDF verified.",
+    "sources": [
+      "https://pubs.aip.org/asa/jasa/article/160/6/4462/3409444/In-air-sonar-with-machine-learned-models-A-review",
+      "https://pubmed.ncbi.nlm.nih.gov/43117838/"
+    ],
+    "last_verified": "2026-12-17",
+    "curation_origin": "Manual-publisher-verification",
+    "verification": {
+      "mode": "manual-publisher-verification",
+      "confidence": 0.98,
+      "source": "AIP Publishing and PubMed",
+      "final_version_status": "published",
+      "track": "main"
+    }
+  },
+  {
     "id": "kim2026-wavnaf",
     "title": "WavNAF: Learning Wave Propagation Priors for Neural Acoustic Fields",
     "authors": "Taeho Kim; Hyunjun Kim; Minkyu Lee; SuBeen Lee; Inkyu An; Jae-Pil Heo",
