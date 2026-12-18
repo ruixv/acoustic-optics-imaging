@@ -15727,61 +15727,6 @@
     }
   },
   {
-    "id": "2026-sonar-mast3r-real-time-opti-acoustic-fusion-in-turbid-unstructured-environm-049fa5e83013",
-    "title": "Sonar-MASt3R: Real-Time Opti-Acoustic Fusion in Turbid, Unstructured Environments",
-    "authors": "Amy Phung; Richard Camilli",
-    "year": 2026,
-    "publication_date": "2026-06-01",
-    "venue": "2026 IEEE International Conference on Robotics and Automation (ICRA)",
-    "doi": "10.1109/icra57385.2026.11697153",
-    "primary_url": "https://doi.org/10.1109/icra57385.2026.11697153",
-    "pdf_url": "https://arxiv.org/pdf/2603.13585v1",
-    "source": "Crossref-final-version",
-    "matched_query": "camera sonar fusion 3D reconstruction",
-    "score": 11,
-    "reasons": [
-      "primary imaging/radar term",
-      "imaging/reconstruction term",
-      "query-title/abstract match",
-      "recent"
-    ],
-    "status": "agent-approved-candidate",
-    "first_seen": "2026-12-17",
-    "last_seen": "2026-12-18",
-    "times_seen": 4,
-    "final_version_status": "resolved-from-arxiv-to-final-venue",
-    "venue_group": "Other",
-    "topics": [
-      "camera-sonar fusion",
-      "3D reconstruction"
-    ],
-    "track": "main",
-    "agent_audit": {
-      "decision": "approved-candidate",
-      "confidence": 0.72,
-      "checks": {
-        "track": "main",
-        "primary_scope": true,
-        "core_term": true,
-        "imaging_term": true,
-        "source_ok": true,
-        "mmwave_preprint_ok": false,
-        "manual_seed": false,
-        "manual_acm_seed": false,
-        "preprint_only": false,
-        "negative_filter": false,
-        "final_version_status": "resolved-from-arxiv-to-final-venue"
-      }
-    },
-    "final_version_resolved": true,
-    "final_version_similarity": 1.0,
-    "sources": [
-      "https://doi.org/10.1109/icra57385.2026.11697153",
-      "http://arxiv.org/abs/2603.13585v1",
-      "https://arxiv.org/pdf/2603.13585v1"
-    ]
-  },
-  {
     "id": "2025-radarsfd-single-frame-diffusion-with-pretrained-priors-for-radar-point-clou-7e5890433644",
     "title": "RadarSFD: Single-Frame Diffusion with Pretrained Priors for Radar Point Clouds",
     "authors": "Bin Zhao; Nakul Garg",
@@ -16686,54 +16631,6 @@
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-18",
     "times_seen": 26,
-    "final_version_status": "arxiv-only-no-final-version-found",
-    "venue_group": "arXiv",
-    "topics": [
-      "camera-sonar fusion",
-      "3D reconstruction"
-    ],
-    "track": "main",
-    "agent_audit": {
-      "decision": "approved-candidate",
-      "confidence": 0.72,
-      "checks": {
-        "track": "main",
-        "primary_scope": true,
-        "core_term": true,
-        "imaging_term": true,
-        "source_ok": false,
-        "mmwave_preprint_ok": false,
-        "manual_seed": false,
-        "manual_acm_seed": false,
-        "preprint_only": true,
-        "negative_filter": false,
-        "final_version_status": "arxiv-only-no-final-version-found"
-      }
-    }
-  },
-  {
-    "id": "2026-sonar-mast3r-real-time-opti-acoustic-fusion-in-turbid-unstructured-environm-049fa5e83013",
-    "title": "Sonar-MASt3R: Real-Time Opti-Acoustic Fusion in Turbid, Unstructured Environments",
-    "authors": "Amy Phung; Richard Camilli",
-    "year": 2026,
-    "publication_date": "2026-03-13",
-    "venue": "arXiv preprint",
-    "doi": "",
-    "primary_url": "http://arxiv.org/abs/2603.13585v1",
-    "pdf_url": "https://arxiv.org/pdf/2603.13585v1",
-    "source": "arXiv",
-    "matched_query": "camera sonar fusion 3D reconstruction",
-    "score": 11,
-    "reasons": [
-      "primary imaging/radar term",
-      "imaging/reconstruction term",
-      "query-title/abstract match",
-      "recent"
-    ],
-    "status": "agent-approved-candidate",
-    "first_seen": "2026-12-18",
-    "last_seen": "2026-12-18",
-    "times_seen": 2,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -21803,79 +21700,6 @@
         "preprint_only": true,
         "negative_filter": false,
         "final_version_status": "arxiv-only-no-final-version-found"
-      }
-    },
-    "track": "main"
-  },
-  {
-    "id": "doi10-48550-arxiv-2603-13585-sonar-mast3r-opti-acoustic-fusion",
-    "title": "Sonar-MASt3R: Real-Time Opti-Acoustic Fusion in Turbid, Unstructured Environments",
-    "authors": "Amy Phung; Richard Camilli",
-    "year": 2026,
-    "publication_date": "2026-06",
-    "publication_date_precision": "month",
-    "indexed_date": "2026-08-15",
-    "venue": "2026 IEEE International Conference on Robotics and Automation (ICRA)",
-    "venue_group": "IEEE",
-    "venue_type": "conference paper",
-    "doi": "10.48550/arXiv.2603.13585",
-    "primary_url": "https://doi.org/10.48550/arXiv.2603.13585",
-    "source": "Manual-ICRA-opti-acoustic-fusion-backfill",
-    "matched_query": "ICRA 2026 camera sonar opti-acoustic fusion underwater 3D reconstruction Sonar-MASt3R",
-    "score": 10,
-    "reasons": [
-      "manual-doi-seed",
-      "direct camera-sonar / opti-acoustic fusion contribution",
-      "real-time dense 3D reconstruction in turbid unstructured underwater environments",
-      "pairs MASt3R-derived dense optical correspondences with acoustic 3D geometry",
-      "validated with an opti-acoustic eye-in-hand setup across turbidity from below 0.5 to above 12 NTU",
-      "official ICRA 2026 program/awards page confirms conference paper and authorship; author publication page corroborates ICRA 2026 status",
-      "no final IEEE proceedings DOI was exposed in accessible authoritative records, so the stable arXiv DOI is retained rather than fabricating a final DOI",
-      "exact title was absent from repository code search"
-    ],
-    "topics": [
-      "camera-sonar fusion",
-      "acoustic-optical imaging",
-      "opti-acoustic fusion",
-      "underwater imaging",
-      "3D reconstruction",
-      "imaging sonar",
-      "marine robotics"
-    ],
-    "status": "agent-approved-candidate",
-    "relevance": "core",
-    "paper_type": "original research",
-    "recommendation": "add-to-main-library",
-    "summary_en": "Presents Sonar-MASt3R, a real-time opti-acoustic reconstruction method that combines dense optical correspondences from MASt3R with geometric information from acoustic 3D reconstruction. The method is designed for underwater intervention in highly turbid, unstructured scenes and is experimentally evaluated over a wide turbidity range.",
-    "needs_metadata_verification": false,
-    "metadata_verified_from": "Official IEEE ICRA 2026 program/awards page; author publication page; arXiv/DBLP bibliographic record",
-    "publication_note": "Official ICRA 2026 materials confirm the paper was presented at ICRA in June 2026. An authoritative final IEEE proceedings DOI was not surfaced in accessible records during this sweep, so the arXiv DOI is retained as the stable identifier. Newly surfaced as a repository-absent backfill during the 2026-08-15 sweep.",
-    "sources": [
-      "https://2026.ieee-icra.org/awards/",
-      "https://amyphung.github.io/publications/",
-      "https://arxiv.org/abs/2603.13585",
-      "https://dblp.org/rec/journals/corr/abs-2603-13585"
-    ],
-    "last_verified": "2026-08-15",
-    "first_seen": "2026-12-18",
-    "last_seen": "2026-12-18",
-    "times_seen": 1,
-    "final_version_status": "manual-doi-metadata-pending",
-    "agent_audit": {
-      "decision": "approved-candidate",
-      "confidence": 0.72,
-      "checks": {
-        "track": "main",
-        "primary_scope": true,
-        "core_term": true,
-        "imaging_term": true,
-        "source_ok": true,
-        "mmwave_preprint_ok": false,
-        "manual_seed": false,
-        "manual_acm_seed": false,
-        "preprint_only": false,
-        "negative_filter": false,
-        "final_version_status": "manual-doi-metadata-pending"
       }
     },
     "track": "main"
