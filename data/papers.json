@@ -5526,4 +5526,49 @@
     ],
     "last_verified": "2026-06-25"
   }
+,
+  {
+    "id": "prapplied-2026-pautc-four-dimensional-imaging-ultrasonic-timecoding",
+    "title": "Four-dimensional imaging using a one-dimensional transducer array combining photoacoustic signals with ultrasonic timecoding",
+    "authors": "Yingjie Feng; Simin Wang; Yang Liu; Qiuqin Mao; Tianxiang Zuo; Yifan Yang; Chao Tao; Xiaojun Liu",
+    "year": 2026,
+    "publication_date": "2026-09-17",
+    "venue": "Physical Review Applied 26, 034037",
+    "venue_group": "APS Physical Review",
+    "venue_type": "journal",
+    "doi": "10.1103/tkjq-xb7z",
+    "primary_url": "https://journals.aps.org/prapplied/abstract/10.1103/tkjq-xb7z",
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "topics": [
+      "photoacoustic imaging",
+      "acoustic coded imaging",
+      "ultrasonic time-coding",
+      "4D imaging",
+      "volumetric imaging",
+      "single-shot reconstruction",
+      "photoacoustic tomography",
+      "acoustic-optical imaging"
+    ],
+    "relevance": "core",
+    "summary_en": "Synchronizes optical pulses and orthogonal ultrasound emissions to encode elevation in echo delays, enabling single-shot volumetric reconstruction with a linear array and dynamic imaging at 10 Hz.",
+    "summary_cn": "同步光脉冲与正交超声发射，将高度信息编码到回波时延中，实现一维阵列单次采集三维重建及10 Hz动态成像。",
+    "why_include_en": "Direct contribution to acoustic coded imaging and joint optical-acoustic acquisition; requires targets with both optical absorption and acoustic impedance contrast.",
+    "why_include_cn": "直接涉及声学编码成像与声光联合采集；目标需要同时具有光吸收和声阻抗对比。",
+    "download_note": "APS version of record; open PDF not verified.",
+    "sources": [
+      "https://journals.aps.org/prapplied/abstract/10.1103/tkjq-xb7z",
+      "https://doi.org/10.1103/tkjq-xb7z"
+    ],
+    "last_verified": "2026-12-18",
+    "curation_origin": "Manual-publisher-verification",
+    "verification": {
+      "mode": "manual-publisher-verification",
+      "confidence": 0.99,
+      "source": "APS",
+      "final_version_status": "published",
+      "track": "main"
+    }
+  }
 ]
