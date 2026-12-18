@@ -15590,7 +15590,7 @@
     "times_seen": 3,
     "venue_group": "Other",
     "final_version_resolved": true,
-    "final_version_similarity": 1.0,
+    "final_version_similarity": 1,
     "sources": [
       "https://doi.org/10.1109/eucnc/6gsummit68295.2026.11577249",
       "http://arxiv.org/abs/2604.12466v1",
@@ -15774,7 +15774,7 @@
       }
     },
     "final_version_resolved": true,
-    "final_version_similarity": 1.0,
+    "final_version_similarity": 1,
     "sources": [
       "https://doi.org/10.1109/icra57385.2026.11697153",
       "http://arxiv.org/abs/2603.13585v1",
@@ -15883,7 +15883,7 @@
       }
     },
     "final_version_resolved": true,
-    "final_version_similarity": 1.0,
+    "final_version_similarity": 1,
     "sources": [
       "https://doi.org/10.1109/cvprf71909.2026.00617",
       "http://arxiv.org/abs/2506.03134v2",
@@ -18279,7 +18279,7 @@
       }
     },
     "final_version_resolved": true,
-    "final_version_similarity": 1.0,
+    "final_version_similarity": 1,
     "sources": [
       "https://doi.org/10.1109/tuffc.2025.3586460",
       "http://arxiv.org/abs/2412.02413v1",
@@ -18388,7 +18388,7 @@
       }
     },
     "final_version_resolved": true,
-    "final_version_similarity": 1.0,
+    "final_version_similarity": 1,
     "sources": [
       "https://doi.org/10.1007/978-3-032-06329-8_6",
       "http://arxiv.org/abs/2508.20605v1",
@@ -19060,7 +19060,7 @@
       }
     },
     "final_version_resolved": true,
-    "final_version_similarity": 1.0,
+    "final_version_similarity": 1,
     "sources": [
       "https://doi.org/10.1109/cvprw67362.2025.00362",
       "http://arxiv.org/abs/2504.03438v2",
@@ -19092,7 +19092,7 @@
     "times_seen": 1,
     "venue_group": "CVPR",
     "final_version_resolved": true,
-    "final_version_similarity": 1.0,
+    "final_version_similarity": 1,
     "sources": [
       "https://doi.org/10.1109/cvpr52734.2025.00984",
       "http://arxiv.org/abs/2504.11773v1",
@@ -23739,7 +23739,7 @@
     "times_seen": 1,
     "venue_group": "IEEE",
     "final_version_resolved": true,
-    "final_version_similarity": 1.0,
+    "final_version_similarity": 1,
     "sources": [
       "https://dblp.org/rec/journals/ral/XuJWW26",
       "https://jjq7.github.io/publications.html",
@@ -26397,78 +26397,6 @@
       }
     },
     "track": "main"
-  },
-  {
-    "id": "prapplied-2026-pautc-four-dimensional-imaging-ultrasonic-timecoding",
-    "title": "Four-dimensional imaging using a one-dimensional transducer array combining photoacoustic signals with ultrasonic timecoding",
-    "authors": "Yingjie Feng; Simin Wang; Yang Liu; Qiuqin Mao; Tianxiang Zuo; Yifan Yang; Chao Tao; Xiaojun Liu",
-    "year": 2026,
-    "publication_date": "2026-09-17",
-    "publication_date_precision": "published-day",
-    "indexed_date": "2026-08-23",
-    "venue": "Physical Review Applied",
-    "venue_group": "APS Physical Review",
-    "venue_type": "journal",
-    "doi": "10.1103/tkjq-xb7z",
-    "primary_url": "https://journals.aps.org/prapplied/abstract/10.1103/tkjq-xb7z",
-    "source": "Manual-APS-seed",
-    "matched_query": "photoacoustic imaging ultrasonic timecoding 4D volumetric one-dimensional array acoustic coded imaging",
-    "score": 10,
-    "reasons": [
-      "directly combines photoacoustic signals with ultrasonic time-coding for scan-free volumetric image formation",
-      "encodes elevational spatial information into temporal delays of orthogonally emitted ultrasound, making it a strong acoustic-coded-imaging contribution",
-      "uses a one-dimensional transducer array to recover single-shot 3D volumes without mechanical scanning or a complex two-dimensional receive array",
-      "demonstrates real-time 4D imaging by tracking a moving microbead at 10 Hz",
-      "the authoritative APS version-of-record verifies title, complete authorship, DOI, publication date, volume and article number",
-      "manual-doi-seed"
-    ],
-    "topics": [
-      "photoacoustic imaging",
-      "acoustic coded imaging",
-      "ultrasonic time-coding",
-      "4D imaging",
-      "volumetric imaging",
-      "single-shot reconstruction",
-      "photoacoustic tomography",
-      "acoustic-optical imaging"
-    ],
-    "status": "agent-watchlist",
-    "relevance": "core",
-    "paper_type": "peer-reviewed journal paper",
-    "recommendation": "add-to-main-library",
-    "summary_en": "Introduces PAUTC, a scan-free 4D photoacoustic imaging strategy that synchronizes pulsed optical excitation with orthogonal ultrasound emissions so elevational position is time-coded into scattered echoes; a 1D array then reconstructs single-shot 3D volumes and supports 10 Hz dynamic imaging.",
-    "needs_metadata_verification": false,
-    "metadata_verified_from": "American Physical Society Physical Review Applied version of record",
-    "publication_note": "APS version of record published 2026-09-17 as Physical Review Applied 26, 034037. This supersedes the earlier accepted-paper metadata recorded on 2026-08-23.",
-    "sources": [
-      "https://journals.aps.org/prapplied/abstract/10.1103/tkjq-xb7z",
-      "https://doi.org/10.1103/tkjq-xb7z"
-    ],
-    "last_verified": "2026-09-18",
-    "first_seen": "2026-12-17",
-    "last_seen": "2026-12-17",
-    "times_seen": 1,
-    "final_version_status": "manual-doi-metadata-pending",
-    "agent_audit": {
-      "decision": "candidate",
-      "confidence": 0.6666666666666666,
-      "checks": {
-        "track": "main",
-        "primary_scope": false,
-        "core_term": true,
-        "imaging_term": true,
-        "source_ok": true,
-        "mmwave_preprint_ok": false,
-        "manual_seed": false,
-        "manual_acm_seed": false,
-        "preprint_only": false,
-        "negative_filter": false,
-        "final_version_status": "manual-doi-metadata-pending"
-      }
-    },
-    "track": "main",
-    "volume": 26,
-    "article_number": "034037"
   },
   {
     "id": "kim2026-switchable-dual-focus-metalens-photoacoustic",
@@ -37281,7 +37209,7 @@
       }
     },
     "final_version_resolved": true,
-    "final_version_similarity": 1.0,
+    "final_version_similarity": 1,
     "sources": [
       "https://doi.org/10.1007/978-3-032-38260-3_37",
       "http://arxiv.org/abs/2605.08306v2",
@@ -39767,7 +39695,7 @@
       }
     },
     "final_version_resolved": true,
-    "final_version_similarity": 1.0,
+    "final_version_similarity": 1,
     "sources": [
       "https://doi.org/10.1109/vtc2026-spring68026.2026.11757733",
       "http://arxiv.org/abs/2603.25799v1",
@@ -40338,7 +40266,7 @@
       }
     },
     "final_version_resolved": true,
-    "final_version_similarity": 1.0,
+    "final_version_similarity": 1,
     "sources": [
       "https://doi.org/10.1007/s10915-026-03247-2",
       "http://arxiv.org/abs/2504.13335v2",
@@ -43580,7 +43508,7 @@
       }
     },
     "final_version_resolved": true,
-    "final_version_similarity": 1.0,
+    "final_version_similarity": 1,
     "sources": [
       "https://doi.org/10.1109/isbi60581.2025.10981242",
       "http://arxiv.org/abs/2503.17475v1",
