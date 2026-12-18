@@ -2725,6 +2725,48 @@
     }
   },
   {
+    "id": "2026-sonar-mast3r-real-time-opti-acoustic-fusion-in-turbid-unstructured-environm-049fa5e83013",
+    "title": "Sonar-MASt3R: Real-Time Opti-Acoustic Fusion in Turbid, Unstructured Environments",
+    "authors": "Amy Phung; Richard Camilli",
+    "year": 2026,
+    "publication_date": "2026-06",
+    "venue": "IEEE International Conference on Robotics and Automation (ICRA)",
+    "venue_group": "IEEE",
+    "venue_type": "conference",
+    "doi": "",
+    "primary_url": "https://dspace.mit.edu/handle/1721.1/166426",
+    "pdf_url": "https://arxiv.org/pdf/2603.13585",
+    "project_url": "https://sonar-mast3r.github.io/",
+    "code_url": "",
+    "topics": [
+      "camera-sonar fusion",
+      "acoustic-optical imaging",
+      "3D reconstruction",
+      "underwater imaging"
+    ],
+    "relevance": "core",
+    "summary_en": "Combines dense optical correspondences from MASt3R with acoustic reconstruction geometry for real-time underwater 3D reconstruction in turbid environments.",
+    "summary_cn": "融合MASt3R光学稠密对应关系与声学重建几何，实现浑浊水下环境的实时三维重建。",
+    "why_include_en": "Direct contribution to camera-sonar fusion and computational 3D imaging.",
+    "why_include_cn": "直接贡献于相机声呐融合及计算三维成像。",
+    "download_note": "MIT hosts the author final manuscript, issued June 2026. Conference held June 1–5. Candidate IEEE DOI 10.1109/icra57385.2026.11697153 not independently resolved; arXiv:2603.13585 is the preprint identifier.",
+    "sources": [
+      "https://dspace.mit.edu/handle/1721.1/166426",
+      "https://sonar-mast3r.github.io/",
+      "https://arxiv.org/abs/2603.13585",
+      "https://news.mit.edu/2026/new-imaging-system-sees-through-murky-waters-0611"
+    ],
+    "last_verified": "2026-12-19",
+    "curation_origin": "manual-primary-source-verification",
+    "verification": {
+      "mode": "manual-primary-source-verification",
+      "confidence": 0.98,
+      "source": "MIT institutional repository and author project",
+      "final_version_status": "conference presented; author final manuscript verified; proceedings DOI pending",
+      "track": "main"
+    }
+  },
+  {
     "id": "2026-imaging-hidden-objects-with-consumer-lidar-via-motion-induced-sampling-ac530193e497",
     "title": "Imaging hidden objects with consumer LiDAR via motion-induced sampling",
     "authors": "Siddharth Somasundaram; Aaron Young; Akshat Dave; Adithya Pediredla; Ramesh Raskar",
