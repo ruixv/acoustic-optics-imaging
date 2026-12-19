@@ -1785,7 +1785,7 @@
     "metadata_verified_from": "OpenAlex",
     "first_seen": "2026-11-04",
     "last_seen": "2026-12-19",
-    "times_seen": 61,
+    "times_seen": 62,
     "venue_group": null,
     "topics": [
       "photoacoustic imaging",
@@ -6648,7 +6648,7 @@
     "metadata_verified_from": "OpenAlex",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-19",
-    "times_seen": 62,
+    "times_seen": 63,
     "venue_group": null,
     "topics": [
       "photoacoustic imaging",
@@ -6941,7 +6941,7 @@
     "metadata_verified_from": "OpenAlex",
     "first_seen": "2026-12-19",
     "last_seen": "2026-12-19",
-    "times_seen": 3,
+    "times_seen": 4,
     "venue_group": null,
     "topics": [
       "photoacoustic imaging"
@@ -8632,7 +8632,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-06-26",
     "last_seen": "2026-12-19",
-    "times_seen": 1295,
+    "times_seen": 1297,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -8682,7 +8682,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-19",
     "last_seen": "2026-12-19",
-    "times_seen": 4,
+    "times_seen": 6,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -10656,7 +10656,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-18",
     "last_seen": "2026-12-19",
-    "times_seen": 18,
+    "times_seen": 20,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -14411,7 +14411,7 @@
     "metadata_verified_from": "OpenAlex",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-19",
-    "times_seen": 33,
+    "times_seen": 34,
     "venue_group": null,
     "topics": [
       "camera-sonar fusion",
@@ -15083,7 +15083,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-08-31",
     "last_seen": "2026-12-19",
-    "times_seen": 300,
+    "times_seen": 301,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -15177,7 +15177,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-08-25",
     "last_seen": "2026-12-19",
-    "times_seen": 332,
+    "times_seen": 333,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -15621,61 +15621,6 @@
         "final_version_status": "resolved-from-arxiv-to-final-venue"
       }
     }
-  },
-  {
-    "id": "2026-can-language-models-understand-mmwave-data-benchmarking-large-language-mode-932ede477355",
-    "title": "Can Language Models Understand Mmwave Data? Benchmarking Large Language Models for Mmwave Radar-Based Human Understanding",
-    "authors": "Jeongwan Shin; Jaehyeon Kim; Donguk Ko; Jaeho Choi",
-    "year": 2026,
-    "publication_date": "2026-06-01",
-    "venue": "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition- FINDINGS Track (CVPRF)",
-    "doi": "10.1109/cvprf71909.2026.00216",
-    "primary_url": "https://doi.org/10.1109/cvprf71909.2026.00216",
-    "pdf_url": "https://arxiv.org/pdf/2608.14179v1",
-    "source": "Crossref-final-version",
-    "matched_query": "4D radar point cloud CVPR",
-    "score": 11,
-    "reasons": [
-      "primary imaging/radar term",
-      "imaging/reconstruction term",
-      "query-title/abstract match",
-      "recent"
-    ],
-    "status": "agent-approved-candidate",
-    "first_seen": "2026-12-19",
-    "last_seen": "2026-12-19",
-    "times_seen": 2,
-    "final_version_status": "resolved-from-arxiv-to-final-venue",
-    "venue_group": "CVPR",
-    "topics": [
-      "mmWave radar imaging",
-      "4D radar point cloud"
-    ],
-    "track": "mmwave",
-    "agent_audit": {
-      "decision": "approved-candidate",
-      "confidence": 0.72,
-      "checks": {
-        "track": "mmwave",
-        "primary_scope": true,
-        "core_term": true,
-        "imaging_term": true,
-        "source_ok": true,
-        "mmwave_preprint_ok": false,
-        "manual_seed": false,
-        "manual_acm_seed": false,
-        "preprint_only": false,
-        "negative_filter": false,
-        "final_version_status": "resolved-from-arxiv-to-final-venue"
-      }
-    },
-    "final_version_resolved": true,
-    "final_version_similarity": 1.0,
-    "sources": [
-      "https://doi.org/10.1109/cvprf71909.2026.00216",
-      "http://arxiv.org/abs/2608.14179v1",
-      "https://arxiv.org/pdf/2608.14179v1"
-    ]
   },
   {
     "id": "2026-can-language-models-understand-mmwave-data-benchmarking-large-language-mode-932ede477355",
@@ -16742,7 +16687,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-19",
-    "times_seen": 33,
+    "times_seen": 34,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -18217,7 +18162,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-06-26",
     "last_seen": "2026-12-19",
-    "times_seen": 644,
+    "times_seen": 645,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -22422,7 +22367,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-12-18",
     "last_seen": "2026-12-19",
-    "times_seen": 105,
+    "times_seen": 120,
     "venue_group": null,
     "topics": [
       "mmWave radar imaging",
@@ -34845,7 +34790,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-19",
-    "times_seen": 272,
+    "times_seen": 280,
     "venue_group": "Science family",
     "topics": [
       "through-occlusion mmWave reconstruction"
@@ -34890,7 +34835,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-18",
     "last_seen": "2026-12-19",
-    "times_seen": 32,
+    "times_seen": 36,
     "venue_group": "Science family",
     "topics": [
       "synthetic aperture sonar",
@@ -34981,7 +34926,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-10-31",
     "last_seen": "2026-12-19",
-    "times_seen": 659,
+    "times_seen": 664,
     "venue_group": "Science family",
     "topics": [
       "radar indoor scene understanding"
@@ -35026,7 +34971,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-11-14",
     "last_seen": "2026-12-19",
-    "times_seen": 176,
+    "times_seen": 180,
     "venue_group": "Science family",
     "topics": [
       "synthetic aperture sonar",
@@ -35072,7 +35017,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-10-10",
     "last_seen": "2026-12-19",
-    "times_seen": 3731,
+    "times_seen": 3750,
     "venue_group": "Science family",
     "topics": [
       "handheld mmWave SAR"
@@ -35209,7 +35154,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-10-22",
     "last_seen": "2026-12-19",
-    "times_seen": 591,
+    "times_seen": 594,
     "venue_group": "Science family",
     "topics": [
       "synthetic aperture sonar",
@@ -35300,7 +35245,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-19",
-    "times_seen": 638,
+    "times_seen": 656,
     "venue_group": "Science family",
     "topics": [
       "mmWave radar imaging",
@@ -35347,7 +35292,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-19",
-    "times_seen": 629,
+    "times_seen": 647,
     "venue_group": "Science family",
     "topics": [
       "mmWave radar imaging",
@@ -35393,7 +35338,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-19",
-    "times_seen": 384,
+    "times_seen": 399,
     "venue_group": "Science family",
     "topics": [
       "mmWave radar imaging",
@@ -35439,7 +35384,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-18",
     "last_seen": "2026-12-19",
-    "times_seen": 108,
+    "times_seen": 126,
     "venue_group": "Science family",
     "topics": [
       "mmWave radar imaging",
@@ -35485,7 +35430,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-19",
     "last_seen": "2026-12-19",
-    "times_seen": 4,
+    "times_seen": 5,
     "venue_group": null,
     "topics": [
       "photoacoustic imaging"
@@ -37499,7 +37444,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-19",
-    "times_seen": 33,
+    "times_seen": 34,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -39171,7 +39116,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-07-07",
     "last_seen": "2026-12-19",
-    "times_seen": 603,
+    "times_seen": 604,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -48284,7 +48229,7 @@
     "metadata_verified_from": "OpenAlex",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-19",
-    "times_seen": 33,
+    "times_seen": 34,
     "venue_group": null,
     "topics": [
       "cites",
@@ -52967,7 +52912,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-18",
     "last_seen": "2026-12-19",
-    "times_seen": 9,
+    "times_seen": 10,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
