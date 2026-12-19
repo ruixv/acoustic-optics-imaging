@@ -1703,60 +1703,6 @@
     "track": "main"
   },
   {
-    "id": "2026-pacthub-a-large-scale-structured-experimental-dataset-for-three-dimensional-658f437d0c5f",
-    "title": "PACTHub: a large-scale structured experimental dataset for three-dimensional photoacoustic computed tomography",
-    "authors": "Zhibo Xiao; Xuanhao Wang; Hao Huang; Fan Meng; Xuran Zhou; Xiali Gao; Yang Xiao; Junhui Shi",
-    "year": 2026,
-    "publication_date": "2026-11-03",
-    "venue": "arXiv",
-    "doi": "10.48550/arxiv.2611.18689",
-    "primary_url": "https://doi.org/10.48550/arxiv.2611.18689",
-    "pdf_url": "https://arxiv.org/pdf/2611.18689",
-    "source": "OpenAlex cited-by",
-    "matched_query": "cites core: Three-dimensional aperture-driven photoacoustic tomography (3D-ADPAT)",
-    "score": 13,
-    "reasons": [
-      "core wave-sensing term",
-      "imaging/reconstruction term",
-      "query-title/abstract match",
-      "recent",
-      "cites-core-paper"
-    ],
-    "status": "agent-watchlist",
-    "cites_core": true,
-    "cited_core_paper": "wang2026-3d-adpat",
-    "cited_core_title": "Three-dimensional aperture-driven photoacoustic tomography (3D-ADPAT)",
-    "cited_core_doi": "10.1126/sciadv.aeb7362",
-    "citation_source": "OpenAlex cited-by graph",
-    "metadata_verified_from": "OpenAlex",
-    "first_seen": "2026-12-08",
-    "last_seen": "2026-12-19",
-    "times_seen": 58,
-    "venue_group": null,
-    "topics": [
-      "photoacoustic imaging",
-      "3D reconstruction"
-    ],
-    "track": "main",
-    "agent_audit": {
-      "decision": "candidate",
-      "confidence": 0.75,
-      "checks": {
-        "track": "main",
-        "primary_scope": false,
-        "core_term": true,
-        "imaging_term": true,
-        "source_ok": true,
-        "mmwave_preprint_ok": false,
-        "manual_seed": false,
-        "manual_acm_seed": false,
-        "preprint_only": false,
-        "negative_filter": false,
-        "final_version_status": "not-needed"
-      }
-    }
-  },
-  {
     "id": "2026-scalable-photoacoustic-tomography-implementations-accounting-for-the-spatia-6357ec2dad70",
     "title": "Scalable photoacoustic tomography implementations accounting for the spatial impulse response of transducers",
     "authors": "Trung-Thai Do; Paul Escande; Caroline Chaux; Jérôme Gâteau; Hwee Kuan Lee",
@@ -1839,7 +1785,7 @@
     "metadata_verified_from": "OpenAlex",
     "first_seen": "2026-11-04",
     "last_seen": "2026-12-19",
-    "times_seen": 57,
+    "times_seen": 58,
     "venue_group": null,
     "topics": [
       "photoacoustic imaging",
@@ -6675,6 +6621,59 @@
     "track": "main"
   },
   {
+    "id": "2026-pacthub-a-large-scale-structured-experimental-dataset-for-three-dimensional-658f437d0c5f",
+    "title": "PACTHub: a large-scale structured experimental dataset for three-dimensional photoacoustic computed tomography",
+    "authors": "Zhibo Xiao; Xuanhao Wang; Hao Huang; Fan Meng; Xuran Zhou; Xiali Gao; Yang Xiao; Junhui Shi",
+    "year": 2026,
+    "publication_date": "2026-11-03",
+    "venue": "arXiv",
+    "doi": "10.48550/arxiv.2611.18689",
+    "primary_url": "https://doi.org/10.48550/arxiv.2611.18689",
+    "pdf_url": "https://arxiv.org/pdf/2611.18689",
+    "source": "OpenAlex cited-by",
+    "matched_query": "cites core: OpenQPAIData: Measurements of test objects with reference labels for quantitative photoacoustic imaging research",
+    "score": 11,
+    "reasons": [
+      "core wave-sensing term",
+      "imaging/reconstruction term",
+      "recent",
+      "cites-core-paper"
+    ],
+    "status": "agent-watchlist",
+    "cites_core": true,
+    "cited_core_paper": "grohl2026-openqpaidata-quantitative-photoacoustic-imaging",
+    "cited_core_title": "OpenQPAIData: Measurements of test objects with reference labels for quantitative photoacoustic imaging research",
+    "cited_core_doi": "10.1038/s41597-026-08004-6",
+    "citation_source": "OpenAlex cited-by graph",
+    "metadata_verified_from": "OpenAlex",
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-19",
+    "times_seen": 59,
+    "venue_group": null,
+    "topics": [
+      "photoacoustic imaging",
+      "3D reconstruction"
+    ],
+    "track": "main",
+    "agent_audit": {
+      "decision": "candidate",
+      "confidence": 0.7333333333333333,
+      "checks": {
+        "track": "main",
+        "primary_scope": false,
+        "core_term": true,
+        "imaging_term": true,
+        "source_ok": true,
+        "mmwave_preprint_ok": false,
+        "manual_seed": false,
+        "manual_acm_seed": false,
+        "preprint_only": false,
+        "negative_filter": false,
+        "final_version_status": "not-needed"
+      }
+    }
+  },
+  {
     "id": "liu2026-ogrr-net-observation-guided-residual-refinement",
     "title": "OGRR-Net: observation-guided residual refinement learning for photoacoustic imaging",
     "authors": "Qi Liu; Fengchen Luo; Hengrong Lan; Fei Gao; Siyu Liu",
@@ -8581,7 +8580,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-06-26",
     "last_seen": "2026-12-19",
-    "times_seen": 1287,
+    "times_seen": 1289,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -8631,7 +8630,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-19",
     "last_seen": "2026-12-19",
-    "times_seen": 2,
+    "times_seen": 4,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -10605,7 +10604,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-18",
     "last_seen": "2026-12-19",
-    "times_seen": 10,
+    "times_seen": 12,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -14360,7 +14359,7 @@
     "metadata_verified_from": "OpenAlex",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-19",
-    "times_seen": 29,
+    "times_seen": 30,
     "venue_group": null,
     "topics": [
       "camera-sonar fusion",
@@ -15032,7 +15031,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-08-31",
     "last_seen": "2026-12-19",
-    "times_seen": 296,
+    "times_seen": 297,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -15079,7 +15078,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-08-25",
     "last_seen": "2026-12-19",
-    "times_seen": 328,
+    "times_seen": 329,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -15919,7 +15918,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-10-27",
     "last_seen": "2026-12-19",
-    "times_seen": 69,
+    "times_seen": 70,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -16495,7 +16494,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-19",
-    "times_seen": 29,
+    "times_seen": 30,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -17923,7 +17922,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-06-26",
     "last_seen": "2026-12-19",
-    "times_seen": 640,
+    "times_seen": 641,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -22128,7 +22127,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-12-18",
     "last_seen": "2026-12-19",
-    "times_seen": 45,
+    "times_seen": 60,
     "venue_group": null,
     "topics": [
       "mmWave radar imaging",
@@ -34551,7 +34550,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-19",
-    "times_seen": 240,
+    "times_seen": 248,
     "venue_group": "Science family",
     "topics": [
       "through-occlusion mmWave reconstruction"
@@ -34596,7 +34595,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-18",
     "last_seen": "2026-12-19",
-    "times_seen": 16,
+    "times_seen": 20,
     "venue_group": "Science family",
     "topics": [
       "synthetic aperture sonar",
@@ -34687,7 +34686,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-10-31",
     "last_seen": "2026-12-19",
-    "times_seen": 639,
+    "times_seen": 644,
     "venue_group": "Science family",
     "topics": [
       "radar indoor scene understanding"
@@ -34732,7 +34731,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-11-14",
     "last_seen": "2026-12-19",
-    "times_seen": 160,
+    "times_seen": 164,
     "venue_group": "Science family",
     "topics": [
       "synthetic aperture sonar",
@@ -34778,7 +34777,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-10-10",
     "last_seen": "2026-12-19",
-    "times_seen": 3655,
+    "times_seen": 3674,
     "venue_group": "Science family",
     "topics": [
       "handheld mmWave SAR"
@@ -34915,7 +34914,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-10-22",
     "last_seen": "2026-12-19",
-    "times_seen": 579,
+    "times_seen": 582,
     "venue_group": "Science family",
     "topics": [
       "synthetic aperture sonar",
@@ -35006,7 +35005,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-19",
-    "times_seen": 566,
+    "times_seen": 584,
     "venue_group": "Science family",
     "topics": [
       "mmWave radar imaging",
@@ -35053,7 +35052,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-19",
-    "times_seen": 557,
+    "times_seen": 575,
     "venue_group": "Science family",
     "topics": [
       "mmWave radar imaging",
@@ -35099,7 +35098,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-19",
-    "times_seen": 323,
+    "times_seen": 339,
     "venue_group": "Science family",
     "topics": [
       "mmWave radar imaging",
@@ -35145,7 +35144,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-18",
     "last_seen": "2026-12-19",
-    "times_seen": 36,
+    "times_seen": 54,
     "venue_group": "Science family",
     "topics": [
       "mmWave radar imaging",
@@ -35158,6 +35157,51 @@
       "checks": {
         "track": "mmwave",
         "primary_scope": true,
+        "core_term": true,
+        "imaging_term": true,
+        "source_ok": true,
+        "mmwave_preprint_ok": false,
+        "manual_seed": false,
+        "manual_acm_seed": false,
+        "preprint_only": false,
+        "negative_filter": false,
+        "final_version_status": "not-needed"
+      }
+    }
+  },
+  {
+    "id": "2027-fast-functional-photoacoustic-microscopy-with-an-opto-acoustically-confocal-9c0380599356",
+    "title": "Fast functional photoacoustic microscopy with an opto-acoustically confocal polygon scanner for continuous monitoring of vascular-targeted photodynamic therapy",
+    "authors": "Rongrui Zhang; Jing Lv; Jing Liu; Jing Wang; Lei Fu; Weihui Zeng; Qiangzhou Rong; Cuiping Yao",
+    "year": 2027,
+    "publication_date": "2027-05-01",
+    "venue": "Optics &amp; Laser Technology",
+    "doi": "10.1016/j.optlastec.2026.117498",
+    "primary_url": "https://doi.org/10.1016/j.optlastec.2026.117498",
+    "pdf_url": "",
+    "source": "Crossref",
+    "matched_query": "photoacoustic imaging acoustic hologram",
+    "score": 8,
+    "reasons": [
+      "primary imaging/radar term",
+      "query-title/abstract match",
+      "recent"
+    ],
+    "status": "agent-watchlist",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "times_seen": 1,
+    "venue_group": null,
+    "topics": [
+      "photoacoustic imaging"
+    ],
+    "track": "main",
+    "agent_audit": {
+      "decision": "candidate",
+      "confidence": 0.5333333333333333,
+      "checks": {
+        "track": "main",
+        "primary_scope": false,
         "core_term": true,
         "imaging_term": true,
         "source_ok": true,
@@ -37160,7 +37204,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-19",
-    "times_seen": 29,
+    "times_seen": 30,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -37820,7 +37864,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-08-27",
     "last_seen": "2026-12-19",
-    "times_seen": 214,
+    "times_seen": 215,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -38832,7 +38876,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-07-07",
     "last_seen": "2026-12-19",
-    "times_seen": 599,
+    "times_seen": 600,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -39122,7 +39166,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-06-26",
     "last_seen": "2026-12-19",
-    "times_seen": 423,
+    "times_seen": 424,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -41093,7 +41137,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-06-26",
     "last_seen": "2026-12-19",
-    "times_seen": 423,
+    "times_seen": 424,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -42138,7 +42182,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-13",
     "last_seen": "2026-12-19",
-    "times_seen": 17,
+    "times_seen": 18,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -47945,7 +47989,7 @@
     "metadata_verified_from": "OpenAlex",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-19",
-    "times_seen": 29,
+    "times_seen": 30,
     "venue_group": null,
     "topics": [
       "cites",
@@ -52628,7 +52672,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-18",
     "last_seen": "2026-12-19",
-    "times_seen": 5,
+    "times_seen": 6,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
