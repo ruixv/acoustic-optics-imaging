@@ -1,5 +1,44 @@
 [
   {
+    "id": "zhang2026-sparse-xact-inr",
+    "title": "Self-supervised, physics-driven sparse-array XACT reconstruction using sinusoidal implicit neural representation",
+    "authors": "Zhaoxu Zhang; Guanghang Jin; Zhaoji Xu; Yue Zhao",
+    "publication_date": "2026-12-15",
+    "venue": "Biomedical Physics & Engineering Express",
+    "doi": "10.1088/2057-1976/aeb6f4",
+    "primary_url": "https://iopscience.iop.org/article/10.1088/2057-1976/aeb6f4/meta",
+    "topics": [
+      "acoustic imaging",
+      "X-ray induced acoustic tomography",
+      "implicit neural representation",
+      "physics-informed reconstruction"
+    ],
+    "relevance": "core",
+    "summary_en": "A sinusoidal coordinate network represents initial acoustic pressure and is optimized against measured waveforms using a differentiable j-Wave simulator. Sparse-array reconstruction is evaluated on simulated bone datasets.",
+    "summary_cn": "采用正弦隐式神经网络表示初始声压，并结合可微 j-Wave 声传播模型进行波形拟合；在仿真骨骼数据上验证稀疏阵列重建。",
+    "why_include_en": "Direct contribution to physics-driven acoustic inverse imaging with sparse measurements.",
+    "why_include_cn": "直接涉及稀疏声学测量下的物理驱动逆成像。",
+    "sources": [
+      "https://iopscience.iop.org/article/10.1088/2057-1976/aeb6f4/meta"
+    ],
+    "year": 2026,
+    "venue_group": "Biomedical Physics & Engineering Express",
+    "venue_type": "journal",
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "download_note": "Published journal article, 12 065064; accepted 2026-10-20. Open PDF not verified.",
+    "last_verified": "2026-12-19",
+    "curation_origin": "Manual-publisher-verification",
+    "verification": {
+      "mode": "manual-publisher-verification",
+      "confidence": 0.98,
+      "source": "IOP Publishing",
+      "final_version_status": "published-online",
+      "track": "main"
+    }
+  },
+  {
     "id": "chen2026-rgb-acoustic-holography",
     "title": "Acoustic Color Holography With RGB-Encoded Visualization by Top-Down Inverse Design of Metasurfaces",
     "authors": "Hong-Gen Chen; Yu Liu; Hao-Wen Dong; Yue-Sheng Wang",
