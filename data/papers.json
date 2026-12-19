@@ -1,5 +1,85 @@
 [
   {
+    "id": "chen2026-rgb-acoustic-holography",
+    "title": "Acoustic Color Holography With RGB-Encoded Visualization by Top-Down Inverse Design of Metasurfaces",
+    "authors": "Hong-Gen Chen; Yu Liu; Hao-Wen Dong; Yue-Sheng Wang",
+    "publication_date": "2026-12-15",
+    "venue": "Advanced Materials",
+    "doi": "10.1002/adma.76080",
+    "primary_url": "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adma.76080",
+    "topics": [
+      "acoustic holography",
+      "frequency multiplexing",
+      "acoustic metasurfaces",
+      "inverse design"
+    ],
+    "relevance": "core",
+    "summary_en": "Frequency-selective metasurface elements reconstruct three acoustic pressure patterns that are mapped to RGB channels for color holographic visualization.",
+    "summary_cn": "利用频率选择性超表面重建三个声压分布，并映射至 RGB 通道实现彩色全息可视化。",
+    "why_include_en": "Direct contribution to frequency-multiplexed acoustic holography and inverse design.",
+    "why_include_cn": "直接贡献于频率复用声学全息与逆向设计。",
+    "sources": [
+      "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adma.76080",
+      "https://visualize.jove.com/43188999-acoustic-color-holography-with-rgb-encoded-visualization-by-top-down-inverse-design-of-metasurfaces"
+    ],
+    "year": 2026,
+    "venue_group": "Advanced Materials",
+    "venue_type": "journal",
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "download_note": "Published online; open PDF not verified.",
+    "last_verified": "2026-12-19",
+    "curation_origin": "Manual-publisher-verification",
+    "verification": {
+      "mode": "manual-publisher-verification",
+      "confidence": 0.98,
+      "source": "Wiley",
+      "final_version_status": "published-online",
+      "track": "main"
+    }
+  },
+  {
+    "id": "lu2026-multilayer-ultrasonic-reconstruction",
+    "title": "3-D ultrasonic volumetric reconstruction of multilayer structures via hybrid Bisection-Newton ray-tracing DAS with row-column-addressed array",
+    "authors": "Jiang Lu; Xuan Li; Shijun Wang; Yuncheng Zhang; Lishuai Liu; Yanxun Xiang",
+    "publication_date": "2026-12-09",
+    "venue": "Ultrasonics",
+    "doi": "10.1016/j.ultras.2026.108406",
+    "primary_url": "https://pubmed.ncbi.nlm.nih.gov/43171920/",
+    "topics": [
+      "ultrasonic imaging",
+      "volumetric reconstruction",
+      "ray tracing",
+      "delay-and-sum"
+    ],
+    "relevance": "core",
+    "summary_en": "Combines hybrid Bisection-Newton ray tracing with delay-and-sum reconstruction for volumetric imaging of multilayer structures using a row-column-addressed array.",
+    "summary_cn": "结合混合二分法与牛顿法射线追踪及延时求和，实现行列寻址阵列的多层结构三维重建。",
+    "why_include_en": "Directly relevant to physics-based ultrasonic volumetric reconstruction.",
+    "why_include_cn": "直接相关于基于物理模型的超声三维重建。",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/43171920/",
+      "https://doi.org/10.1016/j.ultras.2026.108406"
+    ],
+    "year": 2026,
+    "venue_group": "Ultrasonics",
+    "venue_type": "journal",
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "download_note": "Published online; open PDF not verified.",
+    "last_verified": "2026-12-19",
+    "curation_origin": "Manual-publisher-verification",
+    "verification": {
+      "mode": "manual-publisher-verification",
+      "confidence": 0.98,
+      "source": "PubMed",
+      "final_version_status": "published-online",
+      "track": "main"
+    }
+  },
+  {
     "id": "daghlian2026-acoustic-tumour-paint",
     "title": "Acoustic tumour paint for real-time imaging, surgical guidance and recurrence monitoring of brain tumours with ultrasound",
     "authors": "George H. Daghlian; Claire Rabut; Pierina Barturen-Larrea; Hongyi Richard Li; Ruth Vorder Bruegge; Ann Liu; Rebecca M. Jones-Sinnott; Dina Malounda; Haein An; Trevor Fochtman; Gianmarco F. Pinton; Mikhail G. Shapiro",
