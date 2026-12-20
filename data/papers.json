@@ -1,84 +1,5 @@
 [
   {
-    "id": "photoacoustics2026-multimodal-adjoint-state-qpat",
-    "title": "A multimodal adjoint-state formulation of Quantitative Photoacoustic Tomography with external acoustic sources",
-    "authors": "Manne Segerlund; Torbjörn Löfqvist",
-    "publication_date": "2026-08-26",
-    "venue": "Photoacoustics",
-    "doi": "10.1016/j.pacs.2026.100872",
-    "primary_url": "https://doi.org/10.1016/j.pacs.2026.100872",
-    "topics": [
-      "photoacoustic imaging",
-      "acoustic imaging",
-      "inverse problems",
-      "multimodal reconstruction"
-    ],
-    "relevance": "core",
-    "summary_en": "Joint inversion uses external ultrasound and photoacoustic measurements to estimate optical absorption, density and compressibility through an adjoint-state PDE formulation. Validation is numerical in two dimensions.",
-    "summary_cn": "结合外部超声与光声测量，通过伴随状态偏微分方程约束反演光吸收、密度及可压缩性；采用二维数值仿真验证。",
-    "why_include_en": "Direct methodological contribution to acoustic or acoustic-optical computational imaging.",
-    "why_include_cn": "直接贡献于声学或声光计算成像方法。",
-    "sources": [
-      "https://pubmed.ncbi.nlm.nih.gov/42724679/",
-      "https://doi.org/10.1016/j.pacs.2026.100872"
-    ],
-    "year": 2026,
-    "venue_group": "Photoacoustics",
-    "venue_type": "journal",
-    "pdf_url": "",
-    "project_url": "",
-    "code_url": "",
-    "download_note": "Published journal article, 51, 100872; October 2026 collection.",
-    "last_verified": "2026-12-20",
-    "curation_origin": "Manual-PubMed-verification",
-    "verification": {
-      "mode": "manual-metadata-verification",
-      "confidence": 0.98,
-      "source": "PubMed",
-      "final_version_status": "published",
-      "track": "main"
-    }
-  },
-  {
-    "id": "advsci-2026-superresolution-acoustic-meta-hologram-amplitude-phase",
-    "title": "Super-Resolution and High-Data-Density Acoustic Meta-Hologram via Amplitude and Phase Coupling",
-    "authors": "Xiao Guo; Xinzong Wang; Guoshen Tang; Haohan Zeng; Siqi Fan; Xinghao Hu; Youyu Mo; Zhenyu He; Tingting Li; Hui Xu; Jiao Shen; Haiyan Fan; Xiaoxiang Gao; Yifan Zhu; Hui Zhang; Badreddine Assouar",
-    "publication_date": "2026-06-24",
-    "venue": "Advanced Science",
-    "doi": "10.1002/advs.76251",
-    "primary_url": "https://doi.org/10.1002/advs.76251",
-    "topics": [
-      "acoustic holography",
-      "acoustic metasurfaces",
-      "amplitude-phase coupling"
-    ],
-    "relevance": "core",
-    "summary_en": "Coupled amplitude and phase modulation under energy conservation constraints enables finer synthesized acoustic holographic fields at limited spatial bandwidth, with theoretical, simulation and experimental validation.",
-    "summary_cn": "利用能量守恒约束下的振幅与相位耦合调制，在有限空间带宽下合成更精细的声学全息场，并进行理论、仿真和实验验证。",
-    "why_include_en": "Direct methodological contribution to acoustic or acoustic-optical computational imaging.",
-    "why_include_cn": "直接贡献于声学或声光计算成像方法。",
-    "sources": [
-      "https://pubmed.ncbi.nlm.nih.gov/42338342/",
-      "https://doi.org/10.1002/advs.76251"
-    ],
-    "year": 2026,
-    "venue_group": "Advanced Science",
-    "venue_type": "journal",
-    "pdf_url": "",
-    "project_url": "",
-    "code_url": "",
-    "download_note": "Published journal article, 13(52), e76251.",
-    "last_verified": "2026-12-20",
-    "curation_origin": "Manual-PubMed-verification",
-    "verification": {
-      "mode": "manual-metadata-verification",
-      "confidence": 0.98,
-      "source": "PubMed",
-      "final_version_status": "published",
-      "track": "main"
-    }
-  },
-  {
     "id": "zhang2026-sparse-xact-inr",
     "title": "Self-supervised, physics-driven sparse-array XACT reconstruction using sinusoidal implicit neural representation",
     "authors": "Zhaoxu Zhang; Guanghang Jin; Zhaoji Xu; Yue Zhao",
@@ -2301,6 +2222,46 @@
     }
   },
   {
+    "id": "photoacoustics2026-multimodal-adjoint-state-qpat",
+    "title": "A multimodal adjoint-state formulation of Quantitative Photoacoustic Tomography with external acoustic sources",
+    "authors": "Manne Segerlund; Torbjörn Löfqvist",
+    "publication_date": "2026-08-26",
+    "venue": "Photoacoustics",
+    "doi": "10.1016/j.pacs.2026.100872",
+    "primary_url": "https://doi.org/10.1016/j.pacs.2026.100872",
+    "topics": [
+      "photoacoustic imaging",
+      "acoustic imaging",
+      "inverse problems",
+      "multimodal reconstruction"
+    ],
+    "relevance": "core",
+    "summary_en": "Joint inversion uses external ultrasound and photoacoustic measurements to estimate optical absorption, density and compressibility through an adjoint-state PDE formulation. Validation is numerical in two dimensions.",
+    "summary_cn": "结合外部超声与光声测量，通过伴随状态偏微分方程约束反演光吸收、密度及可压缩性；采用二维数值仿真验证。",
+    "why_include_en": "Direct methodological contribution to acoustic or acoustic-optical computational imaging.",
+    "why_include_cn": "直接贡献于声学或声光计算成像方法。",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/42724679/",
+      "https://doi.org/10.1016/j.pacs.2026.100872"
+    ],
+    "year": 2026,
+    "venue_group": "Photoacoustics",
+    "venue_type": "journal",
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "download_note": "Published journal article, 51, 100872; October 2026 collection.",
+    "last_verified": "2026-12-20",
+    "curation_origin": "Manual-PubMed-verification",
+    "verification": {
+      "mode": "manual-metadata-verification",
+      "confidence": 0.98,
+      "source": "PubMed",
+      "final_version_status": "published",
+      "track": "main"
+    }
+  },
+  {
     "id": "2026-performance-evaluation-of-yolo-models-for-target-detection-from-ocean-sides-3bfd17ec88a3",
     "title": "Performance evaluation of YOLO models for target detection from ocean sidescan sonar imagery",
     "authors": "Dandan Liu; Hao Chen; Jiajie Chen; Yuxiang Ding; Jiahua Zhu",
@@ -2794,6 +2755,45 @@
       "confidence": 0.95,
       "source": "Publisher and authoritative bibliographic index",
       "final_version_status": "published-online",
+      "track": "main"
+    }
+  },
+  {
+    "id": "advsci-2026-superresolution-acoustic-meta-hologram-amplitude-phase",
+    "title": "Super-Resolution and High-Data-Density Acoustic Meta-Hologram via Amplitude and Phase Coupling",
+    "authors": "Xiao Guo; Xinzong Wang; Guoshen Tang; Haohan Zeng; Siqi Fan; Xinghao Hu; Youyu Mo; Zhenyu He; Tingting Li; Hui Xu; Jiao Shen; Haiyan Fan; Xiaoxiang Gao; Yifan Zhu; Hui Zhang; Badreddine Assouar",
+    "publication_date": "2026-06-24",
+    "venue": "Advanced Science",
+    "doi": "10.1002/advs.76251",
+    "primary_url": "https://doi.org/10.1002/advs.76251",
+    "topics": [
+      "acoustic holography",
+      "acoustic metasurfaces",
+      "amplitude-phase coupling"
+    ],
+    "relevance": "core",
+    "summary_en": "Coupled amplitude and phase modulation under energy conservation constraints enables finer synthesized acoustic holographic fields at limited spatial bandwidth, with theoretical, simulation and experimental validation.",
+    "summary_cn": "利用能量守恒约束下的振幅与相位耦合调制，在有限空间带宽下合成更精细的声学全息场，并进行理论、仿真和实验验证。",
+    "why_include_en": "Direct methodological contribution to acoustic or acoustic-optical computational imaging.",
+    "why_include_cn": "直接贡献于声学或声光计算成像方法。",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/42338342/",
+      "https://doi.org/10.1002/advs.76251"
+    ],
+    "year": 2026,
+    "venue_group": "Advanced Science",
+    "venue_type": "journal",
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "download_note": "Published journal article, 13(52), e76251.",
+    "last_verified": "2026-12-20",
+    "curation_origin": "Manual-PubMed-verification",
+    "verification": {
+      "mode": "manual-metadata-verification",
+      "confidence": 0.98,
+      "source": "PubMed",
+      "final_version_status": "published",
       "track": "main"
     }
   },
