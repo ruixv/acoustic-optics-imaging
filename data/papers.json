@@ -1,44 +1,5 @@
 [
   {
-    "id": "ryu2026-activation-pinn-acousto-optic-tomography",
-    "title": "Effect of Activation Functions in Physics-Informed Neural Networks for Acousto-Optic Tomography",
-    "authors": "Taehyun Ryu; Risako Tanigawa; Kenji Ishikawa; Yasuhiro Oikawa",
-    "publication_date": "2026",
-    "year": 2026,
-    "venue": "European Signal Processing Conference (EUSIPCO)",
-    "venue_group": "EUSIPCO",
-    "venue_type": "conference",
-    "doi": "",
-    "primary_url": "https://www.eurasip.org/Proceedings/Eusipco/Eusipco2026/pdfs/0000336.pdf",
-    "pdf_url": "https://www.eurasip.org/Proceedings/Eusipco/Eusipco2026/pdfs/0000336.pdf",
-    "project_url": "",
-    "code_url": "",
-    "topics": [
-      "acousto-optic imaging",
-      "sound field reconstruction",
-      "physics-informed neural networks",
-      "implicit neural representation"
-    ],
-    "relevance": "core",
-    "summary_en": "Compares sinusoidal and tanh networks constrained by the wave equation for recovering transient pressure fields from sparse optical projections. Numerical experiments show similar interpolation quality but better temporal extrapolation with sinusoidal activations under a fixed training budget.",
-    "summary_cn": "比较波动方程约束下的正弦与 tanh 网络，利用稀疏光学投影重建瞬态声压场。数值实验中两者插值表现接近，但固定训练预算下正弦激活的时间外推更可靠。",
-    "why_include_en": "Directly addresses sparse acousto-optic tomography and wavefield reconstruction.",
-    "why_include_cn": "直接研究稀疏声光断层成像与声场重建。",
-    "sources": [
-      "https://www.eurasip.org/Proceedings/Eusipco/Eusipco2026/pdfs/0000336.pdf"
-    ],
-    "download_note": "Official EUSIPCO 2026 proceedings, pp. 336–340; DOI and exact publication day not verified. Numerical validation only.",
-    "last_verified": "2026-12-20",
-    "curation_origin": "manual-proceedings-verification",
-    "verification": {
-      "mode": "manual-proceedings-verification",
-      "confidence": 0.98,
-      "source": "EURASIP official proceedings",
-      "final_version_status": "published",
-      "track": "main"
-    }
-  },
-  {
     "id": "zhang2026-sparse-xact-inr",
     "title": "Self-supervised, physics-driven sparse-array XACT reconstruction using sinusoidal implicit neural representation",
     "authors": "Zhaoxu Zhang; Guanghang Jin; Zhaoji Xu; Yue Zhao",
@@ -3527,6 +3488,45 @@
       "confidence": 0.9,
       "source": "OpenAlex cited-by",
       "final_version_status": "not-needed",
+      "track": "main"
+    }
+  },
+  {
+    "id": "ryu2026-activation-pinn-acousto-optic-tomography",
+    "title": "Effect of Activation Functions in Physics-Informed Neural Networks for Acousto-Optic Tomography",
+    "authors": "Taehyun Ryu; Risako Tanigawa; Kenji Ishikawa; Yasuhiro Oikawa",
+    "publication_date": "2026",
+    "year": 2026,
+    "venue": "European Signal Processing Conference (EUSIPCO)",
+    "venue_group": "EUSIPCO",
+    "venue_type": "conference",
+    "doi": "",
+    "primary_url": "https://www.eurasip.org/Proceedings/Eusipco/Eusipco2026/pdfs/0000336.pdf",
+    "pdf_url": "https://www.eurasip.org/Proceedings/Eusipco/Eusipco2026/pdfs/0000336.pdf",
+    "project_url": "",
+    "code_url": "",
+    "topics": [
+      "acousto-optic imaging",
+      "sound field reconstruction",
+      "physics-informed neural networks",
+      "implicit neural representation"
+    ],
+    "relevance": "core",
+    "summary_en": "Compares sinusoidal and tanh networks constrained by the wave equation for recovering transient pressure fields from sparse optical projections. Numerical experiments show similar interpolation quality but better temporal extrapolation with sinusoidal activations under a fixed training budget.",
+    "summary_cn": "比较波动方程约束下的正弦与 tanh 网络，利用稀疏光学投影重建瞬态声压场。数值实验中两者插值表现接近，但固定训练预算下正弦激活的时间外推更可靠。",
+    "why_include_en": "Directly addresses sparse acousto-optic tomography and wavefield reconstruction.",
+    "why_include_cn": "直接研究稀疏声光断层成像与声场重建。",
+    "sources": [
+      "https://www.eurasip.org/Proceedings/Eusipco/Eusipco2026/pdfs/0000336.pdf"
+    ],
+    "download_note": "Official EUSIPCO 2026 proceedings, pp. 336–340; DOI and exact publication day not verified. Numerical validation only.",
+    "last_verified": "2026-12-20",
+    "curation_origin": "manual-proceedings-verification",
+    "verification": {
+      "mode": "manual-proceedings-verification",
+      "confidence": 0.98,
+      "source": "EURASIP official proceedings",
+      "final_version_status": "published",
       "track": "main"
     }
   },
