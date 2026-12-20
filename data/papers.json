@@ -1,45 +1,5 @@
 [
   {
-    "id": "hao2026-acoustic-inverse-rendering",
-    "title": "Acoustic Inverse Rendering for Room Reconstruction and Reflectance Estimation",
-    "authors": "Yiduo Hao; Yiwei Tang; Jiayang Li; Zitong Lan; Haowen Lai; Romit Roy Choudhury; Mingmin Zhao",
-    "venue": "NeurIPS",
-    "venue_group": "NeurIPS",
-    "venue_type": "conference",
-    "publication_date": "",
-    "doi": "",
-    "primary_url": "https://waves.seas.upenn.edu/publications/",
-    "topics": [
-      "acoustic imaging",
-      "acoustic inverse rendering",
-      "room geometry",
-      "acoustic reflectance"
-    ],
-    "relevance": "core",
-    "summary_en": "Uses directional features derived from room impulse responses to condition a diffusion model for panoramic geometry and acoustic reflectance estimation.",
-    "summary_cn": "利用房间脉冲响应的方向特征约束扩散模型，估计全景几何与声学反射属性。",
-    "why_include_en": "Direct acoustic inverse imaging of indoor geometry and material-related acoustic properties.",
-    "why_include_cn": "直接研究室内几何与声学反射属性的声学逆成像。",
-    "sources": [
-      "https://waves.seas.upenn.edu/publications/",
-      "https://jalammar.github.io/neurips_2026/p/148227/"
-    ],
-    "download_note": "Author institution lists NeurIPS 2026, December. Conference index uses alternate title What Sound Tells You About the Room; official proceedings title, DOI and presentation type not verified.",
-    "verification": {
-      "mode": "manual-institution-verification",
-      "confidence": 0.9,
-      "source": "University of Pennsylvania WAVES Lab",
-      "final_version_status": "conference-listed-by-authors",
-      "track": "main"
-    },
-    "year": 2026,
-    "pdf_url": "",
-    "project_url": "",
-    "code_url": "",
-    "last_verified": "2026-12-21",
-    "curation_origin": "Manual-literature-verification"
-  },
-  {
     "id": "zhang2026-transcranial-photoacoustic-metasurface",
     "title": "Transcranial photoacoustic metasurface",
     "authors": "Shisheng Zhang; Huiling Chen; Yi Huang; Zhen Luo; Hengrong Lan; Fei Gao",
@@ -70,45 +30,6 @@
       "confidence": 0.9,
       "source": "bioRxiv directory",
       "final_version_status": "preprint-only",
-      "track": "main"
-    },
-    "year": 2026,
-    "pdf_url": "",
-    "project_url": "",
-    "code_url": "",
-    "last_verified": "2026-12-21",
-    "curation_origin": "Manual-literature-verification"
-  },
-  {
-    "id": "ni2026-multiplexed-phase-acoustic-metasurface",
-    "title": "A multiplexed-phase acoustic metasurface for flexible shaping of ultrasonic focal regions",
-    "authors": "Jintao Ni; Ye Jiang; Xu Guo; Jiehe Wang; Bo Ma; Zheng You",
-    "venue": "Journal of the Acoustical Society of America",
-    "venue_group": "JASA",
-    "venue_type": "journal",
-    "publication_date": "2026-12",
-    "doi": "10.1121/10.0047706",
-    "primary_url": "https://doi.org/10.1121/10.0047706",
-    "topics": [
-      "acoustic holography",
-      "acoustic metasurface",
-      "ultrasonic focusing"
-    ],
-    "relevance": "related",
-    "summary_en": "A passive single-layer acoustic metasurface uses multiplexed phase design to shape ultrasonic focal patterns.",
-    "summary_cn": "利用复用相位设计的单层被动声学超表面形成预设超声焦域。",
-    "why_include_en": "Relevant to spatial acoustic encoding and field control rather than direct inverse imaging.",
-    "why_include_cn": "与空间声学编码及声场控制相关，并非直接逆成像。",
-    "sources": [
-      "https://pubs.aip.org/asa/jasa/issue/160/6",
-      "https://doi.org/10.1121/10.0047706"
-    ],
-    "download_note": "Published in volume 160 issue 6, pages 4975–4986; Editor’s Pick. Exact online day not verified.",
-    "verification": {
-      "mode": "manual-publisher-verification",
-      "confidence": 0.96,
-      "source": "AIP Publishing issue contents",
-      "final_version_status": "published",
       "track": "main"
     },
     "year": 2026,
@@ -399,6 +320,45 @@
       "final_version_status": "published-online",
       "track": "main"
     }
+  },
+  {
+    "id": "ni2026-multiplexed-phase-acoustic-metasurface",
+    "title": "A multiplexed-phase acoustic metasurface for flexible shaping of ultrasonic focal regions",
+    "authors": "Jintao Ni; Ye Jiang; Xu Guo; Jiehe Wang; Bo Ma; Zheng You",
+    "venue": "Journal of the Acoustical Society of America",
+    "venue_group": "JASA",
+    "venue_type": "journal",
+    "publication_date": "2026-12",
+    "doi": "10.1121/10.0047706",
+    "primary_url": "https://doi.org/10.1121/10.0047706",
+    "topics": [
+      "acoustic holography",
+      "acoustic metasurface",
+      "ultrasonic focusing"
+    ],
+    "relevance": "related",
+    "summary_en": "A passive single-layer acoustic metasurface uses multiplexed phase design to shape ultrasonic focal patterns.",
+    "summary_cn": "利用复用相位设计的单层被动声学超表面形成预设超声焦域。",
+    "why_include_en": "Relevant to spatial acoustic encoding and field control rather than direct inverse imaging.",
+    "why_include_cn": "与空间声学编码及声场控制相关，并非直接逆成像。",
+    "sources": [
+      "https://pubs.aip.org/asa/jasa/issue/160/6",
+      "https://doi.org/10.1121/10.0047706"
+    ],
+    "download_note": "Published in volume 160 issue 6, pages 4975–4986; Editor’s Pick. Exact online day not verified.",
+    "verification": {
+      "mode": "manual-publisher-verification",
+      "confidence": 0.96,
+      "source": "AIP Publishing issue contents",
+      "final_version_status": "published",
+      "track": "main"
+    },
+    "year": 2026,
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "last_verified": "2026-12-21",
+    "curation_origin": "Manual-literature-verification"
   },
   {
     "id": "kim2026-wavnaf",
@@ -3648,6 +3608,46 @@
       "final_version_status": "published",
       "track": "main"
     }
+  },
+  {
+    "id": "hao2026-acoustic-inverse-rendering",
+    "title": "Acoustic Inverse Rendering for Room Reconstruction and Reflectance Estimation",
+    "authors": "Yiduo Hao; Yiwei Tang; Jiayang Li; Zitong Lan; Haowen Lai; Romit Roy Choudhury; Mingmin Zhao",
+    "venue": "NeurIPS",
+    "venue_group": "NeurIPS",
+    "venue_type": "conference",
+    "publication_date": "",
+    "doi": "",
+    "primary_url": "https://waves.seas.upenn.edu/publications/",
+    "topics": [
+      "acoustic imaging",
+      "acoustic inverse rendering",
+      "room geometry",
+      "acoustic reflectance"
+    ],
+    "relevance": "core",
+    "summary_en": "Uses directional features derived from room impulse responses to condition a diffusion model for panoramic geometry and acoustic reflectance estimation.",
+    "summary_cn": "利用房间脉冲响应的方向特征约束扩散模型，估计全景几何与声学反射属性。",
+    "why_include_en": "Direct acoustic inverse imaging of indoor geometry and material-related acoustic properties.",
+    "why_include_cn": "直接研究室内几何与声学反射属性的声学逆成像。",
+    "sources": [
+      "https://waves.seas.upenn.edu/publications/",
+      "https://jalammar.github.io/neurips_2026/p/148227/"
+    ],
+    "download_note": "Author institution lists NeurIPS 2026, December. Conference index uses alternate title What Sound Tells You About the Room; official proceedings title, DOI and presentation type not verified.",
+    "verification": {
+      "mode": "manual-institution-verification",
+      "confidence": 0.9,
+      "source": "University of Pennsylvania WAVES Lab",
+      "final_version_status": "conference-listed-by-authors",
+      "track": "main"
+    },
+    "year": 2026,
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "last_verified": "2026-12-21",
+    "curation_origin": "Manual-literature-verification"
   },
   {
     "id": "2025-hybrid-resnet-unet-method-for-multi-parameter-acoustic-hologram-0bbcc0e64bd6",
