@@ -1719,6 +1719,45 @@
     }
   },
   {
+    "id": "yang2026-vmfsnet-photoacoustic",
+    "title": "Integrating visual state space models with frequency selection for artifact reduction in photoacoustic tomography",
+    "authors": "Xiaoli Yang; Jinzhuang Xu; Xiaoxue Wang; Yu Wang; Moritz Wildgruber; Nian Liu; Jianshe Zhao; Xiaopeng Ma",
+    "publication_date": "2026-09-26",
+    "venue": "Photoacoustics",
+    "doi": "10.1016/j.pacs.2026.100888",
+    "topics": [
+      "photoacoustic imaging",
+      "sparse-view reconstruction",
+      "artifact reduction"
+    ],
+    "summary_en": "Uses visual state-space modeling and adaptive frequency selection for image-domain restoration of sparse-view photoacoustic reconstructions.",
+    "summary_cn": "利用视觉状态空间建模与自适应频率选择，对稀疏视角光声重建进行图像域伪影抑制。",
+    "why_include_en": "Relevant to learned sparse-view photoacoustic restoration; not a new physical inversion model.",
+    "why_include_cn": "与稀疏视角光声图像恢复相关，并非新的物理反演模型。",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/42893229/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13676139/"
+    ],
+    "download_note": "Accepted 2026-09-21; online 2026-09-26; volume 52, 100888.",
+    "relevance": "related",
+    "year": 2026,
+    "venue_group": "Photoacoustics",
+    "venue_type": "journal",
+    "primary_url": "https://doi.org/10.1016/j.pacs.2026.100888",
+    "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13676139/pdf/",
+    "project_url": "",
+    "code_url": "",
+    "last_verified": "2026-12-21",
+    "curation_origin": "Manual-primary-source-verification",
+    "verification": {
+      "mode": "manual-primary-source-verification",
+      "confidence": 0.98,
+      "source": "PubMed and PMC full text",
+      "final_version_status": "published",
+      "track": "main"
+    }
+  },
+  {
     "id": "photoacoustics2026-transcranial-icg-j-aggregates-systemic-inflammation",
     "title": "Transcranial photoacoustic imaging of indocyanine green J-aggregates reveals cerebral signal changes in lipopolysaccharide-induced systemic inflammation",
     "authors": "Filip J. Bodera; Elizabeth Berndl; Shrishti Singh; Anthony Tay; Greeshma Tarimala; Samuel K. Jensen; Parag V. Chitnis; Remi Veneziano; Mark J. McVey; Michael C. Kolios",
@@ -2214,6 +2253,45 @@
       "confidence": 0.99,
       "source": "Scientific Reports publisher page",
       "final_version_status": "published online",
+      "track": "main"
+    }
+  },
+  {
+    "id": "lippincott2026-near-field-acoustic-holography-irls-tv-l1",
+    "title": "Near-field acoustic holography with iteratively reweighted least squares-based outlier rejection and TV+ℓ1 regularization",
+    "authors": "William R. Lippincott; Robert J. Malahowski; Keith J. Nowicki; Christopher J. Mann",
+    "publication_date": "2026-09-01",
+    "venue": "The Journal of the Acoustical Society of America",
+    "doi": "10.1121/10.0046396",
+    "topics": [
+      "acoustic holography",
+      "acoustic imaging",
+      "robust reconstruction"
+    ],
+    "summary_en": "Combines iteratively reweighted inversion with total variation and sparsity regularization to reconstruct acoustic fields from microphone measurements contaminated by outliers.",
+    "summary_cn": "结合迭代重加权反演、总变差及稀疏正则化，从含异常值的麦克风测量重建声场。",
+    "why_include_en": "Direct contribution to robust acoustic inverse imaging.",
+    "why_include_cn": "直接贡献于鲁棒声学逆成像。",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/42743066/",
+      "https://experts.azregents.edu/en/publications/near-field-acoustic-holography-with-iteratively-reweighted-least-/"
+    ],
+    "download_note": "Published journal article, 160(3), 2288–2300.",
+    "relevance": "core",
+    "year": 2026,
+    "venue_group": "The Journal of the Acoustical Society of America",
+    "venue_type": "journal",
+    "primary_url": "https://doi.org/10.1121/10.0046396",
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "last_verified": "2026-12-21",
+    "curation_origin": "Manual-primary-source-verification",
+    "verification": {
+      "mode": "manual-primary-source-verification",
+      "confidence": 0.98,
+      "source": "PubMed and institutional publication record",
+      "final_version_status": "published",
       "track": "main"
     }
   },
@@ -3608,46 +3686,6 @@
       "final_version_status": "published",
       "track": "main"
     }
-  },
-  {
-    "id": "hao2026-acoustic-inverse-rendering",
-    "title": "Acoustic Inverse Rendering for Room Reconstruction and Reflectance Estimation",
-    "authors": "Yiduo Hao; Yiwei Tang; Jiayang Li; Zitong Lan; Haowen Lai; Romit Roy Choudhury; Mingmin Zhao",
-    "venue": "NeurIPS",
-    "venue_group": "NeurIPS",
-    "venue_type": "conference",
-    "publication_date": "",
-    "doi": "",
-    "primary_url": "https://waves.seas.upenn.edu/publications/",
-    "topics": [
-      "acoustic imaging",
-      "acoustic inverse rendering",
-      "room geometry",
-      "acoustic reflectance"
-    ],
-    "relevance": "core",
-    "summary_en": "Uses directional features derived from room impulse responses to condition a diffusion model for panoramic geometry and acoustic reflectance estimation.",
-    "summary_cn": "利用房间脉冲响应的方向特征约束扩散模型，估计全景几何与声学反射属性。",
-    "why_include_en": "Direct acoustic inverse imaging of indoor geometry and material-related acoustic properties.",
-    "why_include_cn": "直接研究室内几何与声学反射属性的声学逆成像。",
-    "sources": [
-      "https://waves.seas.upenn.edu/publications/",
-      "https://jalammar.github.io/neurips_2026/p/148227/"
-    ],
-    "download_note": "Author institution lists NeurIPS 2026, December. Conference index uses alternate title What Sound Tells You About the Room; official proceedings title, DOI and presentation type not verified.",
-    "verification": {
-      "mode": "manual-institution-verification",
-      "confidence": 0.9,
-      "source": "University of Pennsylvania WAVES Lab",
-      "final_version_status": "conference-listed-by-authors",
-      "track": "main"
-    },
-    "year": 2026,
-    "pdf_url": "",
-    "project_url": "",
-    "code_url": "",
-    "last_verified": "2026-12-21",
-    "curation_origin": "Manual-literature-verification"
   },
   {
     "id": "2025-hybrid-resnet-unet-method-for-multi-parameter-acoustic-hologram-0bbcc0e64bd6",
@@ -5967,5 +6005,45 @@
       "https://graphics.stanford.edu/papers/soundnlos/"
     ],
     "last_verified": "2026-06-25"
+  },
+  {
+    "id": "hao2026-acoustic-inverse-rendering",
+    "title": "Acoustic Inverse Rendering for Room Reconstruction and Reflectance Estimation",
+    "authors": "Yiduo Hao; Yiwei Tang; Jiayang Li; Zitong Lan; Haowen Lai; Romit Roy Choudhury; Mingmin Zhao",
+    "venue": "NeurIPS",
+    "venue_group": "NeurIPS",
+    "venue_type": "conference",
+    "publication_date": "",
+    "doi": "",
+    "primary_url": "https://waves.seas.upenn.edu/publications/",
+    "topics": [
+      "acoustic imaging",
+      "acoustic inverse rendering",
+      "room geometry",
+      "acoustic reflectance"
+    ],
+    "relevance": "core",
+    "summary_en": "Uses directional features derived from room impulse responses to condition a diffusion model for panoramic geometry and acoustic reflectance estimation.",
+    "summary_cn": "利用房间脉冲响应的方向特征约束扩散模型，估计全景几何与声学反射属性。",
+    "why_include_en": "Direct acoustic inverse imaging of indoor geometry and material-related acoustic properties.",
+    "why_include_cn": "直接研究室内几何与声学反射属性的声学逆成像。",
+    "sources": [
+      "https://waves.seas.upenn.edu/publications/",
+      "https://jalammar.github.io/neurips_2026/p/148227/"
+    ],
+    "download_note": "Author institution lists NeurIPS 2026, December. Conference index uses alternate title What Sound Tells You About the Room; official proceedings title, DOI and presentation type not verified.",
+    "verification": {
+      "mode": "manual-institution-verification",
+      "confidence": 0.9,
+      "source": "University of Pennsylvania WAVES Lab",
+      "final_version_status": "conference-listed-by-authors",
+      "track": "main"
+    },
+    "year": 2026,
+    "pdf_url": "",
+    "project_url": "",
+    "code_url": "",
+    "last_verified": "2026-12-21",
+    "curation_origin": "Manual-literature-verification"
   }
 ]
