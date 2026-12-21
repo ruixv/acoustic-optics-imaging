@@ -14885,55 +14885,6 @@
     }
   },
   {
-    "id": "lippincott2026-near-field-acoustic-holography-irls-tv-l1",
-    "title": "Near-field acoustic holography with iteratively reweighted least squares–based outlier rejection and TV+ℓ1 regularization",
-    "authors": "William R. Lippincott; Robert J. Malahowski; Keith J. Nowicki; Christopher J. Mann",
-    "year": 2026,
-    "publication_date": "2026-09-15",
-    "venue": "The Journal of the Acoustical Society of America",
-    "volume": "160",
-    "issue": "3",
-    "pages": "2288-2300",
-    "doi": "10.1121/10.0046396",
-    "url": "https://doi.org/10.1121/10.0046396",
-    "topic": "acoustic holography",
-    "priority": "core",
-    "note": "Robust near-field acoustic holography reconstruction using bounded-influence IRLS with TV and l1 regularization; newly published/indexed September 15, 2026.",
-    "source": "Manual-DOI-seed",
-    "score": 11,
-    "status": "agent-approved-candidate",
-    "first_seen": "2026-12-21",
-    "last_seen": "2026-12-21",
-    "times_seen": 1,
-    "final_version_status": "manual-doi-metadata-pending",
-    "needs_metadata_verification": true,
-    "reasons": [
-      "manual-doi-seed"
-    ],
-    "agent_audit": {
-      "decision": "approved-candidate",
-      "confidence": 0.72,
-      "checks": {
-        "track": "main",
-        "primary_scope": true,
-        "core_term": true,
-        "imaging_term": true,
-        "source_ok": true,
-        "mmwave_preprint_ok": false,
-        "manual_seed": false,
-        "manual_acm_seed": false,
-        "preprint_only": false,
-        "negative_filter": false,
-        "final_version_status": "manual-doi-metadata-pending"
-      }
-    },
-    "venue_group": null,
-    "topics": [
-      "acoustic holography"
-    ],
-    "track": "main"
-  },
-  {
     "id": "2026-3d-point-splatting-for-mmwave-radar-novel-view-synthesis-15837c27b189",
     "title": "3D Point Splatting for mmWave Radar Novel View Synthesis",
     "authors": "Adnan Armouti; Yixuan Gao; Rajalakshmi Nandakumar",
