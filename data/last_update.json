@@ -1,12 +1,263 @@
 {
-  "last_run": "2026-12-25T22:57:12.702606+00:00",
-  "since_date": "2024-12-25",
-  "raw_candidates_seen": 1854,
+  "last_run": "2026-12-26T05:57:50.455191+00:00",
+  "since_date": "2024-12-26",
+  "raw_candidates_seen": 1845,
   "saved_candidates_total": 983,
   "citation_graph_seed_count": 50,
-  "errors": [],
+  "errors": [
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: Self-supervised, physics-driven sparse-array XACT reconstruction using sinusoidal implicit neural representation",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7223084385%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: Acoustic Color Holography With RGB-Encoded Visualization by Top-Down Inverse Design of Metasurfaces",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7252415448%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: 3-D ultrasonic volumetric reconstruction of multilayer structures via hybrid Bisection-Newton ray-tracing DAS with row-column-addressed array",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7250128314%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: Non-Contact Dual-Modal Ultrasound and Photoacoustic Imaging Using an Air-Coupled Transducer",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7242319073%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: Augmented reality-assisted flexible transducer shape fitting for photoacoustic imaging",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7238887353%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: PATBox for reproducible benchmarking of photoacoustic reconstruction",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7237529234%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: Channel-scalable quadrant-interleaved ring-array photoacoustic tomography enables sound-speed-adaptive whole-body imaging of native and transplanted organs",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7235877166%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: Data-derived in situ retrieval of effective point spread functions for super-resolution optoacoustic imaging",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7125917566%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: A Robust Physics-Informed Implicit Neural Representation for Speed-of-Sound Image Reconstruction in USCT",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7234800245%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: Spectral-aware SlingBAG reconstruction for multispectral photoacoustic vascular composition imaging using sparse sensors",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7224946446%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: Sparse reconstruction for photoacoustic tomography via dual-stream residual denoising diffusion model",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7234299780%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: Adaptive correction method for transcranial photoacoustic images by localized aberration mapping",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7226008975%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: IoUT-enabled multi-AUV network architecture with edge intelligence and multi-sensor fusion for autonomous hydrographic surveying in dynamic underwater environments",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7225918624%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: Total Impulse Response Aware Image Formation and Reconstruction in Optoacoustic Microscopy",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7225699255%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: Uncovering hidden structural and mechanical contrast via spectral photoacoustic imaging",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7223551407%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: Demo: Now You See It! RIS-Assisted mmWave Radar for NLOS Sensing",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7223153631%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: Physics-informed neural network for photoacoustic tomography reconstruction",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7222504225%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: Zero-shot physics-supervised neural network for data-free photoacoustic tomography reconstruction",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7221791416%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: Quantitative photoacoustic tomography for simultaneous reconstruction of optical spectral parameters and speed of sound",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7213545816%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: Acoustic coherence-aware oriented 3D photoacoustic microscopy super-resolution with noise-suppression",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7221051189%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: Short Wavelength Infrared Diimmonium Nano-Agents for Photoacoustic Imaging",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7221577955%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: 3D-PAULM: integrated photoacoustic tomography and ultrasound localization microscopy for multiparametric brain and tumor imaging",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7221334031%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: Single-shot dual-scale photoacoustic microscopy enables ultra-sparse sampling reconstruction of optical-resolution imaging",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7220865653%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: DPAT-Net: A sequential dual-domain network with axial attention for limited-view photoacoustic image reconstruction",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7220668976%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: Ultrasonic interference analysis and elimination for LED-based photoacoustic imaging systems",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7220419065%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: Heterodyne interferometric sound-field imaging with full-field lock-in detection",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7163658230%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: Dynamic quantitative photoacoustic tomography under sparse sampling via residual-driven Kalman filter assisted reconstruction",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7218522796%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: Structured-sequential denoising for ring-based photoacoustic tomography",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7215037898%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: Parallel multilayer photoacoustic microscopy of slide-free histology using a droplet-shaped UV beam",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7215719379%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: Underwater 3D reconstruction via uncertainty-aware binocular-sonar fusion and local transformation refinement",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7225405032%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: FBS-DiffNet: a deep unfolding network with diffusion prior for joint reconstruction of optical absorption and sound speed in photoacoustic tomography",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7204489678%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: An RGB-sonar fusion framework for underwater depth estimation enabled by cross-modal alignment",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7162294974%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: Towards Versatile Opti-Acoustic Sensor Fusion and Volumetric Mapping for Safe Underwater Navigation",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7220846680%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: High-Accuracy 3D Reconstruction of Underwater Objects from Forward-Looking Sonar Using Shape-Specific Synthetic Training Data",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7214642638%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: Blind single image restoration for ring-array photoacoustic tomography system via physics-aided unsupervised learning",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7213970710%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: A Model-Based Joint Feature Fusion framework for limited-view photoacoustic tomography reconstruction",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7214054353%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: Four-dimensional imaging using a one-dimensional transducer array combining photoacoustic signals with ultrasonic timecoding",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7203639270%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: Robot-assisted wide-amplitude oscillatory photoacoustic scanning for three-dimensional human peripheral vascular imaging: A preliminary feasibility study",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7212539834%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: Differential aperture modulation enables high-fidelity 3D photoacoustic imaging",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7212295913%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: Adaptive Gaussian-weighted nonlinear beamforming with coherence factor enhancement for reflection-mode PLD-based photoacoustic imaging",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7208746794%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: Near-field acoustic holography with iteratively reweighted least squares-based outlier rejection and TV+ℓ1 regularization",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7213259841%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: Optical Detection of Ensonified Capillary-Gravity Waves Using Polarimetric Imaging",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7204248407%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: A multimodal adjoint-state formulation of Quantitative Photoacoustic Tomography with external acoustic sources",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7204227906%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: OpenQPAIData: Measurements of test objects with reference labels for quantitative photoacoustic imaging research",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7172401494%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: Compressive synthetic aperture sonar imaging with DCT-based magnitude sparse representation",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7202187581%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: In vivo optical-resolution optoacoustic flow cytometry in the oral mucosa using a transparent silicon-photonics acoustic detector (SPADE)",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7171791899%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: Three-dimensional photoacoustic tomography with ultrasound localization priors",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7171066469%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: LSMS-Net: Resolving multiple scattering via physics-constrained deep learning for photoacoustic imaging in porous media",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7170086468%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: High-fidelity cross-media acoustic holography through a passive meta-projector with synergistic amplitude-phase control",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7166732095%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    },
+    {
+      "source": "OpenAlex cited-by",
+      "query": "cites core: Spatially selective ultrasound field formation using acoustic holography for cultured-cell applications",
+      "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=cites%3AW7167927995%2Cfrom_publication_date%3A2024-12-26&sort=publication_date%3Adesc&per-page=80&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cabstract_inverted_index%2Copen_access&mailto=raygeng%40hku.hk"
+    }
+  ],
   "note": "Candidates are ready for automatic curation-agent audit. arXiv search uses AND-style term matching plus a topical relevance gate to avoid broad OR false positives; author strings are preserved in full when available; the query set tracks recent 3D sonar simulation and vision-sonar fusion preprints; the updater also expands through OpenAlex cited-by links from Core papers.",
-  "manual_doi_seed_last_run": "2026-12-25T22:57:12.807598+00:00",
+  "manual_doi_seed_last_run": "2026-12-26T05:57:50.569191+00:00",
   "manual_doi_seed_file_count": 183,
   "manual_doi_seed_files": [
     "manual_doi_seeds.json",
@@ -217,10 +468,10 @@
     "High-Fidelity Through-Occlusion 3D Reconstruction via Millimeter-Wave Surface Normal Estimation"
   ],
   "mmwave_seed_new_candidates": 0,
-  "agent_audit_last_run": "2026-12-25T23:01:26.176032+00:00",
+  "agent_audit_last_run": "2026-12-26T05:59:55.211827+00:00",
   "promoted_count": 0,
   "promoted_mmwave_count": 0,
-  "resolved_final_versions": 51,
+  "resolved_final_versions": 40,
   "audit_note": "High-confidence records are promoted automatically. Main scope covers acoustic imaging/fusion, geometric acoustic rendering/path tracing, acoustic holography, and photoacoustic/acousto-optic imaging; hidden mmWave track covers radar imaging, handheld SAR/autofocus, FMCW/MIMO-SAR, 4D radar, through-occlusion reconstruction, surface normals, and radar scene understanding. Nature-family mapping includes Communications Engineering.",
   "mmwave_allowlist_final_groups": [
     "ACM TOG / SIGGRAPH",
