@@ -1785,7 +1785,7 @@
     "metadata_verified_from": "OpenAlex",
     "first_seen": "2026-11-04",
     "last_seen": "2026-12-27",
-    "times_seen": 88,
+    "times_seen": 89,
     "venue_group": null,
     "topics": [
       "photoacoustic imaging",
@@ -6665,7 +6665,7 @@
     "metadata_verified_from": "OpenAlex",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-27",
-    "times_seen": 89,
+    "times_seen": 90,
     "venue_group": null,
     "topics": [
       "photoacoustic imaging",
@@ -6958,7 +6958,7 @@
     "metadata_verified_from": "OpenAlex",
     "first_seen": "2026-12-19",
     "last_seen": "2026-12-27",
-    "times_seen": 30,
+    "times_seen": 31,
     "venue_group": null,
     "topics": [
       "photoacoustic imaging"
@@ -8649,7 +8649,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-06-26",
     "last_seen": "2026-12-27",
-    "times_seen": 1354,
+    "times_seen": 1356,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -8657,53 +8657,6 @@
       "disguising",
       "cloaking",
       "holography"
-    ],
-    "track": "main",
-    "agent_audit": {
-      "decision": "candidate",
-      "confidence": 0.7333333333333333,
-      "checks": {
-        "track": "main",
-        "primary_scope": false,
-        "core_term": true,
-        "imaging_term": true,
-        "source_ok": false,
-        "mmwave_preprint_ok": false,
-        "manual_seed": false,
-        "manual_acm_seed": false,
-        "preprint_only": true,
-        "negative_filter": false,
-        "final_version_status": "arxiv-only-no-final-version-found"
-      }
-    }
-  },
-  {
-    "id": "2026-towards-realistic-3d-sonar-simulation-5f74616e64c3",
-    "title": "Towards Realistic 3D Sonar Simulation",
-    "authors": "Youssef Attia; Davide Costa; Francesco Wanderlingh; Filippo Campagnaro; Enrico Simetti",
-    "year": 2026,
-    "publication_date": "2026-06-04",
-    "venue": "arXiv preprint",
-    "doi": "",
-    "primary_url": "http://arxiv.org/abs/2606.06130v1",
-    "pdf_url": "https://arxiv.org/pdf/2606.06130v1",
-    "source": "arXiv",
-    "matched_query": "volumetric 3D sonar simulation acoustic propagation",
-    "score": 11,
-    "reasons": [
-      "primary imaging/radar term",
-      "imaging/reconstruction term",
-      "query-title/abstract match",
-      "recent"
-    ],
-    "status": "agent-watchlist",
-    "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
-    "times_seen": 8,
-    "final_version_status": "arxiv-only-no-final-version-found",
-    "venue_group": "arXiv",
-    "topics": [
-      "3D reconstruction"
     ],
     "track": "main",
     "agent_audit": {
@@ -8931,6 +8884,60 @@
       }
     },
     "track": "main"
+  },
+  {
+    "id": "2026-towards-realistic-3d-sonar-simulation-5f74616e64c3",
+    "title": "Towards Realistic 3D Sonar Simulation",
+    "authors": "Youssef Attia; Davide Costa; Francesco Wanderlingh; Filippo Campagnaro; Enrico Simetti",
+    "year": 2026,
+    "publication_date": "2026-05-01",
+    "venue": "OCEANS 2026 Sanya",
+    "doi": "10.1109/oceans66983.2026.11616947",
+    "primary_url": "https://doi.org/10.1109/oceans66983.2026.11616947",
+    "pdf_url": "https://arxiv.org/pdf/2606.06130v1",
+    "source": "Crossref-final-version",
+    "matched_query": "volumetric 3D sonar simulation acoustic propagation",
+    "score": 11,
+    "reasons": [
+      "primary imaging/radar term",
+      "imaging/reconstruction term",
+      "query-title/abstract match",
+      "recent"
+    ],
+    "status": "agent-watchlist",
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
+    "times_seen": 10,
+    "final_version_status": "resolved-from-arxiv-to-final-venue",
+    "venue_group": "Other",
+    "topics": [
+      "3D reconstruction"
+    ],
+    "track": "main",
+    "agent_audit": {
+      "decision": "candidate",
+      "confidence": 0.7333333333333333,
+      "checks": {
+        "track": "main",
+        "primary_scope": false,
+        "core_term": true,
+        "imaging_term": true,
+        "source_ok": true,
+        "mmwave_preprint_ok": false,
+        "manual_seed": false,
+        "manual_acm_seed": false,
+        "preprint_only": false,
+        "negative_filter": false,
+        "final_version_status": "resolved-from-arxiv-to-final-venue"
+      }
+    },
+    "final_version_resolved": true,
+    "final_version_similarity": 1.0,
+    "sources": [
+      "https://doi.org/10.1109/oceans66983.2026.11616947",
+      "http://arxiv.org/abs/2606.06130v1",
+      "https://arxiv.org/pdf/2606.06130v1"
+    ]
   },
   {
     "id": "2026-towards-realistic-3d-sonar-simulation-5f74616e64c3",
@@ -9338,7 +9345,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-06-26",
     "last_seen": "2026-12-27",
-    "times_seen": 366,
+    "times_seen": 367,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -10673,7 +10680,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-26",
     "last_seen": "2026-12-27",
-    "times_seen": 12,
+    "times_seen": 14,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -14428,7 +14435,7 @@
     "metadata_verified_from": "OpenAlex",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-27",
-    "times_seen": 60,
+    "times_seen": 61,
     "venue_group": null,
     "topics": [
       "camera-sonar fusion",
@@ -14615,7 +14622,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-12-23",
     "last_seen": "2026-12-27",
-    "times_seen": 46,
+    "times_seen": 49,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -14663,7 +14670,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-12-22",
     "last_seen": "2026-12-27",
-    "times_seen": 17,
+    "times_seen": 18,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -14710,7 +14717,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-12-11",
     "last_seen": "2026-12-27",
-    "times_seen": 138,
+    "times_seen": 141,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -14758,7 +14765,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-27",
-    "times_seen": 150,
+    "times_seen": 153,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -14805,7 +14812,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-27",
-    "times_seen": 150,
+    "times_seen": 153,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -14852,7 +14859,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-11-04",
     "last_seen": "2026-12-27",
-    "times_seen": 67,
+    "times_seen": 68,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -14899,7 +14906,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-10-26",
     "last_seen": "2026-12-27",
-    "times_seen": 228,
+    "times_seen": 231,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -15052,7 +15059,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-09-29",
     "last_seen": "2026-12-27",
-    "times_seen": 270,
+    "times_seen": 273,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -15099,7 +15106,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-09-11",
     "last_seen": "2026-12-27",
-    "times_seen": 479,
+    "times_seen": 483,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -15125,6 +15132,60 @@
     }
   },
   {
+    "id": "2026-synergistic-blood-pressure-estimation-via-contactless-mmwave-radar-and-imag-343a8a62e58e",
+    "title": "Synergistic Blood Pressure Estimation via Contactless mmWave Radar and Imaging Photoplethysmography: A Feasibility Study",
+    "authors": "Boyuan Gu; Haiyang Sun; Yongjie Liu; Guangji Ma; Guanghao Sun; Xiaorong Ding",
+    "year": 2026,
+    "publication_date": "2026-09-01",
+    "venue": "IEEE Sensors Journal",
+    "doi": "10.1109/jsen.2026.3706110",
+    "primary_url": "https://doi.org/10.1109/jsen.2026.3706110",
+    "pdf_url": "https://arxiv.org/pdf/2606.13701v1",
+    "source": "Crossref-final-version",
+    "matched_query": "mmWave radar imaging TMC",
+    "score": 11,
+    "reasons": [
+      "primary imaging/radar term",
+      "imaging/reconstruction term",
+      "query-title/abstract match",
+      "recent"
+    ],
+    "status": "agent-approved-candidate",
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
+    "times_seen": 15,
+    "final_version_status": "resolved-from-arxiv-to-final-venue",
+    "venue_group": "Other",
+    "topics": [
+      "mmWave radar imaging"
+    ],
+    "track": "mmwave",
+    "agent_audit": {
+      "decision": "approved-candidate",
+      "confidence": 0.72,
+      "checks": {
+        "track": "mmwave",
+        "primary_scope": true,
+        "core_term": true,
+        "imaging_term": true,
+        "source_ok": true,
+        "mmwave_preprint_ok": false,
+        "manual_seed": false,
+        "manual_acm_seed": false,
+        "preprint_only": false,
+        "negative_filter": false,
+        "final_version_status": "resolved-from-arxiv-to-final-venue"
+      }
+    },
+    "final_version_resolved": true,
+    "final_version_similarity": 1.0,
+    "sources": [
+      "https://doi.org/10.1109/jsen.2026.3706110",
+      "http://arxiv.org/abs/2606.13701v1",
+      "https://arxiv.org/pdf/2606.13701v1"
+    ]
+  },
+  {
     "id": "2026-uscenes-a-multimodal-rgb-and-3d-sonar-dataset-for-underwater-robot-percepti-69cb9940aadd",
     "title": "uScenes: A Multimodal RGB and 3D Sonar Dataset for Underwater Robot Perception",
     "authors": "Trung Tien Dong; Zhenqi Wu; Aditya Penumarti; Zi-Hao Zhang; Micaiah Bartlett; Jane Shin; Xiaomin Lin",
@@ -15146,7 +15207,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-08-31",
     "last_seen": "2026-12-27",
-    "times_seen": 329,
+    "times_seen": 330,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -15193,7 +15254,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-12-27",
     "last_seen": "2026-12-27",
-    "times_seen": 8,
+    "times_seen": 12,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -15240,7 +15301,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-08-25",
     "last_seen": "2026-12-27",
-    "times_seen": 361,
+    "times_seen": 362,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -15388,54 +15449,6 @@
     "track": "main",
     "indexed_date": "2026-08-17",
     "publication_date_precision": "day"
-  },
-  {
-    "id": "2026-can-language-models-understand-mmwave-data-benchmarking-large-language-mode-932ede477355",
-    "title": "Can Language Models Understand mmWave Data? Benchmarking Large Language Models for mmWave Radar-Based Human Understanding",
-    "authors": "Jeongwan Shin; Jaehyeon Kim; Donguk Ko; Jaeho Choi",
-    "year": 2026,
-    "publication_date": "2026-08-14",
-    "venue": "arXiv preprint",
-    "doi": "",
-    "primary_url": "http://arxiv.org/abs/2608.14179v1",
-    "pdf_url": "https://arxiv.org/pdf/2608.14179v1",
-    "source": "arXiv",
-    "matched_query": "4D radar point cloud CVPR",
-    "score": 11,
-    "reasons": [
-      "primary imaging/radar term",
-      "imaging/reconstruction term",
-      "query-title/abstract match",
-      "recent"
-    ],
-    "status": "agent-approved-candidate",
-    "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
-    "times_seen": 4,
-    "final_version_status": "arxiv-only-no-final-version-found",
-    "venue_group": "arXiv",
-    "topics": [
-      "mmWave radar imaging",
-      "4D radar point cloud"
-    ],
-    "track": "mmwave",
-    "agent_audit": {
-      "decision": "approved-candidate",
-      "confidence": 0.72,
-      "checks": {
-        "track": "mmwave",
-        "primary_scope": true,
-        "core_term": true,
-        "imaging_term": true,
-        "source_ok": false,
-        "mmwave_preprint_ok": true,
-        "manual_seed": false,
-        "manual_acm_seed": false,
-        "preprint_only": true,
-        "negative_filter": false,
-        "final_version_status": "arxiv-only-no-final-version-found"
-      }
-    }
   },
   {
     "id": "goh2026-ultrasound-guided-photoacoustic-breast-margin",
@@ -15633,53 +15646,6 @@
     }
   },
   {
-    "id": "2026-synergistic-blood-pressure-estimation-via-contactless-mmwave-radar-and-imag-343a8a62e58e",
-    "title": "Synergistic Blood Pressure Estimation via Contactless mmWave Radar and Imaging Photoplethysmography: A Feasibility Study",
-    "authors": "Boyuan Gu; Haiyang Sun; Yongjie Liu; Guangji Ma; Guanghao Sun; Xiaorong Ding",
-    "year": 2026,
-    "publication_date": "2026-06-07",
-    "venue": "arXiv preprint",
-    "doi": "",
-    "primary_url": "http://arxiv.org/abs/2606.13701v1",
-    "pdf_url": "https://arxiv.org/pdf/2606.13701v1",
-    "source": "arXiv",
-    "matched_query": "mmWave radar imaging TMC",
-    "score": 11,
-    "reasons": [
-      "primary imaging/radar term",
-      "imaging/reconstruction term",
-      "query-title/abstract match",
-      "recent"
-    ],
-    "status": "agent-approved-candidate",
-    "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
-    "times_seen": 12,
-    "final_version_status": "arxiv-only-no-final-version-found",
-    "venue_group": "arXiv",
-    "topics": [
-      "mmWave radar imaging"
-    ],
-    "track": "mmwave",
-    "agent_audit": {
-      "decision": "approved-candidate",
-      "confidence": 0.72,
-      "checks": {
-        "track": "mmwave",
-        "primary_scope": true,
-        "core_term": true,
-        "imaging_term": true,
-        "source_ok": false,
-        "mmwave_preprint_ok": true,
-        "manual_seed": false,
-        "manual_acm_seed": false,
-        "preprint_only": true,
-        "negative_filter": false,
-        "final_version_status": "arxiv-only-no-final-version-found"
-      }
-    }
-  },
-  {
     "id": "2026-ris-aided-sensing-experimental-validation-of-radar-3d-imaging-in-the-mmwave-8d6d25a94e4c",
     "title": "RIS-Aided Sensing: Experimental Validation of Radar 3D Imaging in the mmWave Band",
     "authors": "Sergio Micó-Rosa; Alvaro Villaescusa-Tebar; Saúl Fenollosa; Carlos Villena-Jiménez; Monika Drozdowska; Narcis Cardona",
@@ -15731,6 +15697,61 @@
       "https://doi.org/10.1109/eucnc/6gsummit68295.2026.11577249",
       "http://arxiv.org/abs/2604.12466v1",
       "https://arxiv.org/pdf/2604.12466v1"
+    ]
+  },
+  {
+    "id": "2026-can-language-models-understand-mmwave-data-benchmarking-large-language-mode-932ede477355",
+    "title": "Can Language Models Understand Mmwave Data? Benchmarking Large Language Models for Mmwave Radar-Based Human Understanding",
+    "authors": "Jeongwan Shin; Jaehyeon Kim; Donguk Ko; Jaeho Choi",
+    "year": 2026,
+    "publication_date": "2026-06-01",
+    "venue": "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition- FINDINGS Track (CVPRF)",
+    "doi": "10.1109/cvprf71909.2026.00216",
+    "primary_url": "https://doi.org/10.1109/cvprf71909.2026.00216",
+    "pdf_url": "https://arxiv.org/pdf/2608.14179v1",
+    "source": "Crossref-final-version",
+    "matched_query": "4D radar point cloud CVPR",
+    "score": 11,
+    "reasons": [
+      "primary imaging/radar term",
+      "imaging/reconstruction term",
+      "query-title/abstract match",
+      "recent"
+    ],
+    "status": "agent-approved-candidate",
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
+    "times_seen": 5,
+    "final_version_status": "resolved-from-arxiv-to-final-venue",
+    "venue_group": "CVPR",
+    "topics": [
+      "mmWave radar imaging",
+      "4D radar point cloud"
+    ],
+    "track": "mmwave",
+    "agent_audit": {
+      "decision": "approved-candidate",
+      "confidence": 0.72,
+      "checks": {
+        "track": "mmwave",
+        "primary_scope": true,
+        "core_term": true,
+        "imaging_term": true,
+        "source_ok": true,
+        "mmwave_preprint_ok": false,
+        "manual_seed": false,
+        "manual_acm_seed": false,
+        "preprint_only": false,
+        "negative_filter": false,
+        "final_version_status": "resolved-from-arxiv-to-final-venue"
+      }
+    },
+    "final_version_resolved": true,
+    "final_version_similarity": 1.0,
+    "sources": [
+      "https://doi.org/10.1109/cvprf71909.2026.00216",
+      "http://arxiv.org/abs/2608.14179v1",
+      "https://arxiv.org/pdf/2608.14179v1"
     ]
   },
   {
@@ -16128,7 +16149,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-06-26",
     "last_seen": "2026-12-27",
-    "times_seen": 878,
+    "times_seen": 881,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -16175,7 +16196,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-10-27",
     "last_seen": "2026-12-27",
-    "times_seen": 102,
+    "times_seen": 103,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -16406,7 +16427,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-06-26",
     "last_seen": "2026-12-27",
-    "times_seen": 878,
+    "times_seen": 881,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -16453,7 +16474,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-12-26",
     "last_seen": "2026-12-27",
-    "times_seen": 12,
+    "times_seen": 15,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -16552,7 +16573,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-06-26",
     "last_seen": "2026-12-27",
-    "times_seen": 878,
+    "times_seen": 881,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -16600,7 +16621,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-06-26",
     "last_seen": "2026-12-27",
-    "times_seen": 291,
+    "times_seen": 292,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -16698,7 +16719,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-06-26",
     "last_seen": "2026-12-27",
-    "times_seen": 878,
+    "times_seen": 881,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -16798,7 +16819,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-27",
-    "times_seen": 62,
+    "times_seen": 63,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -16846,7 +16867,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-12-19",
     "last_seen": "2026-12-27",
-    "times_seen": 26,
+    "times_seen": 27,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -16893,7 +16914,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-12-26",
     "last_seen": "2026-12-27",
-    "times_seen": 18,
+    "times_seen": 21,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -17152,7 +17173,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-06-26",
     "last_seen": "2026-12-27",
-    "times_seen": 291,
+    "times_seen": 292,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -17199,7 +17220,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-06-26",
     "last_seen": "2026-12-27",
-    "times_seen": 387,
+    "times_seen": 388,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -17833,7 +17854,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-06-26",
     "last_seen": "2026-12-27",
-    "times_seen": 878,
+    "times_seen": 881,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -18273,7 +18294,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-06-26",
     "last_seen": "2026-12-27",
-    "times_seen": 673,
+    "times_seen": 674,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -18585,7 +18606,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-12-19",
     "last_seen": "2026-12-27",
-    "times_seen": 31,
+    "times_seen": 32,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -19364,7 +19385,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-12-26",
     "last_seen": "2026-12-27",
-    "times_seen": 5,
+    "times_seen": 6,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -19516,7 +19537,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-12-26",
     "last_seen": "2026-12-27",
-    "times_seen": 5,
+    "times_seen": 6,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -19616,7 +19637,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-12-26",
     "last_seen": "2026-12-27",
-    "times_seen": 5,
+    "times_seen": 6,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -19819,7 +19840,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-09-05",
     "last_seen": "2026-12-27",
-    "times_seen": 161,
+    "times_seen": 162,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -22478,7 +22499,7 @@
     "status": "agent-approved-candidate",
     "first_seen": "2026-12-18",
     "last_seen": "2026-12-27",
-    "times_seen": 538,
+    "times_seen": 551,
     "venue_group": null,
     "topics": [
       "mmWave radar imaging",
@@ -34921,7 +34942,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-27",
-    "times_seen": 432,
+    "times_seen": 436,
     "venue_group": "Science family",
     "topics": [
       "through-occlusion mmWave reconstruction"
@@ -34966,7 +34987,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-18",
     "last_seen": "2026-12-27",
-    "times_seen": 152,
+    "times_seen": 156,
     "venue_group": "Science family",
     "topics": [
       "synthetic aperture sonar",
@@ -35057,7 +35078,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-10-31",
     "last_seen": "2026-12-27",
-    "times_seen": 809,
+    "times_seen": 814,
     "venue_group": "Science family",
     "topics": [
       "radar indoor scene understanding"
@@ -35102,7 +35123,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-11-14",
     "last_seen": "2026-12-27",
-    "times_seen": 296,
+    "times_seen": 300,
     "venue_group": "Science family",
     "topics": [
       "synthetic aperture sonar",
@@ -35148,7 +35169,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-10-10",
     "last_seen": "2026-12-27",
-    "times_seen": 4301,
+    "times_seen": 4320,
     "venue_group": "Science family",
     "topics": [
       "handheld mmWave SAR"
@@ -35376,7 +35397,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-27",
-    "times_seen": 1178,
+    "times_seen": 1196,
     "venue_group": "Science family",
     "topics": [
       "mmWave radar imaging",
@@ -35423,7 +35444,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-27",
-    "times_seen": 1159,
+    "times_seen": 1176,
     "venue_group": "Science family",
     "topics": [
       "mmWave radar imaging",
@@ -35515,7 +35536,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-18",
     "last_seen": "2026-12-27",
-    "times_seen": 612,
+    "times_seen": 627,
     "venue_group": "Science family",
     "topics": [
       "mmWave radar imaging",
@@ -35561,7 +35582,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-19",
     "last_seen": "2026-12-27",
-    "times_seen": 34,
+    "times_seen": 35,
     "venue_group": null,
     "topics": [
       "photoacoustic imaging"
@@ -37527,7 +37548,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-27",
-    "times_seen": 53,
+    "times_seen": 54,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -37575,7 +37596,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-27",
-    "times_seen": 150,
+    "times_seen": 153,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -37622,7 +37643,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-27",
-    "times_seen": 63,
+    "times_seen": 64,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -37671,7 +37692,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-11-09",
     "last_seen": "2026-12-27",
-    "times_seen": 64,
+    "times_seen": 65,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -37782,7 +37803,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-17",
     "last_seen": "2026-12-27",
-    "times_seen": 108,
+    "times_seen": 111,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -38282,7 +38303,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-08-27",
     "last_seen": "2026-12-27",
-    "times_seen": 247,
+    "times_seen": 248,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -39246,7 +39267,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-07-16",
     "last_seen": "2026-12-27",
-    "times_seen": 368,
+    "times_seen": 369,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -39294,7 +39315,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-07-07",
     "last_seen": "2026-12-27",
-    "times_seen": 632,
+    "times_seen": 633,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -39584,7 +39605,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-06-26",
     "last_seen": "2026-12-27",
-    "times_seen": 456,
+    "times_seen": 457,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -40115,7 +40136,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-06-26",
     "last_seen": "2026-12-27",
-    "times_seen": 878,
+    "times_seen": 881,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -40227,7 +40248,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-06-26",
     "last_seen": "2026-12-27",
-    "times_seen": 418,
+    "times_seen": 419,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -40345,7 +40366,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-17",
     "last_seen": "2026-12-27",
-    "times_seen": 108,
+    "times_seen": 111,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -40702,7 +40723,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-06-26",
     "last_seen": "2026-12-27",
-    "times_seen": 878,
+    "times_seen": 881,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -40919,7 +40940,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-17",
     "last_seen": "2026-12-27",
-    "times_seen": 108,
+    "times_seen": 111,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -40966,7 +40987,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-06-26",
     "last_seen": "2026-12-27",
-    "times_seen": 1243,
+    "times_seen": 1247,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -41064,7 +41085,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-06-26",
     "last_seen": "2026-12-27",
-    "times_seen": 878,
+    "times_seen": 881,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -41162,7 +41183,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-17",
     "last_seen": "2026-12-27",
-    "times_seen": 108,
+    "times_seen": 111,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -41555,7 +41576,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-06-26",
     "last_seen": "2026-12-27",
-    "times_seen": 456,
+    "times_seen": 457,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -41602,7 +41623,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-06-26",
     "last_seen": "2026-12-27",
-    "times_seen": 878,
+    "times_seen": 881,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -42600,7 +42621,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-13",
     "last_seen": "2026-12-27",
-    "times_seen": 50,
+    "times_seen": 51,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -43006,7 +43027,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-17",
     "last_seen": "2026-12-27",
-    "times_seen": 39,
+    "times_seen": 40,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -43054,7 +43075,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-17",
     "last_seen": "2026-12-27",
-    "times_seen": 39,
+    "times_seen": 40,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -43723,7 +43744,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-17",
     "last_seen": "2026-12-27",
-    "times_seen": 39,
+    "times_seen": 40,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -44030,7 +44051,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-17",
     "last_seen": "2026-12-27",
-    "times_seen": 39,
+    "times_seen": 40,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -48506,7 +48527,7 @@
     "metadata_verified_from": "OpenAlex",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-27",
-    "times_seen": 60,
+    "times_seen": 61,
     "venue_group": null,
     "topics": [
       "cites",
@@ -48807,7 +48828,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-06-26",
     "last_seen": "2026-12-27",
-    "times_seen": 368,
+    "times_seen": 369,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -49226,7 +49247,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-06-26",
     "last_seen": "2026-12-27",
-    "times_seen": 371,
+    "times_seen": 372,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -49521,7 +49542,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-26",
     "last_seen": "2026-12-27",
-    "times_seen": 6,
+    "times_seen": 7,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
@@ -53189,7 +53210,7 @@
     "status": "agent-watchlist",
     "first_seen": "2026-12-18",
     "last_seen": "2026-12-27",
-    "times_seen": 39,
+    "times_seen": 40,
     "final_version_status": "arxiv-only-no-final-version-found",
     "venue_group": "arXiv",
     "topics": [
